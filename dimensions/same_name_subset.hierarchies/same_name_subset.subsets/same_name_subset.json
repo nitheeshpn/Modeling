@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"same_name_subset",
-	"Expression":"TM1SubsetAll([same_name_subset])"
-}

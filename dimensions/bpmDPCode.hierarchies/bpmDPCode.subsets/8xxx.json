@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"8xxx",
-	"Expression":"{TM1FILTERBYPATTERN( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [bpmDPCode] )}, 0)}, \"8*\")}"
-}

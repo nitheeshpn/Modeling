@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"dynamic public",
-	"Alias":"BusinessUnit",
-	"Expression":"TM1IGNORE_BADTUPLES {[plan_business_unit].[plan_business_unit].[10210],{[plan_business_unit].[plan_business_unit].MEMBERS}}"
-}

@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"Default",
-	"Expression":"{[}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Approval].[}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Approval].MEMBERS}"
-}

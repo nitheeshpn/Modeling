@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"Public Subset under Alternates Hierarchy",
-	"Alias":"MEMBER_NAME",
-	"Expression":"TM1IGNORE_BADTUPLES {[QC mVariables].[QC mVariables Hiérarchie].MEMBERS}"
-}

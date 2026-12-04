@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"Subset_Office",
-	"Alias":"MEMBER_NAME",
-	"Expression":"TM1IGNORE_BADTUPLES {EXCEPT([JG_reAssettype].[JG_reAssettype].MEMBERS , {[JG_reAssettype].[JG_reAssettype].[R&D],[JG_reAssettype].[JG_reAssettype].[PCs],[JG_reAssettype].[JG_reAssettype].[Servers],[JG_reAssettype].[JG_reAssettype].[Vehicles],[JG_reAssettype].[JG_reAssettype].[Fixtures&Fittings],[JG_reAssettype].[JG_reAssettype].[Test],[JG_reAssettype].[JG_reAssettype].[A]} , ALL)}"
-}

@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"All Groups",
-	"Alias":"Location Name",
-	"Expression":"TM1SubsetAll([Location])"
-}

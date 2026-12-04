@@ -1,3 +1,0 @@
-#region Epilog
-ReturnViewHandle('plan_Report','All');
-#endregion

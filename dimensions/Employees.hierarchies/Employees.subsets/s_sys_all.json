@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"s_sys_all",
-	"ExpandAbove":true,
-	"Expression":"TM1SubsetAll([Employees])"
-}

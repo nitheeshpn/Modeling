@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"MGNewTM1Set_Chinese",
-	"Alias":"BusinessUnit_ChineseTraditional",
-	"Expression":"TM1IGNORE_BADTUPLES {EXCEPT([plan_business_unit].[plan_business_unit].MEMBERS , {[plan_business_unit].[plan_business_unit].[10400],[plan_business_unit].[plan_business_unit].[10300]} , ALL)}"
-}

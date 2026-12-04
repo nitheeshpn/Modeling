@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"AF_Locations",
-	"Alias":"Location Name",
-	"Expression":"{ EXCEPT( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [Location] )}, 0)}, { [Location].[Budget Location] }) }"
-}

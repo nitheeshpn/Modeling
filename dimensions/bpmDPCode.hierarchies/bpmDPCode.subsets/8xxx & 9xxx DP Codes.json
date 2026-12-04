@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"8xxx & 9xxx DP Codes",
-	"Expression":"UNION ({TM1FILTERBYPATTERN( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [bpmDPCode] )}, 0)}, \"8*\")}, {TM1FILTERBYPATTERN( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [bpmDPCode] )}, 0)}, \"9*\")});{TM1SORT( {TM1SubsetBasis()}, ASC)}"
-}

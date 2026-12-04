@@ -1,6 +1,0 @@
-#region Prolog
-DIMENSIONDESTROY('RunPrompt');
-DIMENSIONCREATE('RunPrompt');
-
-
-#endregion

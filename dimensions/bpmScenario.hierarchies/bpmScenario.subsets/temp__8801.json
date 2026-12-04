@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"temp__8801",
-	"Expression":"TM1SubsetAll([bpmScenario])"
-}

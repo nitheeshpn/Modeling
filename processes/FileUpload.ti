@@ -1,4 +1,0 @@
-#region Prolog
-ASCIIOutput( '~/button_test.csv', pFile );
-ASCIIOutput( '^/button_test.csv', pFile );
-#endregion

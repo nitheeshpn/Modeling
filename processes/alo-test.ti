@@ -1,6 +1,0 @@
-#region Prolog
-sleep(P1);
-TextOutput('^/ActionButton_AdvancedOption_List.cma', 'P2', P2, 'P3', P3);
-TextOutput('~/ActionButton_AdvancedOption_List.cma', 'P2', P2, 'P3', P3);
-TextOutput('ActionButton_AdvancedOption_List.cma', 'P2', P2, 'P3', P3);
-#endregion

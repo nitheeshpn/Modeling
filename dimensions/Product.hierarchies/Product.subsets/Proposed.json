@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"Proposed",
-	"Expression":"{FILTER( {TM1SubsetBasis()}, [PriceMaster].([Measures_PriceMaster].[Status])@= 'Proposed' )}"
-}

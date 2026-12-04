@@ -1,6 +1,0 @@
-#region Prolog
-vPramName = 'pSleepTime';
-vPramValue = 300;
-vPramValue2 = '300';
-
-#endregion

@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"MDX_CurrentFinYear",
-	"Expression":"{ FILTER( \r{TM1SUBSETALL( [ Financial_Year] ) },[Financial_Year]. CurrentMember.Name = \r  [zSystemParameters].([zSystem_Parameters].[Current FinYear],[General_Measures].[String Value] ) )\r}\r}"
-}

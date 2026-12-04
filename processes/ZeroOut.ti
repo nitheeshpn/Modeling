@@ -1,8 +1,0 @@
-#region Prolog
-
-ViewZeroOut('plan_Control', 'System Parameters');
-Sleep(180000);
-CellPutS('Test', 'plan_Control','Data Source', 'Setting' );
-
-CellPutS('CAD', 'plan_Control','Corporate Currency', 'Setting' );
-#endregion

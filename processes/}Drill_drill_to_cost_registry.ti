@@ -1,5 +1,0 @@
-#region Epilog
-#****Begin: Generated Statements***
-ReturnViewHandle('Cost Registry','Default');
-#****End: Generated Statements****
-#endregion

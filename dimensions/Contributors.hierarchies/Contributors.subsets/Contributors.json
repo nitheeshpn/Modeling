@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"Contributors",
-	"Expression":"TM1SubsetAll([Contributors])"
-}

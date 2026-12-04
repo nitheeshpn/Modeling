@@ -1,6 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"zz1.01.62317Employees",
-	"Alias":"Name And Number",
-	"Expression":"{TM1SORT( {FILTER( {TM1SUBSETALL( [Employee] )}, [Employee].[EmployeeOrg] = \"1.01.62317\" )}, ASC)}"
-}

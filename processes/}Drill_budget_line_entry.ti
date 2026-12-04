@@ -1,5 +1,0 @@
-#region Epilog
-#****Begin: Generated Statements***
-#****End: Generated Statements****
-ReturnViewHandle('plan_BudgetPlanLineItem','Detail Budget Line Entry');
-#endregion

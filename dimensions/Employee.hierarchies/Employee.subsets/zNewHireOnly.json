@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"zNewHireOnly",
-	"Expression":"{TM1FILTERBYPATTERN( {TM1SUBSETALL( [Employee] )}, \"*.*.*-*\")}"
-}

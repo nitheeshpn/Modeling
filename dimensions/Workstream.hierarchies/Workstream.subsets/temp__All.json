@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"temp__All",
-	"Expression":"[Workstream].MEMBERS"
-}

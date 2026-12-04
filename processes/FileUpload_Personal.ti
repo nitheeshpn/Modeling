@@ -1,9 +1,0 @@
-#region Prolog
-ASCIIOutput( '~/button_test.csv', pFile );
-DatasourceNameForServer = '~/' | pFile;
-
-#endregion
-#region Data
-CellPutN(Value,'plan_BudgetPlan','FY 2004 Budget','UK','Direct','Sales','local','input','Jan-2004');
-
-#endregion

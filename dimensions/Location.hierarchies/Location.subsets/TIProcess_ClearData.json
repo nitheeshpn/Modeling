@@ -1,5 +1,0 @@
-{
-	"@type":"Subset",
-	"Name":"TIProcess_ClearData",
-	"Expression":"TM1SubsetAll([Location])"
-}
