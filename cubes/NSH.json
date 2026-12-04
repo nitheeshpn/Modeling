@@ -1,0 +1,21 @@
+{
+	"@type":"Cube",
+	"Name":"NSH",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('QC cMonths')"
+		},
+		{
+			"@id":"Dimensions('QC cVersions')"
+		},
+		{
+			"@id":"Dimensions('QC cYears')"
+		}
+	],
+	"Views@Code.links":
+	[
+		"NSH.views/pubnative.json",
+		"NSH.views/pubmdx.json"
+	]
+}
