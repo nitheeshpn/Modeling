@@ -1,0 +1,38 @@
+{
+	"@type":"Process",
+	"Name":"{fdf06c56-ceca-4247-8e5e-026a8107c54a}",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"{fdf06c56-ceca-4247-8e5e-026a8107c54a}.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"import_019b85ea-8e66-4f1c-a967-5fac01f70d63",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":".",
+		"asciiThousandSeparator":",",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":","
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pResult",
+			"Prompt":"Import count result file",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"plan_controls",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1778172765000233"
+}

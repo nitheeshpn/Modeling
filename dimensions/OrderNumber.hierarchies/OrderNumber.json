@@ -1,0 +1,23 @@
+{
+	"@type":"Hierarchy",
+	"Name":"OrderNumber",
+	"Elements":
+	[
+		{
+			"Name":"OrderOne",
+			"Type":"String"
+		},
+		{
+			"Name":"OrderTwo",
+			"Type":"String"
+		},
+		{
+			"Name":"OrderThree",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"OrderNumber.subsets/All Members.json"
+	]
+}

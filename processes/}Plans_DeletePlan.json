@@ -1,0 +1,29 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_DeletePlan",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_DeletePlan.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"",
+			"Value":"Plan A",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"}Plans",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "17888815710002",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

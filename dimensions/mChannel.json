@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"mChannel",
+	"Hierarchies@Code.links":
+	[
+		"mChannel.hierarchies/mChannel.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('mChannel')/Hierarchies('mChannel')"
+	}
+}

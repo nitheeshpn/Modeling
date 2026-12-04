@@ -1,0 +1,13 @@
+{
+	"@type":"Subset",
+	"Name":"Versions_PandL",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Actual')"
+		},
+		{
+			"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Forecast')"
+		}
+	]
+}

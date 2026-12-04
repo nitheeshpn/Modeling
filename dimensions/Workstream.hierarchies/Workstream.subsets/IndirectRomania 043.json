@@ -1,0 +1,35 @@
+{
+	"@type":"Subset",
+	"Name":"IndirectRomania 043",
+	"Alias":"Short Descriptiom",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('308-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('310-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('311-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('315-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('317-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('317-51')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('321-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('200-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('250-00')"
+		}
+	]
+}

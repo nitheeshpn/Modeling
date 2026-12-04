@@ -1,0 +1,18 @@
+{
+	"@type":"Cube",
+	"Name":"alias_double_quote",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('alias_quotes')"
+		},
+		{
+			"@id":"Dimensions('Month')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"alias_double_quote.views/alias_quotes.json"
+	]
+}

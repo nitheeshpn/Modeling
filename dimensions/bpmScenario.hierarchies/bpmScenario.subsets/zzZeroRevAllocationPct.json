@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzZeroRevAllocationPct",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Plan')"
+		}
+	]
+}

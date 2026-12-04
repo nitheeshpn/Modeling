@@ -1,0 +1,20 @@
+{
+	"@type":"Cube",
+	"Name":"mar27-cube1",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_chart_of_accounts')"
+		},
+		{
+			"@id":"Dimensions('plan_business_unit')"
+		},
+		{
+			"@id":"Dimensions('plan_version')"
+		},
+		{
+			"@id":"Dimensions('plan_time')"
+		}
+	],
+	"Views@Code.links":[]
+}

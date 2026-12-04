@@ -1,0 +1,99 @@
+{
+	"@type":"NativeView",
+	"Name":"Org-Performing",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Hourly Rate')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Work Hours')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Annual Salary')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Pct Increase')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Pct Promo Increase')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Home Org')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Last First Name')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Exempt Status')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Active Flag')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Term Date')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Labor Group Type')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('GLC')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Hire Date')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Effective Date')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Class Code')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('End Date')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Job Group Number')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Manager Id')"
+					},
+					{
+						"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')/Elements('Location Code')"
+					}
+				]
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Employee')/Hierarchies('Employee')"
+				},
+				"Alias":"Number And Name",
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('All Employees')"
+					}
+				]
+			}
+		}
+	],
+	"Titles":[],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

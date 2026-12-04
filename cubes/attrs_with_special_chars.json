@@ -1,0 +1,18 @@
+{
+	"@type":"Cube",
+	"Name":"attrs_with_special_chars",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('attrs_with_special_chars')"
+		},
+		{
+			"@id":"Dimensions('stringdim2')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"attrs_with_special_chars.views/attrs_with_special_chars.json"
+	]
+}

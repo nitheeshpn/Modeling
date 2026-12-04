@@ -1,0 +1,139 @@
+{
+	"@type":"Subset",
+	"Name":"KeyBrand",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Beer')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Beer: Tennent''s')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Addlestone')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Aldi')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Asda')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Bestway')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Blacksmiths Cider')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Blackthorn')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Booker')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Bulk')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Chapmans')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Cider Apple')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Diamond')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Doyles')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Firestorm')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Gaymers')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Havest')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Ice dragon')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: K')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Keanes')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Landmark')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Linden')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Londis')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Magners')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Millennium')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Morrisons')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Natch')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Netto')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Nisa')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Olde English')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Old Somerset')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Orchard')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Premium selection')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Red C')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Sir William Perry')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Somerfield')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Spar Cider')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Spectra')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Taunton')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Tesco')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Threshers')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: Waitrose')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Cider and Perry: White')"
+		}
+	]
+}

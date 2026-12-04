@@ -1,0 +1,17 @@
+{
+	"@type":"Cube",
+	"Name":"JG_123ABC",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('JG_123')"
+		},
+		{
+			"@id":"Dimensions('JG_ABC')"
+		}
+	],
+	"Views@Code.links":
+	[
+		"JG_123ABC.views/JG_AABC.json"
+	]
+}

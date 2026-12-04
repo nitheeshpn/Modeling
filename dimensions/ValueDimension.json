@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"ValueDimension",
+	"Hierarchies@Code.links":
+	[
+		"ValueDimension.hierarchies/ValueDimension.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('ValueDimension')/Hierarchies('ValueDimension')"
+	}
+}

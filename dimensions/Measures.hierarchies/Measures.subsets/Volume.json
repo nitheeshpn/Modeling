@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"Volume",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Sales In - Hectolitres')"
+		}
+	]
+}

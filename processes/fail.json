@@ -1,0 +1,13 @@
+{
+	"@type":"Process",
+	"Name":"fail",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"fail.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1758652792000178"
+}

@@ -1,0 +1,41 @@
+{
+	"@type":"Subset",
+	"Name":"Asia 070",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Asia 070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0599-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3065-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3066-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3167-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3168-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3269-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3370-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3471-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('4999-070')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('9992-070')"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+SetInputCharacterSet('TM1CS_ISO_8859_9');
+
+#endregion
+#region Metadata
+If(vType@='');
+vType='N';
+ElseIf(vType@='String' % vType@='S');
+vType='S';
+ElseIf(vType@='Numeric' % vType@='N');
+vType='N';
+ElseIf(vType@='Consolidated' % vType@='C');
+vType='C';
+Else;
+StringToNumber('IMPERROR_MT_'|vType);
+EndIf;
+If(vWeight@='');
+vWeight_num=1;
+Else;
+vWeight_num=StringToNumberEx(vWeight,'.',',');
+EndIf;
+vLastMember='';
+If(Child@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('JG_ abcImport','JG_ abcImport','',Child,vType);
+Else;
+If(HierarchyElementExists('JG_ abcImport','Leaves',Child)=1);
+StringToNumber('IMPERROR_CL_'|Child);
+EndIf;
+HierarchyElementInsert('JG_ abcImport','JG_ abcImport','',Child,'C');
+HierarchyElementComponentAdd('JG_ abcImport','JG_ abcImport',Child,vLastMember,vWeight_num);
+EndIf;
+vLastMember=Child;
+EndIf;
+If(Parent@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('JG_ abcImport','JG_ abcImport','',Parent,vType);
+Else;
+If(HierarchyElementExists('JG_ abcImport','Leaves',Parent)=1);
+StringToNumber('IMPERROR_CL_'|Parent);
+EndIf;
+HierarchyElementInsert('JG_ abcImport','JG_ abcImport','',Parent,'C');
+HierarchyElementComponentAdd('JG_ abcImport','JG_ abcImport',Parent,vLastMember,vWeight_num);
+EndIf;
+vLastMember=Parent;
+EndIf;
+
+#endregion

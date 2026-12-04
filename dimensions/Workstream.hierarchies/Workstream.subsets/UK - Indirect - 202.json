@@ -1,0 +1,14 @@
+{
+	"@type":"Subset",
+	"Name":"UK - Indirect - 202",
+	"Alias":"Short Descriptiom",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('Total Workstream by Group')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('202-00')"
+		}
+	]
+}

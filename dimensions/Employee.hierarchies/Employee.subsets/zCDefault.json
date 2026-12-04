@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"zCDefault",
+	"Alias":"Name And Number",
+	"Expression":"{ HIERARCHIZE( {TM1SUBSETALL( [Employee] )} ) }"
+}

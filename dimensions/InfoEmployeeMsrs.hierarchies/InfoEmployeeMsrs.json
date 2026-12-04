@@ -1,0 +1,140 @@
+{
+	"@type":"Hierarchy",
+	"Name":"InfoEmployeeMsrs",
+	"Elements":
+	[
+		{
+			"Name":"Hourly Rate",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Work Hours",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Annual Salary",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Default Increase",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Current Salary",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"New Hourly Rates",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"New Salary Amount",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"New Salary Less Holiday and Leave",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Pct Increase",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Next Review Month",
+			"Type":"String"
+		},
+		{
+			"Name":"Labor Group Type",
+			"Type":"String"
+		},
+		{
+			"Name":"Site",
+			"Type":"String"
+		},
+		{
+			"Name":"Benefit Type",
+			"Type":"String"
+		},
+		{
+			"Name":"Home Org",
+			"Type":"String"
+		},
+		{
+			"Name":"Work State",
+			"Type":"String"
+		},
+		{
+			"Name":"Last First Name",
+			"Type":"String"
+		},
+		{
+			"Name":"Exempt Status",
+			"Type":"String"
+		},
+		{
+			"Name":"Active Flag",
+			"Type":"String"
+		},
+		{
+			"Name":"Term Date",
+			"Type":"String"
+		},
+		{
+			"Name":"GLC",
+			"Type":"String"
+		},
+		{
+			"Name":"Hire Date",
+			"Type":"String"
+		},
+		{
+			"Name":"Class Code",
+			"Type":"String"
+		},
+		{
+			"Name":"End Date",
+			"Type":"String"
+		},
+		{
+			"Name":"Job Group Number",
+			"Type":"String"
+		},
+		{
+			"Name":"Manager Id",
+			"Type":"String"
+		},
+		{
+			"Name":"Location Code",
+			"Type":"String"
+		},
+		{
+			"Name":"Pct Promo Increase",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Effective Date",
+			"Type":"String"
+		},
+		{
+			"Name":"Employee Type",
+			"Type":"String"
+		},
+		{
+			"Name":"HeadCount",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Additional NH",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beginning Headcount",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Term Headcount",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

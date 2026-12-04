@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"N-Level Employees No Alias",
+	"Expression":"{TM1SORT( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [Employee] )}, 0)}, ASC)}"
+}

@@ -1,0 +1,88 @@
+{
+	"@type":"Subset",
+	"Name":"NatGrp",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('Total')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B77:1001 TCB - WELLPARK BREWERY - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('1002 - TCB - TRADETEAM - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('1090 - TCB - WELLPARK BREWERY - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('1099 - TCB - TRADETEAM - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2021 MGB - SHEPTON - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2021 - MGB - SHEPTON - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2070 MGB - SAMPLES - RTM - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2070 - MGB - SAMPLES - RTM - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2071 MGB - SAMPLES - Multiple Offs - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2071 - MGB - SAMPLES - Multiple Offs - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2072 MGB - SAMPLES - Multiple On Trade - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2072 - MGB - SAMPLES - Multiple On Trade - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2073 MGB - SAMPLES - Marketing - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2073 - MGB - SAMPLES - Marketing - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2074 MGB - SAMPLES - Commercial Ops - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2074 - MGB - SAMPLES - Commercial Ops - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2075 MGB - SAMPLES - Events - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2075 - MGB - SAMPLES - Events - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2076 MGB - SAMPLES - NDC- DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2076 - MGB - SAMPLES - NDC- DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B74:2078 MGB - SAMPLES - Commerce Ops- DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('2078 - MGB - SAMPLES - Commerce Ops- DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B86:3001 TENNENTS NI LTD - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('3002 - TENNENTS NI LTD - TRADETEAM - DP')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('B87:4001 BULMERS LTD - DIS')"
+		},
+		{
+			"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('4001 - BULMERS LTD - DIS')"
+		}
+	]
+}

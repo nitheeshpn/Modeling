@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"9003SGA",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('9003SGA')"
+		}
+	]
+}

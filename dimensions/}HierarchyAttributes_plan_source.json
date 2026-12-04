@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"}HierarchyAttributes_plan_source",
+	"Hierarchies@Code.links":
+	[
+		"}HierarchyAttributes_plan_source.hierarchies/}HierarchyAttributes_plan_source.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('}HierarchyAttributes_plan_source')/Hierarchies('}HierarchyAttributes_plan_source')"
+	}
+}

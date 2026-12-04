@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Italy 016",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Italy 016')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('1239-016')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('1240-016')"
+		}
+	]
+}

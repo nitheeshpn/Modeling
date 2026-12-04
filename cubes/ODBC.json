@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"ODBC",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('ODBC1')"
+		},
+		{
+			"@id":"Dimensions('ODBC2')"
+		}
+	],
+	"Views@Code.links":[]
+}

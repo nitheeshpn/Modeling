@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"}ElementSecStatus_plan_business_unit",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_business_unit')"
+		},
+		{
+			"@id":"Dimensions('}ElementSecStatus')"
+		}
+	],
+	"Views@Code.links":[]
+}

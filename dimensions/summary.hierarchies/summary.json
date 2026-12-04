@@ -1,0 +1,27 @@
+{
+	"@type":"Hierarchy",
+	"Name":"summary",
+	"Elements":
+	[
+		{
+			"Name":"total revenue",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"revenue",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"total revenue",
+			"ComponentName":"revenue",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"summary.subsets/All Members.json"
+	]
+}

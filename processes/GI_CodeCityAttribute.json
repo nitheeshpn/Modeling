@@ -1,0 +1,38 @@
+{
+	"@type":"Process",
+	"Name":"GI_CodeCityAttribute",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"GI_CodeCityAttribute.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"code-city.txt",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":".",
+		"asciiThousandSeparator":",",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":","
+	},
+	"Parameters":[],
+	"Variables":
+	[
+		{
+			"Name":"codecity",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"country",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1780660596000",
+	"UIData": "{\"MappingType\":\"members\",\"Dimension\":\"GI_CodeCityAttribute\",\"Hierarchy\":\"GI_CodeCityAttribute\",\"Recreate\":false,\"ElementMapping\":\"leaf\",\"Skips\":\"true,true,true\",\"Mappings\":[{\"id\":\"col0\",\"SourceType\":\"column\",\"Name\":\"codecity\",\"Type\":\"String\",\"Content\":\"ignore\"},{\"id\":\"col1\",\"SourceType\":\"column\",\"Name\":\"country\",\"Type\":\"String\",\"Content\":\"attribute\",\"Qualifier\":\"leaf\",\"Attribute\":\"Country\"},{\"id\":\"for1780660296023\",\"SourceType\":\"formula\",\"Name\":\"v1\",\"Type\":\"String\",\"Content\":\"element\",\"Formula\":\"v1 = SUBST( codecity, 5, 20 );\",\"PriorType\":\"String\",\"Qualifier\":\"leaf\"},{\"id\":\"for1780660298058\",\"SourceType\":\"formula\",\"Name\":\"v2\",\"Type\":\"Numeric\",\"Content\":\"attribute\",\"Formula\":\"v2 = StringToNumber( SUBST( codecity, 1, 3 ) );\",\"PriorType\":\"Numeric\",\"Qualifier\":\"leaf\",\"Attribute\":\"Code\"},{\"id\":\"for1780660299692\",\"SourceType\":\"formula\",\"Name\":\"v3\",\"Type\":\"String\",\"Content\":\"attribute\",\"Formula\":\"v3=v1;\",\"PriorType\":\"String\",\"Qualifier\":\"leaf\",\"Attribute\":\"City\"}]}"
+}

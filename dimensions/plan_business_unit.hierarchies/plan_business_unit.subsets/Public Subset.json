@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"Public Subset",
+	"Alias":"MEMBER_NAME",
+	"Expression":"TM1IGNORE_BADTUPLES {[plan_business_unit].[plan_business_unit].MEMBERS}"
+}

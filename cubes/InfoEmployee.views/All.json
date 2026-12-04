@@ -1,0 +1,30 @@
+{
+	"@type":"NativeView",
+	"Name":"All",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')"
+				},
+				"Expression":"TM1SubsetAll([InfoEmployeeMsrs])"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Employee')/Hierarchies('Employee')/Subsets('N-Level Employees No Alias')"
+			}
+		}
+	],
+	"Titles":[],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

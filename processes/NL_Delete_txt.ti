@@ -1,0 +1,3 @@
+#region Epilog
+ASCIIDelete( '123.txt' );
+#endregion

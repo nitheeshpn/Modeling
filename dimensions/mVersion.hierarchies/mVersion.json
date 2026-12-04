@@ -1,0 +1,212 @@
+{
+	"@type":"Hierarchy",
+	"Name":"mVersion",
+	"Elements":
+	[
+		{
+			"Name":"Budget",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Actual",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"google.getLEI=q",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"(function(_){var window=this",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"for(q=0",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"if(f){var g=f-1,h=c[g]",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"a.J=b",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return a!=null?a:b}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"this.j=this.D}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.D.prototype.jumpTo=_.D.prototype.na",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return a}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"g[h]=null",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"case function:h=!0",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"e.prototype.G=function(){if(this.C)return!1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"this.j==null?f.j(k):",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return e})",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return this}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"b.prototype.has=function(c){return this.i.has(c)}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return c}})",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"for(var c=0",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"var da=_.ba(function(a){return typeof a===number}),ca=_.ba(function(a){return typeof a===string}),fa=_.ba(function(a){return typeof a===boolean})",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.Qc=_.za()",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"if($c!=null&&$c>parseFloat(Yc)){Xc=String($c)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.M=function(a,b,c,d){c=c===void 0?:c",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"var Dd=function(a){this.J=_.x(a)}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"this.C=new _.Nd",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.Xd=function(){this.i={}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"d.l=[]",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"width:30px}.gb_pb.gb_W:active,.gb_pb.gb_W:hover{-webkit-box-shadow:none",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"if(!b)return null",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"c.length>=12288&&",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"</script></form><div style=font-size:83%;min-height:3.5em><br></div><span id=footer><div style=font-size:10pt><div style=margin:19px auto;text-align:center id=WqQANb><a href=/intl/en/ads/>Advertising</a><a href=/services/>Business Solutions</a><a href=/intl/en/about.html>About Google</a></div></div><p style=font-size:8pt;color:#636363>&copy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"for(var b in this.i)this.i[b].Me()&&this.i[b].Va(a)}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.ze=function(a){this.rk=a}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return(b=b&&b!=*?String(b).toUpperCase():)||c?a.querySelectorAll(b+(c?.+c:)):a.getElementsByTagName(*)}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"return b==a}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"_.B(_.Nj,_.S)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"var b=_.Ze(style,document)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"var amd=1000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"google.bx||google.lx()}function r(a,b){b&&(a.src=b)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"function w(){for(var a=document.getElementsByTagName(img),b=0,d=a.length",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"window._s = window._s || {}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"else if(A==25)x-=8,r.push((B=X>>x,(B|255)-2*(B&-256)+(B|-256)-(~B|255))),A=79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"b.prototype.toString=function(){return this.i}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"while(!k.done)})}",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"b=a.m",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"e=a.t.sgls",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"a:{if(window.st&&(b=window.st(location.href)))break a",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M(c,sg_ss,encodeURIComponent(a))",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"if(sclm){var Y",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Version",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

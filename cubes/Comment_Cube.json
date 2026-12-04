@@ -1,0 +1,18 @@
+{
+	"@type":"Cube",
+	"Name":"Comment_Cube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_lines')"
+		},
+		{
+			"@id":"Dimensions('plan_report')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"Comment_Cube.views/Default.json"
+	]
+}

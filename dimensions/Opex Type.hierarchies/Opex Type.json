@@ -1,0 +1,36 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Opex Type",
+	"Elements":
+	[
+		{
+			"Name":"TOTAL COSTS",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0000 NON-PROJECT COSTS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1111 PROJECT COSTS",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"TOTAL COSTS",
+			"ComponentName":"0000 NON-PROJECT COSTS",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL COSTS",
+			"ComponentName":"1111 PROJECT COSTS",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Opex Type.subsets/All Members.json"
+	]
+}

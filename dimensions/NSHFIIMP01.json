@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"NSHFIIMP01",
+	"Hierarchies@Code.links":
+	[
+		"NSHFIIMP01.hierarchies/NSHFIIMP01.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('NSHFIIMP01')/Hierarchies('NSHFIIMP01')"
+	}
+}

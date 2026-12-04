@@ -1,0 +1,15 @@
+{
+	"@type":"Cube",
+	"Name":"CLIENT_PREFERENCE",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Clients')"
+		},
+		{
+			"@id":"Dimensions('client_preference_m')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":[]
+}

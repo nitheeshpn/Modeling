@@ -1,0 +1,16 @@
+{
+	"@type":"Subset",
+	"Name":"OverRide",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('OverRiderRate')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('OverRiderValue')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Selling Price (Customer Cost)')"
+		}
+	]
+}

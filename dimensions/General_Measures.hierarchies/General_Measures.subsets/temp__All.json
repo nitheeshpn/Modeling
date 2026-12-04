@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"temp__All",
+	"Expression":"[General_Measures].MEMBERS"
+}

@@ -1,0 +1,86 @@
+{
+	"@type":"NativeView",
+	"Name":"view1",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Time')/Hierarchies('Time')/Subsets('Months')"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Versions')/Hierarchies('Versions')/Subsets('Versions_FC')"
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Contributors')/Hierarchies('Contributors')"
+				},
+				"Expression":"{[Contributors].[Contributors].[Total], [Contributors].[Contributors].[Charles WILLIAMSON], [Contributors].[Contributors].[Dominic CONWAY], [Contributors].[Contributors].[Intercompany], [Contributors].[Contributors].[Joanne UMBERS], [Contributors].[Contributors].[Magners GB Marketing], [Contributors].[Contributors].[Mark BOULOS]}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Total')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Customer')/Hierarchies('Customer')"
+				},
+				"Expression":"{[Customer].[Customer].[Total], [Customer].[Customer].[000 Cognos - National Group], [Customer].[Customer].[003 ALDI], [Customer].[Customer].[004 ANHEUSER BUSCH INBEV], [Customer].[Customer].[005 ASDA], [Customer].[Customer].[006 BARGAIN BOOZE], [Customer].[Customer].[008 BESTWAY], [Customer].[Customer].[009 BOOKER GROUP], [Customer].[Customer].[010 BULK & OTHERS], [Customer].[Customer].[011 C & C OTHERS], [Customer].[Customer].[012 CANADA], [Customer].[Customer].[013 CARIBBEAN], [Customer].[Customer].[018 Convenience Others], [Customer].[Customer].[019 COOP], [Customer].[Customer].[021 COORS], [Customer].[Customer].[023 COSTCO], [Customer].[Customer].[025 CYPRUS], [Customer].[Customer].[026 FINLAND], [Customer].[Customer].[030 GIBRALTAR], [Customer].[Customer].[032 HONG KONG], [Customer].[Customer].[033 HUK], [Customer].[Customer].[035 HUNGARY], [Customer].[Customer].[036 ICELAND STORES], [Customer].[Customer].[037 Inter-company], [Customer].[Customer].[038 JAPAN], [Customer].[Customer].[039 JD WETHERSPOON], [Customer].[Customer].[041 LANDMARK GROUP], [Customer].[Customer].[043 LATVIA], [Customer].[Customer].[044 LIDL], [Customer].[Customer].[046 MAJESTIC WINES], [Customer].[Customer].[047 MAKRO], [Customer].[Customer].[048 MALAYSIA], [Customer].[Customer].[049 MALTA], [Customer].[Customer].[051 MATTHEW CLARK WHOLESALE], [Customer].[Customer].[055 MORRISONS], [Customer].[Customer].[056 MUSGRAVE], [Customer].[Customer].[058 NETTO], [Customer].[Customer].[060 NISAWAY], [Customer].[Customer].[062 NON SALES RELEASE], [Customer].[Customer].[064 NORTHERN IRELAND], [Customer].[Customer].[065 NOVUS LEISURE], [Customer].[Customer].[074 REGIONAL BREWERS], [Customer].[Customer].[077 RON MACKIE SELL OFF], [Customer].[Customer].[080 SAINSBURYS], [Customer].[Customer].[083 SPAIN], [Customer].[Customer].[084 SPAR RETAIL], [Customer].[Customer].[086 SPECIALIST], [Customer].[Customer].[088 SUNDRY], [Customer].[Customer].[089 SWEDEN], [Customer].[Customer].[091 TESCO], [Customer].[Customer].[093 THAILAND], [Customer].[Customer].[094 TODAY'S], [Customer].[Customer].[096 Middle East], [Customer].[Customer].[097 USA], [Customer].[Customer].[098 WAITROSE], [Customer].[Customer].[099 WAVERLEY TBS], [Customer].[Customer].[101 PALMER & HARVEY], [Customer].[Customer].[103 SUPER REGIONALS], [Customer].[Customer].[104 ON TRADE TRAVEL RETAIL], [Customer].[Customer].[105 CARLSBERG UK], [Customer].[Customer].[107 RESTAURANTS], [Customer].[Customer].[108 TRADE TEAM], [Customer].[Customer].[111 SAMPLES], [Customer].[Customer].[112 On Trade Wholesale – National], [Customer].[Customer].[113 On Trade Wholesale – Regional]}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('Total')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Product')/Hierarchies('Product')"
+				},
+				"Expression":"{[Product].[Product].[Total], [Product].[Product].[Beer], [Product].[Product].[Cider and Perry], [Product].[Product].[Dry Goods], [Product].[Product].[FABS], [Product].[Product].[Spirits]}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Total')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Measures')/Hierarchies('Measures')/Subsets('Volume')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Sales In - Hectolitres')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"",
+	"ViewExtractSkipRuleValues": false,
+	"ViewExtractSkipConsolidatedValues": true,
+	"ViewExtractSkipZeroes": true,
+	"IsSuppressComputeOnOpen": false,
+	"IsAutocalculate": true,
+	"IsDeferComputeOnLeafDataEntry": false
+}

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"summary",
+	"Hierarchies@Code.links":
+	[
+		"summary.hierarchies/summary.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('summary')/Hierarchies('summary')"
+	}
+}

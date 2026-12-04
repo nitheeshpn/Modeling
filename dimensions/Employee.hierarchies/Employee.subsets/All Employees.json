@@ -1,0 +1,11 @@
+{
+	"@type":"Subset",
+	"Name":"All Employees",
+	"Alias":"Number And Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('All Employees')"
+		}
+	]
+}

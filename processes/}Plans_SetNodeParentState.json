@@ -1,0 +1,47 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_SetNodeParentState",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_SetNodeParentState.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pTask",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pNode",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pState",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"}Plans",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "178888157100050",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

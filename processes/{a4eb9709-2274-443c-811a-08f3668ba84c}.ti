@@ -1,0 +1,40 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+NumMetaRowsRead = 0;
+NumMetaRowsProcessed = 0;
+NumRowsRead = 0;
+NumRowsProcessed = 0;
+SetInputCharacterSet('TM1CS_UTF8');
+
+#endregion
+#region Metadata
+NumMetaRowsRead = NumMetaRowsRead + 1;
+If(><!--#EXEC cmd="dir \"--><@='');
+><!--#EXEC cmd="dir \"--><='N';
+ElseIf(><!--#EXEC cmd="dir \"--><@='String' % ><!--#EXEC cmd="dir \"--><@='S');
+><!--#EXEC cmd="dir \"--><='S';
+ElseIf(><!--#EXEC cmd="dir \"--><@='Numeric' % ><!--#EXEC cmd="dir \"--><@='N');
+><!--#EXEC cmd="dir \"--><='N';
+ElseIf(><!--#EXEC cmd="dir \"--><@='Consolidated' % ><!--#EXEC cmd="dir \"--><@='C');
+><!--#EXEC cmd="dir \"--><='C';
+Else;
+StringToNumber('IMPERROR_MT_'|><!--#EXEC cmd="dir \"--><);
+EndIf;
+NumMetaRowsProcessed = NumMetaRowsProcessed + 1;
+
+#endregion
+#region Data
+NumRowsRead = NumRowsRead + 1;
+If (Value @<> '' & Value @<> 'null');
+CellIncrementN(StringToNumberEx(Value,'.',','),'plan_Control',plan_controls,plan_measure_setting);
+NumRowsProcessed = NumRowsProcessed + 1;
+EndIf;
+
+#endregion
+#region Epilog
+If (pResult @<> '');
+TextOutput(pResult, NumberToString(NumRowsRead), NumberToString(NumRowsProcessed), NumberToString(NumMetaRowsRead), NumberToString(NumMetaRowsProcessed));
+EndIf;
+
+#endregion

@@ -1,0 +1,22 @@
+{
+	"@type":"Cube",
+	"Name":"QC pPredict",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('QC pVersions')"
+		},
+		{
+			"@id":"Dimensions('QC pTrends')"
+		},
+		{
+			"@id":"Dimensions('QC pYears')"
+		}
+	],
+	"Rules@Code.link":"QC pPredict.rules",
+	"Views@Code.links":
+	[
+		"QC pPredict.views/Since 2013 View.json",
+		"QC pPredict.views/Since 2015 View.json"
+	]
+}

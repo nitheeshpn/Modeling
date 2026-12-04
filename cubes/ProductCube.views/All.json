@@ -1,0 +1,38 @@
+{
+	"@type":"NativeView",
+	"Name":"All",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('OrderNumber')/Hierarchies('OrderNumber')/Subsets('All Members')"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Stores')/Hierarchies('Stores')/Subsets('All Members')"
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('ProductAttribute')/Hierarchies('ProductAttribute')/Subsets('All Members')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('ProductAttribute')/Hierarchies('ProductAttribute')/Elements('Product')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

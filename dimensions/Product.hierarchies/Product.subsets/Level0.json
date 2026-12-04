@@ -1,0 +1,1654 @@
+{
+	"@type":"Subset",
+	"Name":"Level0",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400076 CALEDONIA BEST 3.2%25 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400107 CALEDONIA SMOOTH4%25 11G KEG IRE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400037 HENDRYS 6x4x440ml CAN EURO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('A00005 HENDRYS 6x4x440ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400095 MORRISONS LAGER 2%25 6X4X440ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('005002 T.1885 50L KEG FRA/CANADA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('079332 Ten 1885 6X4 NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400057 T.1885 6x4x500ml CAN TRAY AUS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400060 T.1885 6x4x500ml CAN USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400061 T.1885 50L KEG USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400103 T.1885 RT HG BRIGHT IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400201 T.1885 5%25 25L KEG ITALY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('004723 T.80 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('002682 T.LAGER RT SG BRIGHT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('011703 T.LAGER 11G KEG (IRE)')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('012041 XT.LAGER 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('012319 XT.LAGER 22G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('012513 XT.LAGER 50L KEG ULL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('02189X XT.LAGER 3x8x500ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('028347 XT.LAGER 6x4x500ml CAN STC EP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('032859 XT.LAGER 1x20x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('035262 XT.LAGER 1x20x275ml NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('047996 XT.LAGER 6x4x568ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('053872 XT.LAGER 4x6x500ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('054283 XT.LAGER 2x12x500ml CAN STC')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('054836 XT.LAGER 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('056383 XT.LAGER 3x8x440ml CAN STC')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('061417 XT.LAGER 4x6x440ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('061484 XT.LAGER 2x12x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('061492 XT.LAGER 6x4x440ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('061875 XT.LAGER 1x18x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('064637 XT.LAGER 1x24x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('077860 XT.LAGER 1x15x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('078603 XT.LAGER 3x8x500ml CAN PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('079537 XT.LAGER 3x8x500ml CAN PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('082228 XT.LAGER 3x8x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('089818 XT.LAGER 3x8x440ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('089893 XT.LAGER 4x6x500ml CAN WRAP PM')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('09000X T.LAGER 22G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('090425 T.LAGER 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('091634 XT.LAGER 50L KEG ULL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('097853 XT.LAGER 4x6x500ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('097977 XT.LAGER 3x8x440ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('099317 T.LAGER RT HG BRIGHT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('100749 T.LAGER RT HG BRIGHT (IRE)')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('102407 XT.LAGER 1x12x550ml NRB TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('115554 XT.LAGER 1x12x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400001 T.LAGER 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400002 T.LAGER 6x4x440ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400003 T.LAGER 6x4x568ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400004 T.LAGER 4x6x500ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400005 T.LAGER 4x6x440ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400006 T.LAGER 2x12x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400007 XT.LAGER 1x18x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400008 XT.LAGER 1x24x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400009 T.LAGER 1x15x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400010 T.LAGER 3x8x440ml CAN WRAP PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('4000112 XTLS ART SG BRTK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400013 T.LAGER 6x4x500ml CAN EURO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400014 T.LAGER 1x12x550ml NRB TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400015 T.LAGER 1x12x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400016 T.LAGER 1x20x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400022 T.LAGER 4x6x500ml CN WP PM ROI')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400023 T.LAGER 2x10x440ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400024 XT.LAGER 1x10x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400035 T.LAGER 6x4x500ml CAN WRAP PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400050 T.LAGER 6x4x440ml CAN EURO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400066 T.LAGER 1x15x330ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400080 T.LAGER RT TN4 SG BRIGHT TITP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400104 TLS RT SG BRIGHT IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400112 TLS ART SG BTRK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400139 T.LAGER 3X8 CAN PMP £8.00')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400140 T.LAGER 2x12x440ml CAN VITAL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400141 T.LAGER 1x15x440ml CAN VITAL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400145 T.LAGER 4x6x500ml CN WP PM ROI')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400146 CRP SG BRG IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400147 CRA HG BRT IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('A00017 XT.LAGER 3x8x440ml CAN WRAP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('090026 T.LAGER 11G KEG SPAIN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400142 T.LAGER FRANCE 30 LTR KEG 5%25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('004790 T.60 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('023547 T85 ART SG BRT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('023574 T85 ART SG BRT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('038237 T85 ART SG BRTK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400105 T.SCOTCH ALE RT SG BRT IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400111 T.SCOTCH ALE ART SG BRTK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400202 T.SCOTCH ALE 9%25 25L KEG ITALY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('011924 T.SPEC 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('054860 XT.SPEC 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('055174 XT.SPEC 2x12x500ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400018 T.SPEC 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400019 T.SPEC 2x12x500ml CAN MPACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400020 XT.SPEC 6x4x500ml CAN EUR')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('055255 XT.SWEET 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('055336 XT.SWEET 6x4x275ml NRB TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400017 T.SWEET 6x4x500ml CAN TRAY')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('004715 XT.VELVET 11G KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('011975 XT.VELVET 50L KEG ULL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('047147 XT.VELVET 1x24x440ml CAN DFC')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('050962 XT.VELVET 4x6x440ml CAN DFC')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('164371 TENN ORIG EXP 4.7%25 6X4 330 PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('164419 TENN ORIG EXP 4.7%25 1X20X300ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400108 TENN ORIG EXP 4.7%25 2x10x440ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400109 TENN ORIG EXP 4.7%25 6X4X 440ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('M10010 TENN ORIG EXP 4.7%25 4 X 6 X 300')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('M10011 TENN ORIG EXP 4.7%25 4x6x300 PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('M10012 TENN ORIG EXP 4.7%25 12 X300ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('M10013 TENN ORIG EXP 4.7%25 1X20 X300ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400200 T.EXTRA STRONG 9.3%25 25L KEG IT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000523 ADDLESTONES CLOUDY KEG 45LX1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017801 ADDLESTONES 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020420 ADDLESTONES 568x12 Retail')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020895 ADDLESTONES 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021909 ADDLESTONES 500x8')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023002 ALDI STRAWBERRY 568X12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024942 ORCH PREM ORIG CIDER 12x568ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024943 ORCH PREM PEAR CIDER 12x568ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021565 TAURUS 2Lx192')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021727 TAURUS 2Lx192xDUS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021781 TAURUS 500x24 Cans')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022650 TAURUS 440x12 Take Home Pack')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022789 TAURUS 440x12 CHRISTMAS THP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023080 TAURUS 500x24 CANS (IRELAND)')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019609 ASDA IRISH STYLE CIDER 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018173 COUNTRY CHOICE 6x2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019895 COUNTRY CHOICE 6x2L PMP £1.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021024 COUNTRY CHOICE 2Lx6 PMP £1.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022509 COUNTRY CHOICE 2Lx6 PMP £1.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023421 COUNTRY CHOICE 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023585 COUNTRY CHOICE 3Lx4 PMP £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023586 COUNTRY CHOICE 2Lx6 PMP £2.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023918 COUNTRY CHOICE 3Lx4 PMP £3.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023929 COUNTRY CHOICE 2Lx6 PMP £2.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024833 COUNTRY CHOICE 3Lx4 PMP £3.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024834 COUNTRY CHOICE 2Lx6 PMP £2.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006777 WHITE ACE (BEST/BAT PMP) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019891 WHITE ACE 12x1L PMP £1.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019892 WHITE ACE 4x3L PMP £2.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019893 WHITE ACE 6x2L PMP £2.09')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019894 WHITE ACE 500x24 PMP 65p')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021020 WHITE ACE 2Lx6 PMP £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021021 WHITE ACE 3Lx4 PMP £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021022 WHITE ACE 1Lx12 PMP £1.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021023 WHITE ACE 500x24 PMP 69p')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022506 WHITE ACE 1Lx12 PMP £1.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022507 WHITE ACE 500x24 PMP 75p')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022508 WHITE ACE 4x3L PMP £3.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022520 WHITE ACE 2Lx6 PMP £2.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023580 WHITE ACE 500MLx24 PMP £0.79')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023581 WHITE ACE 3Lx4 PMP £3.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023582 WHITE ACE 1Lx12 PMP £1.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023583 WHITE ACE 2Lx6 PMP £2.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023914 WHITE ACE 1Lx12 PMP £1.55')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023915 WHITE ACE 2Lx6 PMP £2.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023917 WHITE ACE 3Lx4 PMP £3.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023920 WHITE ACE 500MLx24 PMP £0.85')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024835 WHITE ACE 500MLx24 PMP £0.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024836 WHITE ACE 1Lx12 PMP £1.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024837 WHITE ACE 3Lx4 PMP £3.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024838 WHITE ACE 2Lx6 PMP £2.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006286 WILD OAK (BESTWAY/BAT) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021025 WILD OAK 2Lx6 PMP £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022499 WILD OAK 2Lx6 PMP £2.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023584 WILD OAK 2Lx6 PMP £2.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023931 WILD OAK 2Lx6 PMP £2.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000743 BLACKSMITH CIDER 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006807 BLACKTHORN 50L KEG BLACKMATS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006912 BLACKTHORN 30L KEG EXP 4.7%25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00014073 XBLACKTHORN 6x2L PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016818 BLACKTHORN 24x500ml C FIN 4.7%25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017555 XBLACKTHORN 3x8x440ml CAN PM')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017612 BLACKTHORN 50L KEG EXP 4.7%25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017992 XBLACKTHORN 2x10x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018729 BLACKTHORN  BULK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018737 XBLACKTHORN 6x2L PET PM £2.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018749 XBLACKTHORN 4x6x440ml CAN 6/4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019326 BLACKTHORN 6x4x330ml NRB USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019926 XBLACKTHORN 4x3L PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019935 XBLACKTHORN 2x12x440ml C 2/£12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020700 XBLACKTHORN 3x8x440ml CAN PM£5')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020701 XBLACKTHORN 3x8x500ml  PM£5.50')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020891 XBLACKTHORN 6x2L PET PM £2.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021822 BLACKTHORN 2x10x440ml C FRIDGE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021823 XBLACKTHORN 15x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021827 BLACKTHORN 30L KEG EURO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021831 BLACKTHORN 6x2L PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021836 BLACKTHORN 4x3L PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021840 XBLACKTHORN 3x8x440ml  PM£5.50')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021862 BLACKTHORN 6x4x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021863 BLACKTHORN 6x4x500ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021870 XBLACKTHORN 3x8x500ml  PM£6.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021898 BLACKTHORN 50L KEG UK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021899 XBLACKTHORN 3x8x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021908 XBLACKTHORN 6x2L PET PM £3.09')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022410 XBLACKTHORN 24x440ml CAN SLAB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022411 XBLACKTHORN 24x440ml CAN 24/15')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022427 XBLACKTHORN 15x440ml CAN EUR')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022865 BLACKTHORN 24x500ml CAN USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023030 XBLACKTHORN 3x8x500ml  PM£6.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023031 XBLACKTHORN 6x2L PET PM £3.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023032 XBLACKTHORN 3x8x440ml  PM£5.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023275 BLACKTHORN 30L KEG 4.7%25 ECOKEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023592 XBLACKTHORN 3x8x440ml  PM£6.20')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023593 XBLACKTHORN 6x4x500ml  PM£3.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023594 XBLACKTHORN 3x8x500ml  PM£6.95')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023595 XBLACKTHORN 6x2L PET PM £3.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023867 BLACKTHORN 15x440ml CAN NEW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023876 BLACKTHORN 6x2L PET PM £3.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023922 BLACKTHORN 3x8x500ml C PM£6.85')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024726 BLACKTHORN 2x12x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024847 BLACKTHORN 6x2L PET PM £3.65')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024852 BLACKTHORN 3x8x500ml  PM £7.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001242 RT BLACKTHORN USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001849 RT BLACKTHORN BULK CIDER -JERS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000691 BTHOR DRY 44Cx24 6PK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000712 BLACKTHORN DRY 24x500ml  CANDA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006447 XBLACKTHORN DRY 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006450 BLACKTHORN DRY 50L KEG EXP 6%25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006483 BLACKTHORN DRY 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006910 BLACKTHORN DRY 6x1L NRB USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006915 XBLACKTHORN DRY 24x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006916 XBLACKTHORN DRY 24x440mlXF CN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006917 XBLACKTHORN DRY 18x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006922 XBLACKTHORN DRY 24x275ml NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006946 XBLACKTHORN DRY 2x12x440ml CN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017699 XBLACKTHORN DRY  BULK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023479 BLACKTHORN DRY 6x4x500ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023740 BLACKTHORN DRY 2x12x440ml CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006774 CARBON WHITE (BOOKER) 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006819 CARBON WHITE (BOOKER) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021480 CARBON WHITE 1Lx12 pmp £1.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021481 CARBON WHITE 2Lx6 pmp £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001324 RT BASE VINTAGE 11%25 BSNPPJ11')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016909 DRY PERRY BULK 1Lx1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018528 BULK WHITE CIDER')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018529 BULK AMBER CIDER')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019286 CIDER APPLE CONC SALES')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020549 CIDER APPLE SALES')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021626 UBL CIDER APPLE CONCENTRATE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022938 CARNABY BROWN BULK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019169 CHAPMANS CIDER 12x568')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019320 CHAPMANS CIDER 330ml x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022471 CHAPMANS FRUIT CIDER 500x8')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001042 RT CIDER APPLE CONC 71 BRIX')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006540 DIAMOND BLACK (4.7%25) 275x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006885 DIAMOND BLACK (4.7%25) 275x6x4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000702 DIAMOND WHITE 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006842 DIAMOND WHITE NRB 275x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006844 DIAMOND WHITE CAN 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006845 DIAMOND WHITE (+13.5%25) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018518 DIAMOND WHITE 6x2L PMP £2.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018745 DIAMOND WHITE 4x6x440 6for4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020892 DIAMOND WHITE 6x2L PMP £2.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021828 DIAMOND WHITE 500x4x6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022500 DIAMOND WHITE 2Lx6 PMP £2.95')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023018 DIAMOND WHITE 2Lx6 PMP £3.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023587 DIAMOND WHITE 2Lx6 PMP £3.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024848 DIAMOND WHITE 2Lx6 PMP £3.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020551 DOYLES CIDER  568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022312 DOYLES PEAR CIDER 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000666 FIRESTORM (PMP) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024969 GAYMER APPLE 12 X 500 ML BTL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001711 RT GAYMERS ORIGINAL SYRUP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001820 RT GAYMERS ORIGINAL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023362 GAYMERS FRUIT 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020928 GAYMERS ORIG 24x500ml PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022087 BOURNE GAYMERS 50L KEG - MCW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022088 BOURNE GAYMERS 500x24 PET-MCW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020684 GAYMERS PEAR 12x568ml NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021112 GAYMERS PEAR BULK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024972 GAYMERS PEAR 12 X 500ML BTL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024973 GAYMERS PEAR 4X6X330ML CAN PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024974 GAYMERS PEAR 6 X 4 X 440ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001811 RT GAYMERS PEAR SYRUP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001812 RT GAYMERS PEAR')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018706 HARVEST VALLEY CIDER 6x2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000511 ICE DRAGON 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000520 ICE DRAGON 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000534 ICE DRAGON (+13.5%25) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000706 ICE DRAGON 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000521 K CIDER CAN 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000536 K CIDER (+13.5%25) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021825 K CIDER CAN 500x4x6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023872 K CIDER 500x8')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021096 KEANES CIDER 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006187 HERITAGE CIDER (LANDMARK) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006189 HERITAGE CIDER(LANDMARK)500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006508 ERIDGE VALE STR (6%25ABV) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017695 ERIDGE VALE 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018712 ERIDGE VALE 6x2L P/M £2.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021029 ERIDGE VALE 2Lx6  pmp £1.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021030 ERIDGE VALE 3Lx4  pmp £2.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021104 ERIDGE VALE 500x24 pmp 65p')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022543 ERIDGE VALE 500x24 PMP £0.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022544 ERIDGE VALE 2Lx6 PMP £2.09')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022545 ERIDGE VALE 3Lx4 PMP £3.15')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023569 ERIDGE VALE 3Lx4 £3.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023570 ERIDGE VALE 500x24 PMP £0.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023571 ERIDGE VALE 2Lx6 PMP £2.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023916 ERIDGE VALE 2Lx6 PMP £2.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023919 ERIDGE VALE 3Lx4 £3.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023936 ERIDGE VALE 500x24 PMP £0.79')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024840 ERIDGE VALE 500x24 PMP £0.82')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024841 ERIDGE VALE 2Lx6 PMP £2.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024842 ERIDGE VALE 3Lx4 £3.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006333 WHITE STORM 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006818 WHITE STORM 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006852 WHITE STORM (LANDMARK) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019953 WHITE STORM 12x1L pmp £1.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019974 WHITE STORM  6x2L  pmp £2.09')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020871 OLDE ENGLISH 3Lx4 PMP £3.79')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021078 WHITE STORM 500x24 pmp 69p')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021079 WHITE STORM 1Lx12 pmp £1.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022546 WHITE STORM 1Lx12 PMP £1.39')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022547 WHITE STORM 2Lx6 PMP £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022548 WHITE STORM 3Lx4 PMP £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022581 WHITE STORM 500x24 PMP £0.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023572 WHITE STORM 1Lx12 PMP £1.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023573 WHITE STORM 3Lx4 PMP £3.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023574 WHITE STORM 500x24 PMP £0.79')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023575 WHITE STORM 2Lx6 PMP £2.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023908 WHITE STORM 2Lx6 PMP £2.59')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023913 WHITE STORM 3Lx4 PMP £3.65')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023921 WHITE STORM 500x24 PMP £0.85')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024843 WHITE STORM 2Lx6 PMP £2.69')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024844 WHITE STORM 3Lx4 PMP £3.79')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024845 WHITE STORM 1Lx12 PMP £1.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024846 WHITE STORM 500x24 PMP £0.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024949 WHITE STORM 1.125L PET 12.5%25EF')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024950 WHITE STORM 2.25L PET 12.5%25 EF')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019954 LINDEN VILLAGE 6x2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00001596 LONDIS AMBER 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00001598 LONDIS AMBER 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00001599 LONDIS AMBER 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00001604 LONDIS WHITE 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00001605 LONDIS WHITE 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023424 MAGNERS GOLDEN KEG 50Lx1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024327 MAGNERS GOLD DRAUGHT 24x275ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000169 MAGNERS GOLDEN DR TINPRK 50LT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('RT001922 RT MAGNERS GOLDEN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000006 MAGNERS LIGHT 24x330ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000158 MAGNERS LTE 6*4*330ML 4/3PROMO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000011 MAGNERS MID 12x568ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023827 MAGNERS CIDER 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024933 MAGNERS ORIGINAL 2x10 x 440ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024959 MAG ORIG & MAG PEAR XMAS FDSU')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('175000 MAGNERS CN440MP 02X12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000001 MAGNERS 1x12x440ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000002 MAGNERS 24x330ML CAN AIRLINE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000003 MAGNERS ORIG 24x500ML USA CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000004 MAGNERS 2x12x440ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000005 MAGNERS 3x8x440ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000007 MAGNERS 3x8x500ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000008 MAGNERS ORIG DR INT''L 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000009 MAGNERS ORIG 12x568ML NI')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000010 MAGNERS ORIG 24x500ML NI CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000012 MAGNERS ORIG DRAUGHT- BULK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000016 MAGNERS 24x440ML CAN PACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000017 MAGNERS ORIG 12x568ML ON-T')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000018 MAGNERS 12x750ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000019 MAGNERS ORIG 24x330ML USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000020 MAGNERS LIGHT 6x4x330ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000021 MAGNERS 4x6x330ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000023 MAGNERS LIGHT 24x500ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000024 MAGNERS ORIG 6x750ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000025 MAGNERS 6x1LTR')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000026 MAGNERS ORIG 6x4x330ML AUSTRAL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000027 MAGNERS 6x4x330ML 4/3 PROMO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000028 MAGNERS 6x4x330ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000030 MAGNERS 6x568ML RETAIL PACK')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000031 MAGNERS ORIG 6x4x330ML INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000032 MAGNERS 3x8x440ML GB CAN PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000033 MAGNERS ORIG 24x500ML FINLAND')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000035 MAGNERS 2x10x330ML BOTTLE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000036 MAGNERS ORIG 12x568ML INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000037 MAGNERS ORIG 24x330ML INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000038 MAGNERS ORIG 24x500ML FINLAND')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000043 MAGNERS ORIG 12x568ML AUSTRALI')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000044 MAGNERS ORIGINAL 12x568 GB LCO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000045 MAGNERS ORIG 12x568 BAR CODED')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000048 MAGNERS ORIG 30LT IN 50LT KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000049 MAGNERS ORIG 30LT KEG INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000050 MAGNERS 8x568ML BOTTLE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000142 MAGNERS NRB 24 X 330ML NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000143 MAGNERS 24x500ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000144 MAGNERS 330ml LONG-NECK PET')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000147 MAGNERS NRB 12 X 568ML NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000159 MAGNERS 3x8x500ml CAN + T-SHIR')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000162 MAGNERS 6X4X500ML PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000165 1L MAGNERS ORIGINAL LIGHTWEIGH')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000166 330ML MAGNERS ORIG 2X12 PK CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000181 MAGNERS ORIG 24x330ML PET NEW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000185 MAGNERS ORIG 24x500ML PMP 5.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024853 MAG PEAR 24x500ML PMP £5.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024962 MAGNERS DRY PEAR 50LT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('083232 MAGNERS CIDER 50L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000013 MAGNERS PEAR 24x440ML CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000014 MAGNERS PEAR 24x500ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000015 MAGNERS PEAR 12x568ML OFF-TRAD')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000022 MAGNERS PEAR 6x4x330ML BTL MP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000034 MAGNERS PEAR 24x500ML FINLAND')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000039 MAGNERS PEAR 12x568ML INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000040 MAGNERS PEAR 12x568ML AUSTRALI')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000041 MAGNERS PEAR 12x568 BAR CODED')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000042 MAGNERS PEAR 24x330ML INT''L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000046 MAGNERS PEAR 12x568ML LEASECO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000047 MAG PEAR 24x330ML CAN AIRLINE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000051 MAGNERS PEAR 8x568ML BOTTLE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000145 MAGNERS PEAR 24x330ML ON-TRADE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000146 MAGNERS PEAR568 12 X 568ML NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000160 MAGNERS PEAR 24X330ML PET BTL')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000161 MAGNERS PEAR 2x12x440ML CAN GB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000163 MAGNERS PEAR 6X1 LITRE')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000164 MAGNERS PEAR 6X4X500ML PMP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000184 MAGNERS PEAR 6X1 LTR NEW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('80000186 MAGNERS PEAR 6x568ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024945 MAG SEL AUS BER&PEACH 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024946 MAG SEL AUS ORA&HONEY 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024947 MAG SEL AUS PEAR&GING 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024960 MAG SEL USA BER&PEACH 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024930 MAGNERS SPEC APP & HON 8x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024931 MAGNERS SPEC PEAR& GIN 8x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024932 MAGNERS SPEC APP & RHU 8x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024934 MAGNERS SPEC APP&HON 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024935 MAGNERS SPEC PEAR&GING 12x500m')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024936 MAGNERS SPEC APP&RHU 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024953 BULMERS SPEC  APP&RHU 12X500ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024954 BULMERS SPEC APP&HON  12X500ML')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021026 AUTUMN BREESE 2Lx6  pmp £1.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021027 BREESE 2Lx6  pmp £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021028 BREESE 3Lx4  pmp £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024858 MORRISONS PEAR CIDER 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000679 NATCH CIDER PET 1.13Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006259 NATCH 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00014074 NATCH AMBER 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021097 NATCH 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022449 NATCH 50L KEG')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018707 NETTO WHITE CIDER 6x2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000692 WHITE STRIKE (NISA) 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019301 WHITE STRIKE (NISA) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020030 WHITE STRIKE 1Lx12 PMP £1.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020031 WHITE STRIKE 2Lx6 PMP £2.09')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020032 WHITE STRIKE 3Lx4 PMP £2.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021031 WHITE STRIKE 2Lx6  pmp £2.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021032 WHITE STRIKE 3Lx4  pmp GBP3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021033 WHITE STRIKE 1Lx12  pmp £1.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022549 WHITE STRIKE 3Lx4 PMP £3.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022550 WHITE STRIKE 2Lx6 PMP £2.45')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022551 WHITE STRIKE 1Lx12 PMP £1.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019302 SUMMERDOWN AMBER 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000010 OLDE ENGLISH CIDER KEG 50L x1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000519 OLDE ENGLISH (EXPORT) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000699 OLDE ENGLISH (EXP 6%25) 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006923 OLDE ENGLISH CIDER CAN 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006927 OLDE ENGLISH (+13.5%25) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006929 OLDE ENGLISH 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006935 OLDE ENGLISH 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00014127 OLDE ENGLISH AMBER 440x18')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00014427 OLDE ENGLISH AMBER (PMP) 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017554 OLDE ENGLISH(£5PMP/8PK) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017991 OLDE ENGLISH CIDER 440x10x2')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018517 OLDE ENGLISH 4x6x440 (6for4)')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018739 OLDE ENGLISH 4X3L PMP £3.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019936 OLDEENGLISH 2x12x440 (2FOR£12)')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020477 OLDE ENGLISH 30L Keg')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020702 OLDE ENGLISH 3x8x440ml £5')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020703 OLDE ENGLISH 3x8x500ml £5.50')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020870 OLDE ENGLISH 2Lx6 PMP GBP 2.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021350 OLDE ENGLISH 568x24 Can')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021374 OLDE ENGLISH 440x15 Multipack')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021817 OLDE ENGLISH 440x8x3 Cans')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022226 OLDE ENGLISH 440x8x3 PMP £5.50')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022227 OLDE ENGLISH 500x8x3 PMP £6.00')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022501 OLDE ENGLISH 2Lx6 PMP £2.95')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022502 OLDE ENGLISH 3Lx4 PMP £3.89')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022916 OLDE ENGLISH 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023024 OLDE ENGLISH 500x8x3 PMP £6.50')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023025 OLDE ENGLISH 440x8x3 PMP £5.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023026 OLDE ENGLISH 3Lx4 PMP £4.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023027 OLDE ENGLISH 2Lx6 PMP £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023589 OLDE ENGLISH 500x8x3 PMP £6.70')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023590 OLDE ENGLISH 3Lx4 PMP £4.40')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023591 OLDE ENGLISH 2Lx6 PMP £3.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023648 OLDE ENGLISH 440x8x3 PMP £6.20')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023741 440ML OLDE ENGLISH EURO CAN X1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023866 OLDE ENGLISH 440x15 Multipack')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023877 OLDE ENGLISH 3Lx4 PMP £4.35')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023878 OLDE ENGLISH 2Lx6 PMP £3.25')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023930 OLDE ENGLISH 500x8x3 PMP £6.60')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024849 OLDE ENGLISH 3Lx4 PMP £4.65')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024850 OLDE ENGLISH 2Lx6 PMP £3.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024851 OLDE ENGLISH 3x8x500ml £6.99')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000736 OLD SOMERSET DRY 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000737 OLD SOMERSET DRY 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000738 OLD SOMERSET DRY 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000739 OLD SOMERSET DRY (6 PK) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021482 ORCHARD HILLS 568x8 RetailPack')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021492 ORCHARD HILLS 568x12 *WIP*')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021582 ORCHARD HILLS 568x12 RetailPac')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021983 ORCHARD HILLS PEAR 568x12 WIP')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022094 ORCH HILLS PEAR & STRAW 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022999 ORCH HILLS AP & PEAR 568x12 RW')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017978 ORCHARD MILL CIDER 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00013947 ORCHARD RES STEWLEY DRY 75x6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018194 NEWTONS VALE MEDIUM CIDER 75x6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019707 ORCHARD RESERVE STEWLEY 50L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021904 ORCHARD RES NEWTONS VALE 500x8')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006762 RED C SWEET CIDER KEG 50Lx1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00000729 WILLIAMS SIR PERRY 50Lx1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018527 WILLIAMS SIR PERRY 24x500 CAN')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022878 WILLIAMS SIR PERRY 500x24 USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019982 SIMPLY VALUE CIDER 6 x 2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016899 SPAR AMBER 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016900 SPAR AMBER 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016901 SPAR AMBER 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00016898 SPAR WHITE 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006790 SPECTRA DRY WHITE (LAND) 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006891 SPECTRA WHITE (LAND) 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017696 SPECTRA WHITE GBR 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006234 SPECIAL VAT 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006236 SPECIAL VAT (+13.5%25) 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006467 TAUNTON TRADITIONAL KEG 10Ax1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006726 SPECIAL VAT CIDER KEG 50Lx1')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006846 SPEC VAT 5%25ABV 330x24 - DIS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018738 SPECIAL VAT 6X2L P/M £2.49')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019999 SPECIAL VAT 4 X 3L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020893 SPECIAL VAT 6X2L P/M £2.75')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021902 SPECIAL VAT 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022521 SPECIAL VAT 2Lx6 PMP £2.95')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023019 SPECIAL VAT 2Lx6 PMP £3.19')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00023588 SPECIAL VAT 2Lx6 PMP £3.29')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018107 TESCO DRY CIDER 440x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018108 TESCO DRY CIDER 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021057 TESCO OAKLEY ROSE 75x6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021905 TESCO VALUE 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00019941 THRESHERS MAHONEYS 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020171 THRESHERS MAHONEYS 24x440ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00020896 THRESHERS MAHONEYS 568x12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00017742 WAITROSE STRONG DRY CIDER 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00018166 WAITROSE MED SWT CIDER 6x2L')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006273 WHITE STAR 2Lx6')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006285 WHITE STAR 500x24')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00006372 WHITE STAR 1Lx12')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00021820 WHITE STAR 3Lx4')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00022498 WHITE STAR 2LX192 EURO')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('070092 DG MULTISAN DET PET 6 X 1 LT')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024951 GINGER FOX 24x330ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('00024952 GINGER FOX 12x500ml')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400062 GINGER GROUSE KEG 50L')"
+		}
+	]
+}

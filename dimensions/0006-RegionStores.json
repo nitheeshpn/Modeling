@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"0006-RegionStores",
+	"Hierarchies@Code.links":
+	[
+		"0006-RegionStores.hierarchies/0006-RegionStores.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('0006-RegionStores')/Hierarchies('0006-RegionStores')"
+	}
+}

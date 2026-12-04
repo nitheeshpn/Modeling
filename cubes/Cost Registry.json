@@ -1,0 +1,40 @@
+{
+	"@type":"Cube",
+	"Name":"Cost Registry",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('Version')"
+		},
+		{
+			"@id":"Dimensions('Time')"
+		},
+		{
+			"@id":"Dimensions('Lp')"
+		},
+		{
+			"@id":"Dimensions('Opex Type')"
+		},
+		{
+			"@id":"Dimensions('Entity')"
+		},
+		{
+			"@id":"Dimensions('Account')"
+		},
+		{
+			"@id":"Dimensions('Cost Center')"
+		},
+		{
+			"@id":"Dimensions('Currency')"
+		},
+		{
+			"@id":"Dimensions('Cost Registry')"
+		}
+	],
+	"Rules@Code.link":"Cost Registry.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"Cost Registry.views/Default.json"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"BaPFT_Weight",
+	"Elements":
+	[
+		{
+			"Name":"lb",
+			"Type":"String"
+		},
+		{
+			"Name":"kg",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

@@ -1,0 +1,83 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+NumMetaRowsRead = 0;
+NumMetaRowsProcessed = 0;
+NumRowsRead = 0;
+NumRowsProcessed = 0;
+SetInputCharacterSet('TM1CS_ISO_8859_1');
+
+#endregion
+#region Metadata
+NumMetaRowsRead = NumMetaRowsRead + 1;
+vLastMember='';
+If(Organisation@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('mOrganization','mOrganization','',Organisation,'N');
+Else;
+If(HierarchyElementExists('mOrganization','Leaves',Organisation)=1);
+StringToNumber('IMPERROR_CL_'|Organisation);
+EndIf;
+HierarchyElementInsert('mOrganization','mOrganization','',Organisation,'C');
+HierarchyElementComponentAdd('mOrganization','mOrganization',Organisation,vLastMember,1.0);
+EndIf;
+vLastMember=Organisation;
+EndIf;
+If(Region@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('mOrganization','mOrganization','',Region,'N');
+Else;
+If(HierarchyElementExists('mOrganization','Leaves',Region)=1);
+StringToNumber('IMPERROR_CL_'|Region);
+EndIf;
+HierarchyElementInsert('mOrganization','mOrganization','',Region,'C');
+HierarchyElementComponentAdd('mOrganization','mOrganization',Region,vLastMember,1.0);
+EndIf;
+vLastMember=Region;
+EndIf;
+If(Total_Company@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('mOrganization','mOrganization','',Total_Company,'N');
+Else;
+If(HierarchyElementExists('mOrganization','Leaves',Total_Company)=1);
+StringToNumber('IMPERROR_CL_'|Total_Company);
+EndIf;
+HierarchyElementInsert('mOrganization','mOrganization','',Total_Company,'C');
+HierarchyElementComponentAdd('mOrganization','mOrganization',Total_Company,vLastMember,1.0);
+EndIf;
+vLastMember=Total_Company;
+EndIf;
+vLastMember='';
+If(Channel@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('mChannel','mChannel','',Channel,'N');
+Else;
+If(HierarchyElementExists('mChannel','Leaves',Channel)=1);
+StringToNumber('IMPERROR_CL_'|Channel);
+EndIf;
+HierarchyElementInsert('mChannel','mChannel','',Channel,'C');
+HierarchyElementComponentAdd('mChannel','mChannel',Channel,vLastMember,1.0);
+EndIf;
+vLastMember=Channel;
+EndIf;
+If(Total_Channel@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('mChannel','mChannel','',Total_Channel,'N');
+Else;
+If(HierarchyElementExists('mChannel','Leaves',Total_Channel)=1);
+StringToNumber('IMPERROR_CL_'|Total_Channel);
+EndIf;
+HierarchyElementInsert('mChannel','mChannel','',Total_Channel,'C');
+HierarchyElementComponentAdd('mChannel','mChannel',Total_Channel,vLastMember,1.0);
+EndIf;
+vLastMember=Total_Channel;
+EndIf;
+NumMetaRowsProcessed = NumMetaRowsProcessed + 1;
+
+#endregion
+#region Epilog
+If (pResult @<> '');
+TextOutput(pResult, NumberToString(NumRowsRead), NumberToString(NumRowsProcessed), NumberToString(NumMetaRowsRead), NumberToString(NumMetaRowsProcessed));
+EndIf;
+
+#endregion

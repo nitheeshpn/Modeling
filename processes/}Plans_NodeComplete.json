@@ -1,0 +1,47 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_NodeComplete",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_NodeComplete.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pNode",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pUniqueMemberId",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pTask",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"}Plans",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1788881570000189",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

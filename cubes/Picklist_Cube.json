@@ -1,0 +1,21 @@
+{
+	"@type":"Cube",
+	"Name":"Picklist_Cube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('PicklistColumn')"
+		},
+		{
+			"@id":"Dimensions('PicklistRow')"
+		}
+	],
+	"Rules@Code.link":"Picklist_Cube.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"Picklist_Cube.views/All.json",
+		"Picklist_Cube.views/Picklist_Cube_View.json",
+		"Picklist_Cube.views/TestView.json"
+	]
+}

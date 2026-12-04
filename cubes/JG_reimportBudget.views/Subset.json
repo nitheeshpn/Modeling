@@ -1,0 +1,21 @@
+{
+	"@type":"MDXView",
+	"Name":"Subset",
+	"MDX@Code.link":"Subset.mdx",
+	"Meta": {
+		"Aliases": {
+			"[JG_reAssettype].[JG_reAssettype]": "MEMBER_NAME"
+		},
+		"ExpandAboves": {
+			"[JG_reBudget].[JG_reBudget]": false,
+			"[JG_reAssettype].[JG_reAssettype]": false
+		},
+		"ContextSets": {}
+	},
+	"ViewExtractSkipRuleValues": false,
+	"ViewExtractSkipConsolidatedValues": true,
+	"ViewExtractSkipZeroes": true,
+	"IsSuppressComputeOnOpen": false,
+	"IsAutocalculate": true,
+	"IsDeferComputeOnLeafDataEntry": false
+}

@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"NL Same Name",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('NL Same Name')"
+		},
+		{
+			"@id":"Dimensions('QC nLocation')"
+		}
+	],
+	"Views@Code.links":[]
+}

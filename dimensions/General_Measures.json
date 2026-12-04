@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"General_Measures",
+	"Hierarchies@Code.links":
+	[
+		"General_Measures.hierarchies/General_Measures.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('General_Measures')/Hierarchies('General_Measures')"
+	}
+}

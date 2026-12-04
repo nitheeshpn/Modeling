@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"zzLevel1Orgs",
+	"Expression":"{TM1SORT( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [Employee] )}, 1)}, ASC)}"
+}

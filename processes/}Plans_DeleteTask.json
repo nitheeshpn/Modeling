@@ -1,0 +1,35 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_DeleteTask",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_DeleteTask.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pTask",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "178888157000079",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

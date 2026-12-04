@@ -1,0 +1,11 @@
+{
+	"@type":"Subset",
+	"Name":"BudgetLocation",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Budget Location')"
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"@type":"Subset",
+	"Name":"Georgia 053",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Georgia 053')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('2364-053')"
+		}
+	]
+}

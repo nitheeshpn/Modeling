@@ -1,0 +1,21 @@
+{
+	"@type":"Hierarchy",
+	"Name":"forcast",
+	"Elements":
+	[
+		{
+			"Name":"prior",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"current",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"forcast.subsets/All Members.json",
+		"forcast.subsets/control.json",
+		"forcast.subsets/tp_{0dd23274-fb7d-4fc8-bd63-7f345a0a6cee}.json"
+	]
+}

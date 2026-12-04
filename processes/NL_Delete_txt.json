@@ -1,0 +1,14 @@
+{
+	"@type":"Process",
+	"Name":"NL_Delete_txt",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"NL_Delete_txt.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1781021004000",
+	"VariablesUIData": []
+}

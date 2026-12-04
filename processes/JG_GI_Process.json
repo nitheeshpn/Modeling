@@ -1,0 +1,44 @@
+{
+	"@type":"Process",
+	"Name":"JG_GI_Process",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"JG_GI_Process.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"Budget _Quote_%_Decimal_Comma.txt",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"%",
+		"asciiDecimalSeparator":",",
+		"asciiThousandSeparator":" ",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":";"
+	},
+	"Parameters":[],
+	"Variables":
+	[
+		{
+			"Name":"Business_Unit",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"Budget",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vWeight",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1775744775000"
+}

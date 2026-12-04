@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"JG_time",
+	"Hierarchies@Code.links":
+	[
+		"JG_time.hierarchies/JG_time.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('JG_time')/Hierarchies('JG_time')"
+	}
+}

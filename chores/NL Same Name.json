@@ -1,0 +1,10 @@
+{
+	"@type":"Chore",
+	"Name":"NL Same Name",
+	"StartTime":"2025-10-01T18:31:15Z",
+	"DSTSensitive":false,
+	"Active":false,
+	"ExecutionMode":"SingleCommit",
+	"Frequency":"P0DT00H00M00S",
+	"Tasks":[]
+}

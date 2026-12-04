@@ -1,0 +1,96 @@
+{
+	"@type":"NativeView",
+	"Name":"All",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('plan_department')/Hierarchies('plan_department')"
+				},
+				"Alias":"Department",
+				"Expression":"{[plan_department].MEMBERS}"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('plan_business_unit')/Hierarchies('plan_business_unit')"
+				},
+				"Alias":"BusinessUnit",
+				"Expression":"{[plan_business_unit].MEMBERS}"
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('plan_chart_of_accounts')/Hierarchies('plan_chart_of_accounts')/Subsets('Default')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('plan_chart_of_accounts')/Hierarchies('plan_chart_of_accounts')/Elements('Net Operating Income')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('plan_exchange_rates')/Hierarchies('plan_exchange_rates')"
+				},
+				"Expression":"{[plan_exchange_rates].[plan_exchange_rates].MEMBERS}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('plan_exchange_rates')/Hierarchies('plan_exchange_rates')/Elements('local')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('plan_report')/Hierarchies('plan_report')"
+				},
+				"Expression":"{[plan_report].[plan_report].MEMBERS}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('plan_report')/Hierarchies('plan_report')/Elements('ly budget')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('plan_time')/Hierarchies('plan_time')"
+				},
+				"Expression":"{[plan_time].[plan_time].MEMBERS}"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('plan_time')/Hierarchies('plan_time')/Elements('2003')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"",
+	"ViewExtractSkipRuleValues": false,
+	"ViewExtractSkipConsolidatedValues": true,
+	"ViewExtractSkipZeroes": true,
+	"IsSuppressComputeOnOpen": false,
+	"IsAutocalculate": true,
+	"IsDeferComputeOnLeafDataEntry": false
+}

@@ -1,0 +1,23 @@
+{
+	"@type":"Cube",
+	"Name":"FilterCube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('TestDim1')"
+		},
+		{
+			"@id":"Dimensions('TestDim2')"
+		},
+		{
+			"@id":"Dimensions('TestDim4')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"FilterCube.views/All.json",
+		"FilterCube.views/Expandedview.json",
+		"FilterCube.views/FilterCube.json"
+	]
+}

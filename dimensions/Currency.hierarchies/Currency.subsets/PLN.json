@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"PLN",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Currency')/Hierarchies('Currency')/Elements('PLN')"
+		}
+	]
+}

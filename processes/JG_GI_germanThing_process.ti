@@ -1,0 +1,80 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+NumMetaRowsRead = 0;
+NumMetaRowsProcessed = 0;
+NumRowsRead = 0;
+NumRowsProcessed = 0;
+vBaseURL = 'https://eastus.planninganalytics.test.saas.ibm.com/api/BARRHRVEYVTP/v0';
+vURL = vBaseURL | '/rolemgmt/v1/users/me';
+ExecuteHttpRequest('GET', vURL, '-h Authorization: basic '| Base64Encode('apikey:' | pAPIKey ));
+vResponseCode = HttpResponseGetStatusCode();
+If (vResponseCode <> 200);
+ProcessError();
+EndIf;
+vURL = vBaseURL | '/tm1/' | URLEncode('NL_TM1-1') | '/api/v1/Cubes(''' | URLEncode('JG_Budget') | ''')/Views(''' | URLEncode('newView') | ''')/tm1.Execute';
+ExecuteHttpRequest('POST', vURL, '-k', '-h Content-Type:application/json');
+vResponseCode = HttpResponseGetStatusCode();
+If (vResponseCode <> 201);
+ProcessError();
+EndIf;
+vResponseBody = HttpResponseGetBody();
+vCellsetID = JsonToString(vResponseBody, 'ID');
+vURL = vBaseURL | '/tm1/' | URLEncode('NL_TM1-1') | '/api/v1/Cellsets(''' | vCellsetID | ''')?$expand=Cells($select=Value,Updateable,RuleDerived;$expand=Members($select=Name;$expand=Element($select=Type)))';
+ExecuteHttpRequest('GET', vURL, '-k', '-h Content-Type:application/json', '-o {2ea21f6f-47f4-40aa-8327-cdf18cda9169}.json');
+vResponseCode = HttpResponseGetStatusCode();
+If (vResponseCode <> 200);
+ProcessError();
+EndIf;
+vURL = vBaseURL | '/tm1/' | URLEncode('NL_TM1-1') | '/api/v1/Cellsets(''' | vCellsetID | ''')';
+ExecuteHttpRequest('DELETE', vURL, '-k', '-h Content-Type:application/json');
+vResponseCode = HttpResponseGetStatusCode();
+If (vResponseCode <> 204);
+ProcessError();
+EndIf;
+
+#endregion
+#region Metadata
+NumMetaRowsRead = NumMetaRowsRead + 1;
+vDimMember = JsonGet(vCellMembers, 0);
+vDimElement = JsonGet(vDimMember, 'Element');
+JG_assettype = JsonToString(vDimMember, 'Name');
+vDim0Type = JsonToString(vDimElement, 'Type');
+vDimMember = JsonGet(vCellMembers, 1);
+vDimElement = JsonGet(vDimMember, 'Element');
+JG_budget = JsonToString(vDimMember, 'Name');
+vDim1Type = JsonToString(vDimElement, 'Type');
+Value = vCellValue;
+If(JG_assettype@<>'');
+HierarchyElementInsert('JG_newAb','JG_newAb','',JG_assettype,'N');
+EndIf;
+If(JG_budget@<>'');
+HierarchyElementInsert('JG_newBb','JG_newBb','',JG_budget,'N');
+EndIf;
+NumMetaRowsProcessed = NumMetaRowsProcessed + 1;
+
+#endregion
+#region Data
+NumRowsRead = NumRowsRead + 1;
+vDimMember = JsonGet(vCellMembers, 0);
+vDimElement = JsonGet(vDimMember, 'Element');
+JG_assettype = JsonToString(vDimMember, 'Name');
+vDim0Type = JsonToString(vDimElement, 'Type');
+vDimMember = JsonGet(vCellMembers, 1);
+vDimElement = JsonGet(vDimMember, 'Element');
+JG_budget = JsonToString(vDimMember, 'Name');
+vDim1Type = JsonToString(vDimElement, 'Type');
+Value = vCellValue;
+If (Value @<> '' & Value @<> 'null');
+CellPutN(StringToNumberEx(Value,'.',','),'JG_newBudget',JG_assettype,JG_budget);
+NumRowsProcessed = NumRowsProcessed + 1;
+EndIf;
+
+#endregion
+#region Epilog
+If (pResult @<> '');
+TextOutput(pResult, NumberToString(NumRowsRead), NumberToString(NumRowsProcessed), NumberToString(NumMetaRowsRead), NumberToString(NumMetaRowsProcessed));
+EndIf;
+ASCIIDelete('{2ea21f6f-47f4-40aa-8327-cdf18cda9169}.json');
+
+#endregion

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"JG_budget",
+	"Hierarchies@Code.links":
+	[
+		"JG_budget.hierarchies/JG_budget.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('JG_budget')/Hierarchies('JG_budget')"
+	}
+}

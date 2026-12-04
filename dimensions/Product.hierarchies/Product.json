@@ -1,0 +1,8400 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Product",
+	"Elements":
+	[
+		{
+			"Name":"Total",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Beer",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Beer: Caledonia Best",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennents Caledonia Best (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennents Caledonia Best Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400148 CALEDONIA BEST 6x4x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400149 CALEDONIA BEST 6x4x440ml CN PM",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400150 CALEDONIA BEST 2x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennents Caledonia Best Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400076 CALEDONIA BEST 3.2% 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400107 CALEDONIA SMOOTH4% 11G KEG IRE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beer: Hendrys",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Hendrys Lager (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Hendrys Lager Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400037 HENDRYS 6x4x440ml CAN EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"A00005 HENDRYS 6x4x440ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beer: Morrisons",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Morrisons Lager (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Morrisons Lager Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400095 MORRISONS LAGER 2% 6X4X440ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beer: Tennent's",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's 1885 (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's 1885 Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"079332 Ten 1885 6X4 NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's 1885 Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400057 T.1885 6x4x500ml CAN TRAY AUS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400060 T.1885 6x4x500ml CAN USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's 1885 Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"005002 T.1885 50L KEG FRA/CANADA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400061 T.1885 50L KEG USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400201 T.1885 5% 25L KEG ITALY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's 1885 Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400103 T.1885 RT HG BRIGHT IN ART",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's 80/- (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's 80/- Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"004723 T.80 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Lager (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Lager Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"035262 XT.LAGER 1x20x275ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"102407 XT.LAGER 1x12x550ml NRB TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400014 T.LAGER 1x12x550ml NRB TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M10018 T.LAGER 4 X 6 X 300ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Lager Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"02189X XT.LAGER 3x8x500ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"028347 XT.LAGER 6x4x500ml CAN STC EP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"032859 XT.LAGER 1x20x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"047996 XT.LAGER 6x4x568ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"053872 XT.LAGER 4x6x500ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"054283 XT.LAGER 2x12x500ml CAN STC",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"054836 XT.LAGER 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"056383 XT.LAGER 3x8x440ml CAN STC",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"061417 XT.LAGER 4x6x440ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"061484 XT.LAGER 2x12x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"061492 XT.LAGER 6x4x440ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"061875 XT.LAGER 1x18x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"064637 XT.LAGER 1x24x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"077860 XT.LAGER 1x15x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"078603 XT.LAGER 3x8x500ml CAN PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"079537 XT.LAGER 3x8x500ml CAN PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"082228 XT.LAGER 3x8x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"089818 XT.LAGER 3x8x440ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"089893 XT.LAGER 4x6x500ml CAN WRAP PM",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"097853 XT.LAGER 4x6x500ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"097977 XT.LAGER 3x8x440ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"115554 XT.LAGER 1x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400001 T.LAGER 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400002 T.LAGER 6x4x440ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400003 T.LAGER 6x4x568ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400004 T.LAGER 4x6x500ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400005 T.LAGER 4x6x440ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400006 T.LAGER 2x12x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400007 XT.LAGER 1x18x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400008 XT.LAGER 1x24x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400009 T.LAGER 1x15x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400010 T.LAGER 3x8x440ml CAN WRAP PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400013 T.LAGER 6x4x500ml CAN EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400015 T.LAGER 1x12x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400016 T.LAGER 1x20x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400022 T.LAGER 4x6x500ml CN WP PM ROI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400023 T.LAGER 2x10x440ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400024 XT.LAGER 1x10x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400035 T.LAGER 6x4x500ml CAN WRAP PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400050 T.LAGER 6x4x440ml CAN EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400066 T.LAGER 1x15x330ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400139 T.LAGER 3X8 CAN PMP £8.00",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400140 T.LAGER 2x12x440ml CAN VITAL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400141 T.LAGER 1x15x440ml CAN VITAL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400145 T.LAGER 4x6x500ml CN WP PM ROI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"A00017 XT.LAGER 3x8x440ml CAN WRAP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Lager Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"011703 T.LAGER 11G KEG (IRE)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"012041 XT.LAGER 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"012319 XT.LAGER 22G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"012513 XT.LAGER 50L KEG ULL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"09000X T.LAGER 22G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"090425 T.LAGER 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"091634 XT.LAGER 50L KEG ULL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Lager Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"002682 T.LAGER RT SG BRIGHT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"099317 T.LAGER RT HG BRIGHT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"100749 T.LAGER RT HG BRIGHT (IRE)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4000112 XTLS ART SG BRTK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400080 T.LAGER RT TN4 SG BRIGHT TITP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400104 TLS RT SG BRIGHT IN ART",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400112 TLS ART SG BTRK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400146 CRP SG BRG IN ART",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400147 CRA HG BRT IN ART",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Lager (Foreign) (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Lager (Foreign) Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"090026 T.LAGER 11G KEG SPAIN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400142 T.LAGER FRANCE 30 LTR KEG 5%",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Light 60/- (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Light 60/- Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"004790 T.60 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Scotch Ale (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Scotch Ale Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400202 T.SCOTCH ALE 9% 25L KEG ITALY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Scotch Ale Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"023547 T85 ART SG BRT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"023574 T85 ART SG BRT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"038237 T85 ART SG BRTK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400105 T.SCOTCH ALE RT SG BRT IN ART",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400111 T.SCOTCH ALE ART SG BRTK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Special (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Special Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"054860 XT.SPEC 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"055174 XT.SPEC 2x12x500ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400018 T.SPEC 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400019 T.SPEC 2x12x500ml CAN MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400020 XT.SPEC 6x4x500ml CAN EUR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Special Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"011924 T.SPEC 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Sweetheart St (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Sweetheart St Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"055336 XT.SWEET 6x4x275ml NRB TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Sweetheart St Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"055255 XT.SWEET 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400017 T.SWEET 6x4x500ml CAN TRAY",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Velvet (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennent's Velvet Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"047147 XT.VELVET 1x24x440ml CAN DFC",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"050962 XT.VELVET 4x6x440ml CAN DFC",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennent's Velvet Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"004715 XT.VELVET 11G KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"011975 XT.VELVET 50L KEG ULL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennents Original Export (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennents Original Export Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"164371 TENN ORIG EXP 4.7% 6X4 330 PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"164419 TENN ORIG EXP 4.7% 1X20X300ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M10010 TENN ORIG EXP 4.7% 4 X 6 X 300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M10011 TENN ORIG EXP 4.7% 4x6x300 PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M10012 TENN ORIG EXP 4.7% 12 X300ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"M10013 TENN ORIG EXP 4.7% 1X20 X300ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennents Original Export Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400108 TENN ORIG EXP 4.7% 2x10x440ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"400109 TENN ORIG EXP 4.7% 6X4X 440ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tennet's Extra Strong (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tennet's Extra Strong Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400200 T.EXTRA STRONG 9.3% 25L KEG IT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Cider and Perry: Addlestone",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Addlestones (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Addlestones Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017801 ADDLESTONES 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020420 ADDLESTONES 568x12 Retail",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020895 ADDLESTONES 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021909 ADDLESTONES 500x8",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Addlestones Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000523 ADDLESTONES CLOUDY KEG 45LX1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Aldi",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Aldi Strawberry (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Aldi Strawberry Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023002 ALDI STRAWBERRY 568X12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Orchard Premium (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Orchard Premium Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024942 ORCH PREM ORIG CIDER 12x568ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024943 ORCH PREM PEAR CIDER 12x568ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Taurus Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Taurus Cider Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021565 TAURUS 2Lx192",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021727 TAURUS 2Lx192xDUS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Taurus Cider Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021781 TAURUS 500x24 Cans",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022650 TAURUS 440x12 Take Home Pack",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022789 TAURUS 440x12 CHRISTMAS THP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023080 TAURUS 500x24 CANS (IRELAND)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Asda",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asda Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asda Cider Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019609 ASDA IRISH STYLE CIDER 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Bestway",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Bestway OL Country Choice (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Bestway OL Country Choice Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018173 COUNTRY CHOICE 6x2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019895 COUNTRY CHOICE 6x2L PMP £1.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021024 COUNTRY CHOICE 2Lx6 PMP £1.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022509 COUNTRY CHOICE 2Lx6 PMP £1.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023421 COUNTRY CHOICE 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023585 COUNTRY CHOICE 3Lx4 PMP £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023586 COUNTRY CHOICE 2Lx6 PMP £2.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023918 COUNTRY CHOICE 3Lx4 PMP £3.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023929 COUNTRY CHOICE 2Lx6 PMP £2.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024833 COUNTRY CHOICE 3Lx4 PMP £3.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024834 COUNTRY CHOICE 2Lx6 PMP £2.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Ace (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL White Ace Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019891 WHITE ACE 12x1L PMP £1.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021022 WHITE ACE 1Lx12 PMP £1.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022506 WHITE ACE 1Lx12 PMP £1.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Ace Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006777 WHITE ACE (BEST/BAT PMP) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019892 WHITE ACE 4x3L PMP £2.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019893 WHITE ACE 6x2L PMP £2.09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021020 WHITE ACE 2Lx6 PMP £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021021 WHITE ACE 3Lx4 PMP £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022508 WHITE ACE 4x3L PMP £3.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022520 WHITE ACE 2Lx6 PMP £2.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023581 WHITE ACE 3Lx4 PMP £3.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023582 WHITE ACE 1Lx12 PMP £1.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023583 WHITE ACE 2Lx6 PMP £2.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023914 WHITE ACE 1Lx12 PMP £1.55",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023915 WHITE ACE 2Lx6 PMP £2.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023917 WHITE ACE 3Lx4 PMP £3.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024836 WHITE ACE 1Lx12 PMP £1.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024837 WHITE ACE 3Lx4 PMP £3.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024838 WHITE ACE 2Lx6 PMP £2.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Ace Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019894 WHITE ACE 500x24 PMP 65p",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021023 WHITE ACE 500x24 PMP 69p",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022507 WHITE ACE 500x24 PMP 75p",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023580 WHITE ACE 500MLx24 PMP £0.79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023920 WHITE ACE 500MLx24 PMP £0.85",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024835 WHITE ACE 500MLx24 PMP £0.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL Wild Oak (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL Wild Oak Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006286 WILD OAK (BESTWAY/BAT) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Wild Oak (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Wild Oak Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021025 WILD OAK 2Lx6 PMP £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022499 WILD OAK 2Lx6 PMP £2.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023931 WILD OAK 2Lx6 PMP £2.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Wild Oak Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023584 WILD OAK 2Lx6 PMP £2.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Blacksmiths Cider",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Blacksmiths Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Blacksmiths Cider Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000743 BLACKSMITH CIDER 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Blackthorn",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Blackthorn (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Blackthorn Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019326 BLACKTHORN 6x4x330ml NRB USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Blackthorn Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00014073 XBLACKTHORN 6x2L PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018737 XBLACKTHORN 6x2L PET PM £2.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019926 XBLACKTHORN 4x3L PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020891 XBLACKTHORN 6x2L PET PM £2.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021831 BLACKTHORN 6x2L PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021836 BLACKTHORN 4x3L PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021908 XBLACKTHORN 6x2L PET PM £3.09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023031 XBLACKTHORN 6x2L PET PM £3.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023595 XBLACKTHORN 6x2L PET PM £3.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023876 BLACKTHORN 6x2L PET PM £3.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024847 BLACKTHORN 6x2L PET PM £3.65",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Blackthorn Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00016818 BLACKTHORN 24x500ml C FIN 4.7%",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017555 XBLACKTHORN 3x8x440ml CAN PM",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017992 XBLACKTHORN 2x10x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018749 XBLACKTHORN 4x6x440ml CAN 6/4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019935 XBLACKTHORN 2x12x440ml C 2/£12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020700 XBLACKTHORN 3x8x440ml CAN PM£5",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020701 XBLACKTHORN 3x8x500ml  PM£5.50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021822 BLACKTHORN 2x10x440ml C FRIDGE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021823 XBLACKTHORN 15x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021840 XBLACKTHORN 3x8x440ml  PM£5.50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021862 BLACKTHORN 6x4x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021863 BLACKTHORN 6x4x500ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021870 XBLACKTHORN 3x8x500ml  PM£6.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021899 XBLACKTHORN 3x8x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022410 XBLACKTHORN 24x440ml CAN SLAB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022411 XBLACKTHORN 24x440ml CAN 24/15",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022427 XBLACKTHORN 15x440ml CAN EUR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022865 BLACKTHORN 24x500ml CAN USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023030 XBLACKTHORN 3x8x500ml  PM£6.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023032 XBLACKTHORN 3x8x440ml  PM£5.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023592 XBLACKTHORN 3x8x440ml  PM£6.20",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023593 XBLACKTHORN 6x4x500ml  PM£3.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023594 XBLACKTHORN 3x8x500ml  PM£6.95",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023867 BLACKTHORN 15x440ml CAN NEW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023922 BLACKTHORN 3x8x500ml C PM£6.85",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024726 BLACKTHORN 2x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024852 BLACKTHORN 3x8x500ml  PM £7.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Blackthorn Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006807 BLACKTHORN 50L KEG BLACKMATS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006912 BLACKTHORN 30L KEG EXP 4.7%",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017612 BLACKTHORN 50L KEG EXP 4.7%",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021827 BLACKTHORN 30L KEG EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021898 BLACKTHORN 50L KEG UK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023275 BLACKTHORN 30L KEG 4.7% ECOKEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Blackthorn Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018729 BLACKTHORN  BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RT001242 RT BLACKTHORN USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RT001849 RT BLACKTHORN BULK CIDER -JERS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Dry Blackthorn (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Dry Blackthorn Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006910 BLACKTHORN DRY 6x1L NRB USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006922 XBLACKTHORN DRY 24x275ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Dry Blackthorn Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000691 BTHOR DRY 44Cx24 6PK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000712 BLACKTHORN DRY 24x500ml  CANDA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006915 XBLACKTHORN DRY 24x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006916 XBLACKTHORN DRY 24x440mlXF CN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006917 XBLACKTHORN DRY 18x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006946 XBLACKTHORN DRY 2x12x440ml CN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023479 BLACKTHORN DRY 6x4x500ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023740 BLACKTHORN DRY 2x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Dry Blackthorn Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006447 XBLACKTHORN DRY 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006450 BLACKTHORN DRY 50L KEG EXP 6%",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006483 BLACKTHORN DRY 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Dry Blackthorn Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017699 XBLACKTHORN DRY  BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Booker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Carbon White (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Carbon White Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006774 CARBON WHITE (BOOKER) 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Carbon White Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006819 CARBON WHITE (BOOKER) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021480 CARBON WHITE 1Lx12 pmp £1.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021481 CARBON WHITE 2Lx6 pmp £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Bulk",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Brand Not Applicable Bulk",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Brand Not Applicable Bulk Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"RT001324 RT BASE VINTAGE 11% BSNPPJ11",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Bulk Special Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Bulk Special Cider Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00016909 DRY PERRY BULK 1Lx1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018528 BULK WHITE CIDER",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018529 BULK AMBER CIDER",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019286 CIDER APPLE CONC SALES",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020549 CIDER APPLE SALES",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021626 UBL CIDER APPLE CONCENTRATE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022938 CARNABY BROWN BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Chapmans",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Chapmans (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Chapmans Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019169 CHAPMANS CIDER 12x568",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chapmans Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019320 CHAPMANS CIDER 330ml x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chapmans Fruit (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Chapmans Fruit Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00022471 CHAPMANS FRUIT CIDER 500x8",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Cider Apple",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Brand Not Applicable Cider Apple",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Brand Not Applicable Cider Apple Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"RT001042 RT CIDER APPLE CONC 71 BRIX",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Diamond",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Diamond Black (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Diamond Black Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006540 DIAMOND BLACK (4.7%) 275x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006885 DIAMOND BLACK (4.7%) 275x6x4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Diamond White (7.5% Abv) (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Diamond White (7.5% Abv) Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006842 DIAMOND WHITE NRB 275x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Diamond White (7.5% Abv) Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000702 DIAMOND WHITE 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018518 DIAMOND WHITE 6x2L PMP £2.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020892 DIAMOND WHITE 6x2L PMP £2.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022500 DIAMOND WHITE 2Lx6 PMP £2.95",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023018 DIAMOND WHITE 2Lx6 PMP £3.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023587 DIAMOND WHITE 2Lx6 PMP £3.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024848 DIAMOND WHITE 2Lx6 PMP £3.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Diamond White (7.5% Abv) Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006844 DIAMOND WHITE CAN 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006845 DIAMOND WHITE (+13.5%) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018745 DIAMOND WHITE 4x6x440 6for4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021828 DIAMOND WHITE 500x4x6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Doyles",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Doyles (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Doyles Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020551 DOYLES CIDER  568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022312 DOYLES PEAR CIDER 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Firestorm",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Firestorm (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Firestorm Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000666 FIRESTORM (PMP) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Gaymers",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024969 GAYMER APPLE 12 X 500 ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024970 GAYMERS APPLE 15 X 330ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"RT001711 RT GAYMERS ORIGINAL SYRUP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RT001820 RT GAYMERS ORIGINAL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Cherry & Apple (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Cherry & Apple Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024979 GAYM w.CH/AP 12 X 500ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024984 GAYM w. CH/AP 8 X 500ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Cherry & Apple Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024980 GAYM w.CH/AP 2x 10x330ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024981 GAYM wCH/AP 4X6X330 CN PM 6.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024982 GAYM w.CH/AP 6 X 4 X 330ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024983 GAYM w.CH/AP 6 X 4 X 440ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Fruit (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Fruit Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023350 GAYMERS FRUIT 24x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023351 GAYMERS FRUIT 12x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023352 GAYMERS FRUIT 6x4x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Fruit Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023363 GAYMERS FRUIT 10x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023652 GAYMERS FRUIT 2x10x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Fruit Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023362 GAYMERS FRUIT 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023612 XGAYMERS FRUIT 30L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Original (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Original Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017802 XGAYMERS ORIG 12x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017803 GAYMERS ORIG 6x4x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019998 GAYMERS ORIG 12x568ml NRB MPCK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020165 XGAYMERS 12x568ml NRB AUSTRAL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020166 XGAYMERS ORIG 6x4x330ml NR AUS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020894 GAYMERS ORIG 12x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020912 XGAYMERS MIX 8x568  2PEARFREE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020943 GAYMERS ORIG 8x568ml NRB SHRNK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021299 XGAYMERS ORIG 8x568ml NRB ALDI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021556 XGAYMERS ORIG 12x568 NRB TryME",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021770 GAYMERS ORIG 12x568 NRB PB PCK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022321 XGAYMERS ORIG 15x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023544 XGAYMERS ORIG 8x568 NRB MP EUR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024063 XGAYMERS ORIG 90x8x568 NR REPK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024830 XGAYMERS ORIG 90x8x568ml NR EU",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Original Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020470 XGAYMERS ORIG 24x500ml PET DPD",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020928 GAYMERS ORIG 24x500ml PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021420 XGAYMERS ORIG 24x330ml PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022088 BOURNE GAYMERS 500x24 PET-MCW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Original Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020927 GAYMERS ORIG 24x500ml  CANADA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022313 GAYMERS ORIG 24x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022332 XGAYMERS ORIG 12x440ml CN FEST",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022821 GAYMERS ORIG 2x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023420 XGAYMERS ORIG 6x4x500ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024567 XGAYMERS ORIG 2x12x440 CN LIDL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Original Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020513 GAYMERS ORIG 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022087 BOURNE GAYMERS 50L KEG - MCW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022715 GAYMERS ORIG 30L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Original Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021111 GAYMERS ORIG BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Pear (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Pear Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017804 XGAYMERS ORIG 24x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020684 GAYMERS PEAR 12x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020913 XGAYMERS PEAR 6x4x330 NRB ASDA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020944 GAYMERS PEAR 8x568ml NRB SHRNK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021091 GAYMERS PEAR 6x4x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021373 XGAYMERS PEAR 8x568ml NR MPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021557 XGAYMERS PEAR 12x568 NRB TryME",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021771 GAYMERS PEAR 12x568 NR PUBPACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022228 XGAYMERS PEAR 24x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022322 XGAYMERS PEAR 15x330ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022426 XGAYMERS PEAR 8x568ml NRB EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022491 XGAYMERS PEAR 90x8x568 NR ALDI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024064 GAYMERS PEAR 90x8x568 NR REPAK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024829 GAYMERS PEAR 90x8x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024972 GAYMERS PEAR 12 X 500ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Pear Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020967 GAYMERS PEAR 24x500ml PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021421 XGAYMERS PEAR 24x330ml PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Pear Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00022314 GAYMERS PEAR 24x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022333 XGAYMERS PEAR 12x440ml CN FEST",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022822 GAYMERS PEAR 2x12x440ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023419 XGAYMERS PEAR 6x4x500ml CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024971 GAYMERS PEAR 15 X 330 ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024973 GAYMERS PEAR 4X6X330ML CAN PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024974 GAYMERS PEAR 6 X 4 X 440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Pear Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020514 GAYMERS PEAR 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022573 GAYMERS PEAR 30L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Pear Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021112 GAYMERS PEAR BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RT001811 RT GAYMERS PEAR SYRUP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RT001812 RT GAYMERS PEAR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Premium Mix (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Premium Mix Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021324 XGAYMERS MIX 348x568ml NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022895 GAYMERS MIX 3x4x500ml NRB BC",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024085 GAYMERS MIX 65x12x500ml NRB 4P",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Raspberry (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Gaymers Raspberry Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024985 GAYM w. RAS 12 X 500 ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024986 GAYM w. RAS  8 X 500 ML BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gaymers Raspberry Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024975 GAYM w.RAS 6x4x440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024976 GAYM w.RAS 2X10X330ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024977 GAYM w.RAS 4X6X330 CAN PM 6.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024978 GAYM w.RAS 6x4x330ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Havest",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Havest Valley (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Havest Valley Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018706 HARVEST VALLEY CIDER 6x2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Ice dragon",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ice Dragon (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ice Dragon Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000511 ICE DRAGON 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000706 ICE DRAGON 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Ice Dragon Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000520 ICE DRAGON 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000534 ICE DRAGON (+13.5%) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: K",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"K Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"K Cider Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000521 K CIDER CAN 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000536 K CIDER (+13.5%) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021825 K CIDER CAN 500x4x6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023872 K CIDER 500x8",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Keanes",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Keanes (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Keanes Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021096 KEANES CIDER 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Landmark",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Heritage (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Heritage Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006187 HERITAGE CIDER (LANDMARK) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Heritage Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006189 HERITAGE CIDER(LANDMARK)500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL Eridge Vale (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL Eridge Vale Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017695 ERIDGE VALE 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018712 ERIDGE VALE 6x2L P/M £2.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021029 ERIDGE VALE 2Lx6  pmp £1.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021030 ERIDGE VALE 3Lx4  pmp £2.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022544 ERIDGE VALE 2Lx6 PMP £2.09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022545 ERIDGE VALE 3Lx4 PMP £3.15",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023916 ERIDGE VALE 2Lx6 PMP £2.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023919 ERIDGE VALE 3Lx4 £3.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024841 ERIDGE VALE 2Lx6 PMP £2.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024842 ERIDGE VALE 3Lx4 £3.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL Eridge Vale Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006508 ERIDGE VALE STR (6%ABV) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021104 ERIDGE VALE 500x24 pmp 65p",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022543 ERIDGE VALE 500x24 PMP £0.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023569 ERIDGE VALE 3Lx4 £3.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023570 ERIDGE VALE 500x24 PMP £0.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023571 ERIDGE VALE 2Lx6 PMP £2.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023936 ERIDGE VALE 500x24 PMP £0.79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024840 ERIDGE VALE 500x24 PMP £0.82",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Storm (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL White Storm Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019953 WHITE STORM 12x1L pmp £1.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021079 WHITE STORM 1Lx12 pmp £1.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023574 WHITE STORM 500x24 PMP £0.79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Storm Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006333 WHITE STORM 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006818 WHITE STORM 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019974 WHITE STORM  6x2L  pmp £2.09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020871 OLDE ENGLISH 3Lx4 PMP £3.79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022546 WHITE STORM 1Lx12 PMP £1.39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022547 WHITE STORM 2Lx6 PMP £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022548 WHITE STORM 3Lx4 PMP £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023572 WHITE STORM 1Lx12 PMP £1.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023573 WHITE STORM 3Lx4 PMP £3.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023575 WHITE STORM 2Lx6 PMP £2.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023908 WHITE STORM 2Lx6 PMP £2.59",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023913 WHITE STORM 3Lx4 PMP £3.65",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024843 WHITE STORM 2Lx6 PMP £2.69",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024844 WHITE STORM 3Lx4 PMP £3.79",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024845 WHITE STORM 1Lx12 PMP £1.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024949 WHITE STORM 1.125L PET 12.5%EF",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024950 WHITE STORM 2.25L PET 12.5% EF",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Storm Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006852 WHITE STORM (LANDMARK) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021078 WHITE STORM 500x24 pmp 69p",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022581 WHITE STORM 500x24 PMP £0.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023921 WHITE STORM 500x24 PMP £0.85",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024846 WHITE STORM 500x24 PMP £0.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Linden",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Linden (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Linden Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019954 LINDEN VILLAGE 6x2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Londis",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Londis Amber (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Londis Amber Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00001598 LONDIS AMBER 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00001599 LONDIS AMBER 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Londis Amber Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00001596 LONDIS AMBER 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Londis White (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Londis White Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00001604 LONDIS WHITE 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Londis White Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00001605 LONDIS WHITE 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Magners",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Golden (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Golden Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024327 MAGNERS GOLD DRAUGHT 24x275ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Golden Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023424 MAGNERS GOLDEN KEG 50Lx1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000169 MAGNERS GOLDEN DR TINPRK 50LT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Golden Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"RT001922 RT MAGNERS GOLDEN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Light (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Light Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000006 MAGNERS LIGHT 24x330ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000158 MAGNERS LTE 6*4*330ML 4/3PROMO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Mid Strength (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Mid Strength Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000011 MAGNERS MID 12x568ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Original (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Original Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024959 MAG ORIG & MAG PEAR XMAS FDSU",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000009 MAGNERS ORIG 12x568ML NI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000018 MAGNERS 12x750ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000019 MAGNERS ORIG 24x330ML USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000020 MAGNERS LIGHT 6x4x330ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000021 MAGNERS 4x6x330ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000025 MAGNERS 6x1LTR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000026 MAGNERS ORIG 6x4x330ML AUSTRAL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000028 MAGNERS 6x4x330ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000030 MAGNERS 6x568ML RETAIL PACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000031 MAGNERS ORIG 6x4x330ML INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000035 MAGNERS 2x10x330ML BOTTLE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000036 MAGNERS ORIG 12x568ML INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000037 MAGNERS ORIG 24x330ML INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000043 MAGNERS ORIG 12x568ML AUSTRALI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000044 MAGNERS ORIGINAL 12x568 GB LCO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000045 MAGNERS ORIG 12x568 BAR CODED",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000050 MAGNERS 8x568ML BOTTLE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000142 MAGNERS NRB 24 X 330ML NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000147 MAGNERS NRB 12 X 568ML NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000165 1L MAGNERS ORIGINAL LIGHTWEIGH",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Original Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000144 MAGNERS 330ml LONG-NECK PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000181 MAGNERS ORIG 24x330ML PET NEW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Original Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024933 MAGNERS ORIGINAL 2x10 x 440ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"175000 MAGNERS CN440MP 02X12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000001 MAGNERS 1x12x440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000002 MAGNERS 24x330ML CAN AIRLINE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000003 MAGNERS ORIG 24x500ML USA CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000004 MAGNERS 2x12x440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000005 MAGNERS 3x8x440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000007 MAGNERS 3x8x500ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000010 MAGNERS ORIG 24x500ML NI CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000016 MAGNERS 24x440ML CAN PACK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000017 MAGNERS ORIG 12x568ML ON-T",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000023 MAGNERS LIGHT 24x500ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000024 MAGNERS ORIG 6x750ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000027 MAGNERS 6x4x330ML 4/3 PROMO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000032 MAGNERS 3x8x440ML GB CAN PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000033 MAGNERS ORIG 24x500ML FINLAND",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000038 MAGNERS ORIG 24x500ML FINLAND",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000143 MAGNERS 24x500ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000159 MAGNERS 3x8x500ml CAN + T-SHIR",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000162 MAGNERS 6X4X500ML PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000166 330ML MAGNERS ORIG 2X12 PK CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000185 MAGNERS ORIG 24x500ML PMP 5.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Original Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00023827 MAGNERS CIDER 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000008 MAGNERS ORIG DR INT'L 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000048 MAGNERS ORIG 30LT IN 50LT KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000049 MAGNERS ORIG 30LT KEG INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Original Road Tanker",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000012 MAGNERS ORIG DRAUGHT- BULK",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Pear (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Pear Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000022 MAGNERS PEAR 6x4x330ML BTL MP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000040 MAGNERS PEAR 12x568ML AUSTRALI",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000041 MAGNERS PEAR 12x568 BAR CODED",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000042 MAGNERS PEAR 24x330ML INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000046 MAGNERS PEAR 12x568ML LEASECO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000051 MAGNERS PEAR 8x568ML BOTTLE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000145 MAGNERS PEAR 24x330ML ON-TRADE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000146 MAGNERS PEAR568 12 X 568ML NRB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000163 MAGNERS PEAR 6X1 LITRE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000184 MAGNERS PEAR 6X1 LTR NEW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000186 MAGNERS PEAR 6x568ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Pear Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"80000160 MAGNERS PEAR 24X330ML PET BTL",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Pear Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024853 MAG PEAR 24x500ML PMP £5.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000013 MAGNERS PEAR 24x440ML CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000014 MAGNERS PEAR 24x500ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000015 MAGNERS PEAR 12x568ML OFF-TRAD",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000034 MAGNERS PEAR 24x500ML FINLAND",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000039 MAGNERS PEAR 12x568ML INT'L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000047 MAG PEAR 24x330ML CAN AIRLINE",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000161 MAGNERS PEAR 2x12x440ML CAN GB",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"80000164 MAGNERS PEAR 6X4X500ML PMP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Pear Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024962 MAGNERS DRY PEAR 50LT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"083232 MAGNERS CIDER 50L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Selection (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Selection Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024945 MAG SEL AUS BER&PEACH 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024946 MAG SEL AUS ORA&HONEY 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024947 MAG SEL AUS PEAR&GING 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024960 MAG SEL USA BER&PEACH 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Magners Specials (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Magners Specials Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024930 MAGNERS SPEC APP & HON 8x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024931 MAGNERS SPEC PEAR& GIN 8x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024932 MAGNERS SPEC APP & RHU 8x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024934 MAGNERS SPEC APP&HON 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024935 MAGNERS SPEC PEAR&GING 12x500m",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024936 MAGNERS SPEC APP&RHU 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024953 BULMERS SPEC  APP&RHU 12X500ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024954 BULMERS SPEC APP&HON  12X500ML",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Millennium",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL Breese (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL Breese Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021026 AUTUMN BREESE 2Lx6  pmp £1.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021027 BREESE 2Lx6  pmp £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021028 BREESE 3Lx4  pmp £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Morrisons",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Morrisons Pear Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Morrisons Pear Cider Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024858 MORRISONS PEAR CIDER 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Natch",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Natch (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Natch Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021097 NATCH 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Natch Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000679 NATCH CIDER PET 1.13Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00014074 NATCH AMBER 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Natch Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006259 NATCH 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Natch Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00022449 NATCH 50L KEG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Netto",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Netto White (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Netto White Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018707 NETTO WHITE CIDER 6x2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Nisa",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL White Strike (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"OL White Strike Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020030 WHITE STRIKE 1Lx12 PMP £1.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021031 WHITE STRIKE 2Lx6  pmp £2.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021033 WHITE STRIKE 1Lx12  pmp £1.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022551 WHITE STRIKE 1Lx12 PMP £1.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Strike Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000692 WHITE STRIKE (NISA) 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020031 WHITE STRIKE 2Lx6 PMP £2.09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020032 WHITE STRIKE 3Lx4 PMP £2.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021032 WHITE STRIKE 3Lx4  pmp GBP3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022549 WHITE STRIKE 3Lx4 PMP £3.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022550 WHITE STRIKE 2Lx6 PMP £2.45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OL White Strike Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019301 WHITE STRIKE (NISA) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Summerdown (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Summerdown Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019302 SUMMERDOWN AMBER 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Olde English",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Olde English (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Olde English Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000699 OLDE ENGLISH (EXP 6%) 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006929 OLDE ENGLISH 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006931 OLDE ENGLISH 6x2L PET",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006935 OLDE ENGLISH 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00014427 OLDE ENGLISH AMBER (PMP) 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018739 OLDE ENGLISH 4X3L PMP £3.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020870 OLDE ENGLISH 2Lx6 PMP GBP 2.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022501 OLDE ENGLISH 2Lx6 PMP £2.95",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022502 OLDE ENGLISH 3Lx4 PMP £3.89",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023026 OLDE ENGLISH 3Lx4 PMP £4.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023027 OLDE ENGLISH 2Lx6 PMP £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023590 OLDE ENGLISH 3Lx4 PMP £4.40",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023591 OLDE ENGLISH 2Lx6 PMP £3.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023877 OLDE ENGLISH 3Lx4 PMP £4.35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023878 OLDE ENGLISH 2Lx6 PMP £3.25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024849 OLDE ENGLISH 3Lx4 PMP £4.65",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024850 OLDE ENGLISH 2Lx6 PMP £3.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Olde English Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000519 OLDE ENGLISH (EXPORT) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006923 OLDE ENGLISH CIDER CAN 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006927 OLDE ENGLISH (+13.5%) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00014127 OLDE ENGLISH AMBER 440x18",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017554 OLDE ENGLISH(£5PMP/8PK) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017991 OLDE ENGLISH CIDER 440x10x2",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018517 OLDE ENGLISH 4x6x440 (6for4)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019936 OLDEENGLISH 2x12x440 (2FOR£12)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020702 OLDE ENGLISH 3x8x440ml £5",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020703 OLDE ENGLISH 3x8x500ml £5.50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021350 OLDE ENGLISH 568x24 Can",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021374 OLDE ENGLISH 440x15 Multipack",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021817 OLDE ENGLISH 440x8x3 Cans",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022226 OLDE ENGLISH 440x8x3 PMP £5.50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022227 OLDE ENGLISH 500x8x3 PMP £6.00",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022916 OLDE ENGLISH 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023024 OLDE ENGLISH 500x8x3 PMP £6.50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023025 OLDE ENGLISH 440x8x3 PMP £5.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023589 OLDE ENGLISH 500x8x3 PMP £6.70",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023648 OLDE ENGLISH 440x8x3 PMP £6.20",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023741 440ML OLDE ENGLISH EURO CAN X1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023866 OLDE ENGLISH 440x15 Multipack",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023930 OLDE ENGLISH 500x8x3 PMP £6.60",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024851 OLDE ENGLISH 3x8x500ml £6.99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Olde English Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000010 OLDE ENGLISH CIDER KEG 50L x1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020477 OLDE ENGLISH 30L Keg",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Old Somerset",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Old Somerset (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Old Somerset Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000737 OLD SOMERSET DRY 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000738 OLD SOMERSET DRY 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Old Somerset Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000736 OLD SOMERSET DRY 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00000739 OLD SOMERSET DRY (6 PK) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Orchard",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Orchard Hills (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Orchard Hills Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021482 ORCHARD HILLS 568x8 RetailPack",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021492 ORCHARD HILLS 568x12 *WIP*",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021582 ORCHARD HILLS 568x12 RetailPac",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021983 ORCHARD HILLS PEAR 568x12 WIP",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022094 ORCH HILLS PEAR & STRAW 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022999 ORCH HILLS AP & PEAR 568x12 RW",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Orchard Mill (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Orchard Mill Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017978 ORCHARD MILL CIDER 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Premium selection",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"County Series (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"County Series Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021061 GAYMERS COUNTY 8x500ml NRB SOM",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021062 GAYMERS COUNTY 8x500ml NRB DEV",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Orchard Reserve (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Orchard Reserve Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00013947 ORCHARD RES STEWLEY DRY 75x6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018194 NEWTONS VALE MEDIUM CIDER 75x6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021904 ORCHARD RES NEWTONS VALE 500x8",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Orchard Reserve Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019707 ORCHARD RESERVE STEWLEY 50L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Red C",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Red C (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Red C Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006762 RED C SWEET CIDER KEG 50Lx1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Sir William Perry",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Sir William Perry (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Sir William Perry Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018527 WILLIAMS SIR PERRY 24x500 CAN",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022878 WILLIAMS SIR PERRY 500x24 USA",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sir William Perry Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00000729 WILLIAMS SIR PERRY 50Lx1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Somerfield",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Simply Value (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Simply Value Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019982 SIMPLY VALUE CIDER 6 x 2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Spar Cider",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spar Amber Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spar Amber Cider Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00016900 SPAR AMBER 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00016901 SPAR AMBER 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spar Amber Cider Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00016899 SPAR AMBER 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spar White Cider (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spar White Cider Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00016898 SPAR WHITE 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Spectra",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spectra (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spectra Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006790 SPECTRA DRY WHITE (LAND) 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00017696 SPECTRA WHITE GBR 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spectra Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006891 SPECTRA WHITE (LAND) 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Taunton",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Special Vat (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Special Vat Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018738 SPECIAL VAT 6X2L P/M £2.49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00019999 SPECIAL VAT 4 X 3L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020893 SPECIAL VAT 6X2L P/M £2.75",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021902 SPECIAL VAT 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022521 SPECIAL VAT 2Lx6 PMP £2.95",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023019 SPECIAL VAT 2Lx6 PMP £3.19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00023588 SPECIAL VAT 2Lx6 PMP £3.29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Special Vat Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006234 SPECIAL VAT 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006236 SPECIAL VAT (+13.5%) 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006846 SPEC VAT 5%ABV 330x24 - DIS",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Special Vat Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006467 TAUNTON TRADITIONAL KEG 10Ax1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006726 SPECIAL VAT CIDER KEG 50Lx1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Tesco",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tesco Dry (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tesco Dry Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018108 TESCO DRY CIDER 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tesco Dry Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00018107 TESCO DRY CIDER 440x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tesco Oakley  (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tesco Oakley  Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021057 TESCO OAKLEY ROSE 75x6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Tesco Value (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Tesco Value Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00021905 TESCO VALUE 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Threshers",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Mahoneys (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Mahoneys Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00019941 THRESHERS MAHONEYS 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00020896 THRESHERS MAHONEYS 568x12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Mahoneys Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00020171 THRESHERS MAHONEYS 24x440ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: Waitrose",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Waitrose (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Waitrose Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00017742 WAITROSE STRONG DRY CIDER 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00018166 WAITROSE MED SWT CIDER 6x2L",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cider and Perry: White",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"White Star (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"White Star Bottle PET",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006273 WHITE STAR 2Lx6",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00006372 WHITE STAR 1Lx12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00021820 WHITE STAR 3Lx4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00022498 WHITE STAR 2LX192 EURO",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"White Star Can",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00006285 WHITE STAR 500x24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Dry Goods",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Dry Goods: Dry Goods",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Dry Goods (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Dry Goods Pack Type / Proc Step",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"070092 DG MULTISAN DET PET 6 X 1 LT",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"FABS",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"FABS: Ginger Fox",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ginger Fox (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ginger Fox Bottle Glass",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"00024951 GINGER FOX 24x330ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"00024952 GINGER FOX 12x500ml",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spirits",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Spirits: Ginger Grouse",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ginger Grouse (Brand)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ginger Grouse Keg & Drum",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"400062 GINGER GROUSE KEG 50L",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Total",
+			"ComponentName":"Beer",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total",
+			"ComponentName":"Cider and Perry",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total",
+			"ComponentName":"Dry Goods",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total",
+			"ComponentName":"FABS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total",
+			"ComponentName":"Spirits",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer",
+			"ComponentName":"Beer: Caledonia Best",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer",
+			"ComponentName":"Beer: Hendrys",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer",
+			"ComponentName":"Beer: Morrisons",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer",
+			"ComponentName":"Beer: Tennent's",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Caledonia Best",
+			"ComponentName":"Tennents Caledonia Best (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best (Brand)",
+			"ComponentName":"Tennents Caledonia Best Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best (Brand)",
+			"ComponentName":"Tennents Caledonia Best Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best Can",
+			"ComponentName":"400148 CALEDONIA BEST 6x4x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best Can",
+			"ComponentName":"400149 CALEDONIA BEST 6x4x440ml CN PM",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best Can",
+			"ComponentName":"400150 CALEDONIA BEST 2x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best Keg & Drum",
+			"ComponentName":"400076 CALEDONIA BEST 3.2% 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Caledonia Best Keg & Drum",
+			"ComponentName":"400107 CALEDONIA SMOOTH4% 11G KEG IRE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Hendrys",
+			"ComponentName":"Hendrys Lager (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hendrys Lager (Brand)",
+			"ComponentName":"Hendrys Lager Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hendrys Lager Can",
+			"ComponentName":"400037 HENDRYS 6x4x440ml CAN EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hendrys Lager Can",
+			"ComponentName":"A00005 HENDRYS 6x4x440ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Morrisons",
+			"ComponentName":"Morrisons Lager (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Morrisons Lager (Brand)",
+			"ComponentName":"Morrisons Lager Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Morrisons Lager Can",
+			"ComponentName":"400095 MORRISONS LAGER 2% 6X4X440ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's 1885 (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's 80/- (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Lager (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Lager (Foreign) (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Light 60/- (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Scotch Ale (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Special (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Sweetheart St (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennent's Velvet (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennents Original Export (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beer: Tennent's",
+			"ComponentName":"Tennet's Extra Strong (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 (Brand)",
+			"ComponentName":"Tennent's 1885 Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 (Brand)",
+			"ComponentName":"Tennent's 1885 Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 (Brand)",
+			"ComponentName":"Tennent's 1885 Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 (Brand)",
+			"ComponentName":"Tennent's 1885 Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Bottle Glass",
+			"ComponentName":"079332 Ten 1885 6X4 NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Can",
+			"ComponentName":"400057 T.1885 6x4x500ml CAN TRAY AUS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Can",
+			"ComponentName":"400060 T.1885 6x4x500ml CAN USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Keg & Drum",
+			"ComponentName":"005002 T.1885 50L KEG FRA/CANADA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Keg & Drum",
+			"ComponentName":"400061 T.1885 50L KEG USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Keg & Drum",
+			"ComponentName":"400201 T.1885 5% 25L KEG ITALY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 1885 Road Tanker",
+			"ComponentName":"400103 T.1885 RT HG BRIGHT IN ART",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 80/- (Brand)",
+			"ComponentName":"Tennent's 80/- Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's 80/- Keg & Drum",
+			"ComponentName":"004723 T.80 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Brand)",
+			"ComponentName":"Tennent's Lager Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Brand)",
+			"ComponentName":"Tennent's Lager Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Brand)",
+			"ComponentName":"Tennent's Lager Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Brand)",
+			"ComponentName":"Tennent's Lager Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Bottle Glass",
+			"ComponentName":"035262 XT.LAGER 1x20x275ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Bottle Glass",
+			"ComponentName":"102407 XT.LAGER 1x12x550ml NRB TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Bottle Glass",
+			"ComponentName":"400014 T.LAGER 1x12x550ml NRB TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Bottle Glass",
+			"ComponentName":"M10018 T.LAGER 4 X 6 X 300ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"02189X XT.LAGER 3x8x500ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"028347 XT.LAGER 6x4x500ml CAN STC EP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"032859 XT.LAGER 1x20x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"047996 XT.LAGER 6x4x568ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"053872 XT.LAGER 4x6x500ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"054283 XT.LAGER 2x12x500ml CAN STC",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"054836 XT.LAGER 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"056383 XT.LAGER 3x8x440ml CAN STC",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"061417 XT.LAGER 4x6x440ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"061484 XT.LAGER 2x12x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"061492 XT.LAGER 6x4x440ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"061875 XT.LAGER 1x18x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"064637 XT.LAGER 1x24x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"077860 XT.LAGER 1x15x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"078603 XT.LAGER 3x8x500ml CAN PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"079537 XT.LAGER 3x8x500ml CAN PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"082228 XT.LAGER 3x8x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"089818 XT.LAGER 3x8x440ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"089893 XT.LAGER 4x6x500ml CAN WRAP PM",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"097853 XT.LAGER 4x6x500ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"097977 XT.LAGER 3x8x440ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"115554 XT.LAGER 1x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400001 T.LAGER 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400002 T.LAGER 6x4x440ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400003 T.LAGER 6x4x568ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400004 T.LAGER 4x6x500ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400005 T.LAGER 4x6x440ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400006 T.LAGER 2x12x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400007 XT.LAGER 1x18x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400008 XT.LAGER 1x24x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400009 T.LAGER 1x15x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400010 T.LAGER 3x8x440ml CAN WRAP PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400013 T.LAGER 6x4x500ml CAN EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400015 T.LAGER 1x12x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400016 T.LAGER 1x20x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400022 T.LAGER 4x6x500ml CN WP PM ROI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400023 T.LAGER 2x10x440ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400024 XT.LAGER 1x10x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400035 T.LAGER 6x4x500ml CAN WRAP PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400050 T.LAGER 6x4x440ml CAN EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400066 T.LAGER 1x15x330ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400139 T.LAGER 3X8 CAN PMP £8.00",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400140 T.LAGER 2x12x440ml CAN VITAL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400141 T.LAGER 1x15x440ml CAN VITAL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"400145 T.LAGER 4x6x500ml CN WP PM ROI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Can",
+			"ComponentName":"A00017 XT.LAGER 3x8x440ml CAN WRAP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"011703 T.LAGER 11G KEG (IRE)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"012041 XT.LAGER 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"012319 XT.LAGER 22G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"012513 XT.LAGER 50L KEG ULL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"09000X T.LAGER 22G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"090425 T.LAGER 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Keg & Drum",
+			"ComponentName":"091634 XT.LAGER 50L KEG ULL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"002682 T.LAGER RT SG BRIGHT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"099317 T.LAGER RT HG BRIGHT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"100749 T.LAGER RT HG BRIGHT (IRE)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"4000112 XTLS ART SG BRTK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"400080 T.LAGER RT TN4 SG BRIGHT TITP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"400104 TLS RT SG BRIGHT IN ART",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"400112 TLS ART SG BTRK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"400146 CRP SG BRG IN ART",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager Road Tanker",
+			"ComponentName":"400147 CRA HG BRT IN ART",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Foreign) (Brand)",
+			"ComponentName":"Tennent's Lager (Foreign) Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Foreign) Keg & Drum",
+			"ComponentName":"090026 T.LAGER 11G KEG SPAIN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Lager (Foreign) Keg & Drum",
+			"ComponentName":"400142 T.LAGER FRANCE 30 LTR KEG 5%",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Light 60/- (Brand)",
+			"ComponentName":"Tennent's Light 60/- Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Light 60/- Keg & Drum",
+			"ComponentName":"004790 T.60 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale (Brand)",
+			"ComponentName":"Tennent's Scotch Ale Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale (Brand)",
+			"ComponentName":"Tennent's Scotch Ale Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Keg & Drum",
+			"ComponentName":"400202 T.SCOTCH ALE 9% 25L KEG ITALY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Road Tanker",
+			"ComponentName":"023547 T85 ART SG BRT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Road Tanker",
+			"ComponentName":"023574 T85 ART SG BRT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Road Tanker",
+			"ComponentName":"038237 T85 ART SG BRTK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Road Tanker",
+			"ComponentName":"400105 T.SCOTCH ALE RT SG BRT IN ART",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Scotch Ale Road Tanker",
+			"ComponentName":"400111 T.SCOTCH ALE ART SG BRTK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special (Brand)",
+			"ComponentName":"Tennent's Special Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special (Brand)",
+			"ComponentName":"Tennent's Special Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Can",
+			"ComponentName":"054860 XT.SPEC 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Can",
+			"ComponentName":"055174 XT.SPEC 2x12x500ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Can",
+			"ComponentName":"400018 T.SPEC 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Can",
+			"ComponentName":"400019 T.SPEC 2x12x500ml CAN MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Can",
+			"ComponentName":"400020 XT.SPEC 6x4x500ml CAN EUR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Special Keg & Drum",
+			"ComponentName":"011924 T.SPEC 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Sweetheart St (Brand)",
+			"ComponentName":"Tennent's Sweetheart St Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Sweetheart St (Brand)",
+			"ComponentName":"Tennent's Sweetheart St Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Sweetheart St Bottle Glass",
+			"ComponentName":"055336 XT.SWEET 6x4x275ml NRB TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Sweetheart St Can",
+			"ComponentName":"055255 XT.SWEET 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Sweetheart St Can",
+			"ComponentName":"400017 T.SWEET 6x4x500ml CAN TRAY",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet (Brand)",
+			"ComponentName":"Tennent's Velvet Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet (Brand)",
+			"ComponentName":"Tennent's Velvet Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet Can",
+			"ComponentName":"047147 XT.VELVET 1x24x440ml CAN DFC",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet Can",
+			"ComponentName":"050962 XT.VELVET 4x6x440ml CAN DFC",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet Keg & Drum",
+			"ComponentName":"004715 XT.VELVET 11G KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennent's Velvet Keg & Drum",
+			"ComponentName":"011975 XT.VELVET 50L KEG ULL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export (Brand)",
+			"ComponentName":"Tennents Original Export Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export (Brand)",
+			"ComponentName":"Tennents Original Export Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"164371 TENN ORIG EXP 4.7% 6X4 330 PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"164419 TENN ORIG EXP 4.7% 1X20X300ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"M10010 TENN ORIG EXP 4.7% 4 X 6 X 300",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"M10011 TENN ORIG EXP 4.7% 4x6x300 PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"M10012 TENN ORIG EXP 4.7% 12 X300ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Bottle Glass",
+			"ComponentName":"M10013 TENN ORIG EXP 4.7% 1X20 X300ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Can",
+			"ComponentName":"400108 TENN ORIG EXP 4.7% 2x10x440ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennents Original Export Can",
+			"ComponentName":"400109 TENN ORIG EXP 4.7% 6X4X 440ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennet's Extra Strong (Brand)",
+			"ComponentName":"Tennet's Extra Strong Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tennet's Extra Strong Keg & Drum",
+			"ComponentName":"400200 T.EXTRA STRONG 9.3% 25L KEG IT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Addlestone",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Aldi",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Asda",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Bestway",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Blacksmiths Cider",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Blackthorn",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Booker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Bulk",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Chapmans",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Cider Apple",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Diamond",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Doyles",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Firestorm",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Gaymers",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Havest",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Ice dragon",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: K",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Keanes",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Landmark",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Linden",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Londis",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Magners",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Millennium",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Morrisons",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Natch",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Netto",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Nisa",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Olde English",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Old Somerset",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Orchard",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Premium selection",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Red C",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Sir William Perry",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Somerfield",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Spar Cider",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Spectra",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Taunton",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Tesco",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Threshers",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: Waitrose",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry",
+			"ComponentName":"Cider and Perry: White",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Addlestone",
+			"ComponentName":"Addlestones (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones (Brand)",
+			"ComponentName":"Addlestones Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones (Brand)",
+			"ComponentName":"Addlestones Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones Bottle Glass",
+			"ComponentName":"00017801 ADDLESTONES 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones Bottle Glass",
+			"ComponentName":"00020420 ADDLESTONES 568x12 Retail",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones Bottle Glass",
+			"ComponentName":"00020895 ADDLESTONES 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones Bottle Glass",
+			"ComponentName":"00021909 ADDLESTONES 500x8",
+			"Weight":1
+		},
+		{
+			"ParentName":"Addlestones Keg & Drum",
+			"ComponentName":"00000523 ADDLESTONES CLOUDY KEG 45LX1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Aldi",
+			"ComponentName":"Aldi Strawberry (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Aldi",
+			"ComponentName":"Orchard Premium (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Aldi",
+			"ComponentName":"Taurus Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Aldi Strawberry (Brand)",
+			"ComponentName":"Aldi Strawberry Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Aldi Strawberry Bottle Glass",
+			"ComponentName":"00023002 ALDI STRAWBERRY 568X12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Premium (Brand)",
+			"ComponentName":"Orchard Premium Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Premium Bottle Glass",
+			"ComponentName":"00024942 ORCH PREM ORIG CIDER 12x568ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Premium Bottle Glass",
+			"ComponentName":"00024943 ORCH PREM PEAR CIDER 12x568ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider (Brand)",
+			"ComponentName":"Taurus Cider Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider (Brand)",
+			"ComponentName":"Taurus Cider Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Bottle PET",
+			"ComponentName":"00021565 TAURUS 2Lx192",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Bottle PET",
+			"ComponentName":"00021727 TAURUS 2Lx192xDUS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Can",
+			"ComponentName":"00021781 TAURUS 500x24 Cans",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Can",
+			"ComponentName":"00022650 TAURUS 440x12 Take Home Pack",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Can",
+			"ComponentName":"00022789 TAURUS 440x12 CHRISTMAS THP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Taurus Cider Can",
+			"ComponentName":"00023080 TAURUS 500x24 CANS (IRELAND)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Asda",
+			"ComponentName":"Asda Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asda Cider (Brand)",
+			"ComponentName":"Asda Cider Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asda Cider Bottle Glass",
+			"ComponentName":"00019609 ASDA IRISH STYLE CIDER 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bestway",
+			"ComponentName":"Bestway OL Country Choice (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bestway",
+			"ComponentName":"OL White Ace (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bestway",
+			"ComponentName":"OL Wild Oak (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bestway",
+			"ComponentName":"Wild Oak (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice (Brand)",
+			"ComponentName":"Bestway OL Country Choice Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00018173 COUNTRY CHOICE 6x2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00019895 COUNTRY CHOICE 6x2L PMP £1.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00021024 COUNTRY CHOICE 2Lx6 PMP £1.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00022509 COUNTRY CHOICE 2Lx6 PMP £1.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00023421 COUNTRY CHOICE 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00023585 COUNTRY CHOICE 3Lx4 PMP £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00023586 COUNTRY CHOICE 2Lx6 PMP £2.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00023918 COUNTRY CHOICE 3Lx4 PMP £3.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00023929 COUNTRY CHOICE 2Lx6 PMP £2.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00024833 COUNTRY CHOICE 3Lx4 PMP £3.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bestway OL Country Choice Bottle PET",
+			"ComponentName":"00024834 COUNTRY CHOICE 2Lx6 PMP £2.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace (Brand)",
+			"ComponentName":"OL White Ace Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace (Brand)",
+			"ComponentName":"OL White Ace Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace (Brand)",
+			"ComponentName":"OL White Ace Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle Glass",
+			"ComponentName":"00019891 WHITE ACE 12x1L PMP £1.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle Glass",
+			"ComponentName":"00021022 WHITE ACE 1Lx12 PMP £1.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle Glass",
+			"ComponentName":"00022506 WHITE ACE 1Lx12 PMP £1.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00006777 WHITE ACE (BEST/BAT PMP) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00019892 WHITE ACE 4x3L PMP £2.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00019893 WHITE ACE 6x2L PMP £2.09",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00021020 WHITE ACE 2Lx6 PMP £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00021021 WHITE ACE 3Lx4 PMP £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00022508 WHITE ACE 4x3L PMP £3.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00022520 WHITE ACE 2Lx6 PMP £2.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023581 WHITE ACE 3Lx4 PMP £3.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023582 WHITE ACE 1Lx12 PMP £1.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023583 WHITE ACE 2Lx6 PMP £2.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023914 WHITE ACE 1Lx12 PMP £1.55",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023915 WHITE ACE 2Lx6 PMP £2.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00023917 WHITE ACE 3Lx4 PMP £3.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00024836 WHITE ACE 1Lx12 PMP £1.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00024837 WHITE ACE 3Lx4 PMP £3.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Bottle PET",
+			"ComponentName":"00024838 WHITE ACE 2Lx6 PMP £2.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00019894 WHITE ACE 500x24 PMP 65p",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00021023 WHITE ACE 500x24 PMP 69p",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00022507 WHITE ACE 500x24 PMP 75p",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00023580 WHITE ACE 500MLx24 PMP £0.79",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00023920 WHITE ACE 500MLx24 PMP £0.85",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Ace Can",
+			"ComponentName":"00024835 WHITE ACE 500MLx24 PMP £0.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Wild Oak (Brand)",
+			"ComponentName":"OL Wild Oak Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Wild Oak Bottle PET",
+			"ComponentName":"00006286 WILD OAK (BESTWAY/BAT) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak (Brand)",
+			"ComponentName":"Wild Oak Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak (Brand)",
+			"ComponentName":"Wild Oak Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak Bottle PET",
+			"ComponentName":"00021025 WILD OAK 2Lx6 PMP £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak Bottle PET",
+			"ComponentName":"00022499 WILD OAK 2Lx6 PMP £2.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak Bottle PET",
+			"ComponentName":"00023931 WILD OAK 2Lx6 PMP £2.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"Wild Oak Can",
+			"ComponentName":"00023584 WILD OAK 2Lx6 PMP £2.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Blacksmiths Cider",
+			"ComponentName":"Blacksmiths Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blacksmiths Cider (Brand)",
+			"ComponentName":"Blacksmiths Cider Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blacksmiths Cider Bottle PET",
+			"ComponentName":"00000743 BLACKSMITH CIDER 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Blackthorn",
+			"ComponentName":"Blackthorn (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Blackthorn",
+			"ComponentName":"Dry Blackthorn (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn (Brand)",
+			"ComponentName":"Blackthorn Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn (Brand)",
+			"ComponentName":"Blackthorn Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn (Brand)",
+			"ComponentName":"Blackthorn Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn (Brand)",
+			"ComponentName":"Blackthorn Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn (Brand)",
+			"ComponentName":"Blackthorn Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle Glass",
+			"ComponentName":"00019326 BLACKTHORN 6x4x330ml NRB USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00014073 XBLACKTHORN 6x2L PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00018737 XBLACKTHORN 6x2L PET PM £2.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00019926 XBLACKTHORN 4x3L PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00020891 XBLACKTHORN 6x2L PET PM £2.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00021831 BLACKTHORN 6x2L PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00021836 BLACKTHORN 4x3L PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00021908 XBLACKTHORN 6x2L PET PM £3.09",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00023031 XBLACKTHORN 6x2L PET PM £3.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00023595 XBLACKTHORN 6x2L PET PM £3.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00023876 BLACKTHORN 6x2L PET PM £3.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Bottle PET",
+			"ComponentName":"00024847 BLACKTHORN 6x2L PET PM £3.65",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00016818 BLACKTHORN 24x500ml C FIN 4.7%",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00017555 XBLACKTHORN 3x8x440ml CAN PM",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00017992 XBLACKTHORN 2x10x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00018749 XBLACKTHORN 4x6x440ml CAN 6/4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00019935 XBLACKTHORN 2x12x440ml C 2/£12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00020700 XBLACKTHORN 3x8x440ml CAN PM£5",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00020701 XBLACKTHORN 3x8x500ml  PM£5.50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021822 BLACKTHORN 2x10x440ml C FRIDGE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021823 XBLACKTHORN 15x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021840 XBLACKTHORN 3x8x440ml  PM£5.50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021862 BLACKTHORN 6x4x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021863 BLACKTHORN 6x4x500ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021870 XBLACKTHORN 3x8x500ml  PM£6.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00021899 XBLACKTHORN 3x8x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00022410 XBLACKTHORN 24x440ml CAN SLAB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00022411 XBLACKTHORN 24x440ml CAN 24/15",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00022427 XBLACKTHORN 15x440ml CAN EUR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00022865 BLACKTHORN 24x500ml CAN USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023030 XBLACKTHORN 3x8x500ml  PM£6.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023032 XBLACKTHORN 3x8x440ml  PM£5.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023592 XBLACKTHORN 3x8x440ml  PM£6.20",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023593 XBLACKTHORN 6x4x500ml  PM£3.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023594 XBLACKTHORN 3x8x500ml  PM£6.95",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023867 BLACKTHORN 15x440ml CAN NEW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00023922 BLACKTHORN 3x8x500ml C PM£6.85",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00024726 BLACKTHORN 2x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Can",
+			"ComponentName":"00024852 BLACKTHORN 3x8x500ml  PM £7.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00006807 BLACKTHORN 50L KEG BLACKMATS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00006912 BLACKTHORN 30L KEG EXP 4.7%",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00017612 BLACKTHORN 50L KEG EXP 4.7%",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00021827 BLACKTHORN 30L KEG EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00021898 BLACKTHORN 50L KEG UK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Keg & Drum",
+			"ComponentName":"00023275 BLACKTHORN 30L KEG 4.7% ECOKEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Road Tanker",
+			"ComponentName":"00018729 BLACKTHORN  BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Road Tanker",
+			"ComponentName":"RT001242 RT BLACKTHORN USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Blackthorn Road Tanker",
+			"ComponentName":"RT001849 RT BLACKTHORN BULK CIDER -JERS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn (Brand)",
+			"ComponentName":"Dry Blackthorn Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn (Brand)",
+			"ComponentName":"Dry Blackthorn Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn (Brand)",
+			"ComponentName":"Dry Blackthorn Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn (Brand)",
+			"ComponentName":"Dry Blackthorn Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Bottle Glass",
+			"ComponentName":"00006910 BLACKTHORN DRY 6x1L NRB USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Bottle Glass",
+			"ComponentName":"00006922 XBLACKTHORN DRY 24x275ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00000691 BTHOR DRY 44Cx24 6PK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00000712 BLACKTHORN DRY 24x500ml  CANDA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00006915 XBLACKTHORN DRY 24x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00006916 XBLACKTHORN DRY 24x440mlXF CN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00006917 XBLACKTHORN DRY 18x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00006946 XBLACKTHORN DRY 2x12x440ml CN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00023479 BLACKTHORN DRY 6x4x500ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Can",
+			"ComponentName":"00023740 BLACKTHORN DRY 2x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Keg & Drum",
+			"ComponentName":"00006447 XBLACKTHORN DRY 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Keg & Drum",
+			"ComponentName":"00006450 BLACKTHORN DRY 50L KEG EXP 6%",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Keg & Drum",
+			"ComponentName":"00006483 BLACKTHORN DRY 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Blackthorn Road Tanker",
+			"ComponentName":"00017699 XBLACKTHORN DRY  BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Booker",
+			"ComponentName":"Carbon White (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White (Brand)",
+			"ComponentName":"Carbon White Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White (Brand)",
+			"ComponentName":"Carbon White Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White Bottle Glass",
+			"ComponentName":"00006774 CARBON WHITE (BOOKER) 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White Bottle PET",
+			"ComponentName":"00006819 CARBON WHITE (BOOKER) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White Bottle PET",
+			"ComponentName":"00021480 CARBON WHITE 1Lx12 pmp £1.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"Carbon White Bottle PET",
+			"ComponentName":"00021481 CARBON WHITE 2Lx6 pmp £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bulk",
+			"ComponentName":"Brand Not Applicable Bulk",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Bulk",
+			"ComponentName":"Bulk Special Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Brand Not Applicable Bulk",
+			"ComponentName":"Brand Not Applicable Bulk Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Brand Not Applicable Bulk Road Tanker",
+			"ComponentName":"RT001324 RT BASE VINTAGE 11% BSNPPJ11",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider (Brand)",
+			"ComponentName":"Bulk Special Cider Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00016909 DRY PERRY BULK 1Lx1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00018528 BULK WHITE CIDER",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00018529 BULK AMBER CIDER",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00019286 CIDER APPLE CONC SALES",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00020549 CIDER APPLE SALES",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00021626 UBL CIDER APPLE CONCENTRATE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulk Special Cider Road Tanker",
+			"ComponentName":"00022938 CARNABY BROWN BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Chapmans",
+			"ComponentName":"Chapmans (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Chapmans",
+			"ComponentName":"Chapmans Fruit (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans (Brand)",
+			"ComponentName":"Chapmans Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans (Brand)",
+			"ComponentName":"Chapmans Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans Bottle Glass",
+			"ComponentName":"00019169 CHAPMANS CIDER 12x568",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans Can",
+			"ComponentName":"00019320 CHAPMANS CIDER 330ml x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans Fruit (Brand)",
+			"ComponentName":"Chapmans Fruit Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Chapmans Fruit Bottle Glass",
+			"ComponentName":"00022471 CHAPMANS FRUIT CIDER 500x8",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Cider Apple",
+			"ComponentName":"Brand Not Applicable Cider Apple",
+			"Weight":1
+		},
+		{
+			"ParentName":"Brand Not Applicable Cider Apple",
+			"ComponentName":"Brand Not Applicable Cider Apple Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Brand Not Applicable Cider Apple Road Tanker",
+			"ComponentName":"RT001042 RT CIDER APPLE CONC 71 BRIX",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Diamond",
+			"ComponentName":"Diamond Black (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Diamond",
+			"ComponentName":"Diamond White (7.5% Abv) (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond Black (Brand)",
+			"ComponentName":"Diamond Black Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond Black Bottle Glass",
+			"ComponentName":"00006540 DIAMOND BLACK (4.7%) 275x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond Black Bottle Glass",
+			"ComponentName":"00006885 DIAMOND BLACK (4.7%) 275x6x4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) (Brand)",
+			"ComponentName":"Diamond White (7.5% Abv) Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) (Brand)",
+			"ComponentName":"Diamond White (7.5% Abv) Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) (Brand)",
+			"ComponentName":"Diamond White (7.5% Abv) Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle Glass",
+			"ComponentName":"00006842 DIAMOND WHITE NRB 275x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00000702 DIAMOND WHITE 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00018518 DIAMOND WHITE 6x2L PMP £2.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00020892 DIAMOND WHITE 6x2L PMP £2.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00022500 DIAMOND WHITE 2Lx6 PMP £2.95",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00023018 DIAMOND WHITE 2Lx6 PMP £3.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00023587 DIAMOND WHITE 2Lx6 PMP £3.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Bottle PET",
+			"ComponentName":"00024848 DIAMOND WHITE 2Lx6 PMP £3.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Can",
+			"ComponentName":"00006844 DIAMOND WHITE CAN 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Can",
+			"ComponentName":"00006845 DIAMOND WHITE (+13.5%) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Can",
+			"ComponentName":"00018745 DIAMOND WHITE 4x6x440 6for4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Diamond White (7.5% Abv) Can",
+			"ComponentName":"00021828 DIAMOND WHITE 500x4x6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Doyles",
+			"ComponentName":"Doyles (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Doyles (Brand)",
+			"ComponentName":"Doyles Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Doyles Bottle Glass",
+			"ComponentName":"00020551 DOYLES CIDER  568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Doyles Bottle Glass",
+			"ComponentName":"00022312 DOYLES PEAR CIDER 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Firestorm",
+			"ComponentName":"Firestorm (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Firestorm (Brand)",
+			"ComponentName":"Firestorm Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Firestorm Bottle PET",
+			"ComponentName":"00000666 FIRESTORM (PMP) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Cherry & Apple (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Fruit (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Original (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Pear (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Premium Mix (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Gaymers",
+			"ComponentName":"Gaymers Raspberry (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers (Brand)",
+			"ComponentName":"Gaymers Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers (Brand)",
+			"ComponentName":"Gaymers Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers (Brand)",
+			"ComponentName":"Gaymers Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Bottle Glass",
+			"ComponentName":"00024969 GAYMER APPLE 12 X 500 ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Can",
+			"ComponentName":"00024970 GAYMERS APPLE 15 X 330ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Road Tanker",
+			"ComponentName":"RT001711 RT GAYMERS ORIGINAL SYRUP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Road Tanker",
+			"ComponentName":"RT001820 RT GAYMERS ORIGINAL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple (Brand)",
+			"ComponentName":"Gaymers Cherry & Apple Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple (Brand)",
+			"ComponentName":"Gaymers Cherry & Apple Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Bottle Glass",
+			"ComponentName":"00024979 GAYM w.CH/AP 12 X 500ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Bottle Glass",
+			"ComponentName":"00024984 GAYM w. CH/AP 8 X 500ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Can",
+			"ComponentName":"00024980 GAYM w.CH/AP 2x 10x330ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Can",
+			"ComponentName":"00024981 GAYM wCH/AP 4X6X330 CN PM 6.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Can",
+			"ComponentName":"00024982 GAYM w.CH/AP 6 X 4 X 330ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Cherry & Apple Can",
+			"ComponentName":"00024983 GAYM w.CH/AP 6 X 4 X 440ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit (Brand)",
+			"ComponentName":"Gaymers Fruit Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit (Brand)",
+			"ComponentName":"Gaymers Fruit Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit (Brand)",
+			"ComponentName":"Gaymers Fruit Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Bottle Glass",
+			"ComponentName":"00023350 GAYMERS FRUIT 24x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Bottle Glass",
+			"ComponentName":"00023351 GAYMERS FRUIT 12x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Bottle Glass",
+			"ComponentName":"00023352 GAYMERS FRUIT 6x4x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Can",
+			"ComponentName":"00023363 GAYMERS FRUIT 10x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Can",
+			"ComponentName":"00023652 GAYMERS FRUIT 2x10x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Keg & Drum",
+			"ComponentName":"00023362 GAYMERS FRUIT 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Fruit Keg & Drum",
+			"ComponentName":"00023612 XGAYMERS FRUIT 30L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original (Brand)",
+			"ComponentName":"Gaymers Original Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original (Brand)",
+			"ComponentName":"Gaymers Original Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original (Brand)",
+			"ComponentName":"Gaymers Original Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original (Brand)",
+			"ComponentName":"Gaymers Original Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original (Brand)",
+			"ComponentName":"Gaymers Original Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00017802 XGAYMERS ORIG 12x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00017803 GAYMERS ORIG 6x4x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00019998 GAYMERS ORIG 12x568ml NRB MPCK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00020165 XGAYMERS 12x568ml NRB AUSTRAL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00020166 XGAYMERS ORIG 6x4x330ml NR AUS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00020894 GAYMERS ORIG 12x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00020912 XGAYMERS MIX 8x568  2PEARFREE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00020943 GAYMERS ORIG 8x568ml NRB SHRNK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00021299 XGAYMERS ORIG 8x568ml NRB ALDI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00021556 XGAYMERS ORIG 12x568 NRB TryME",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00021770 GAYMERS ORIG 12x568 NRB PB PCK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00022321 XGAYMERS ORIG 15x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00023544 XGAYMERS ORIG 8x568 NRB MP EUR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00024063 XGAYMERS ORIG 90x8x568 NR REPK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle Glass",
+			"ComponentName":"00024830 XGAYMERS ORIG 90x8x568ml NR EU",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle PET",
+			"ComponentName":"00020470 XGAYMERS ORIG 24x500ml PET DPD",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle PET",
+			"ComponentName":"00020928 GAYMERS ORIG 24x500ml PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle PET",
+			"ComponentName":"00021420 XGAYMERS ORIG 24x330ml PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Bottle PET",
+			"ComponentName":"00022088 BOURNE GAYMERS 500x24 PET-MCW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00020927 GAYMERS ORIG 24x500ml  CANADA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00022313 GAYMERS ORIG 24x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00022332 XGAYMERS ORIG 12x440ml CN FEST",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00022821 GAYMERS ORIG 2x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00023420 XGAYMERS ORIG 6x4x500ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Can",
+			"ComponentName":"00024567 XGAYMERS ORIG 2x12x440 CN LIDL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Keg & Drum",
+			"ComponentName":"00020513 GAYMERS ORIG 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Keg & Drum",
+			"ComponentName":"00022087 BOURNE GAYMERS 50L KEG - MCW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Keg & Drum",
+			"ComponentName":"00022715 GAYMERS ORIG 30L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Original Road Tanker",
+			"ComponentName":"00021111 GAYMERS ORIG BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear (Brand)",
+			"ComponentName":"Gaymers Pear Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear (Brand)",
+			"ComponentName":"Gaymers Pear Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear (Brand)",
+			"ComponentName":"Gaymers Pear Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear (Brand)",
+			"ComponentName":"Gaymers Pear Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear (Brand)",
+			"ComponentName":"Gaymers Pear Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00017804 XGAYMERS ORIG 24x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00020684 GAYMERS PEAR 12x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00020913 XGAYMERS PEAR 6x4x330 NRB ASDA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00020944 GAYMERS PEAR 8x568ml NRB SHRNK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00021091 GAYMERS PEAR 6x4x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00021373 XGAYMERS PEAR 8x568ml NR MPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00021557 XGAYMERS PEAR 12x568 NRB TryME",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00021771 GAYMERS PEAR 12x568 NR PUBPACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00022228 XGAYMERS PEAR 24x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00022322 XGAYMERS PEAR 15x330ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00022426 XGAYMERS PEAR 8x568ml NRB EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00022491 XGAYMERS PEAR 90x8x568 NR ALDI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00024064 GAYMERS PEAR 90x8x568 NR REPAK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00024829 GAYMERS PEAR 90x8x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle Glass",
+			"ComponentName":"00024972 GAYMERS PEAR 12 X 500ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle PET",
+			"ComponentName":"00020967 GAYMERS PEAR 24x500ml PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Bottle PET",
+			"ComponentName":"00021421 XGAYMERS PEAR 24x330ml PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00022314 GAYMERS PEAR 24x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00022333 XGAYMERS PEAR 12x440ml CN FEST",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00022822 GAYMERS PEAR 2x12x440ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00023419 XGAYMERS PEAR 6x4x500ml CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00024971 GAYMERS PEAR 15 X 330 ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00024973 GAYMERS PEAR 4X6X330ML CAN PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Can",
+			"ComponentName":"00024974 GAYMERS PEAR 6 X 4 X 440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Keg & Drum",
+			"ComponentName":"00020514 GAYMERS PEAR 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Keg & Drum",
+			"ComponentName":"00022573 GAYMERS PEAR 30L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Road Tanker",
+			"ComponentName":"00021112 GAYMERS PEAR BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Road Tanker",
+			"ComponentName":"RT001811 RT GAYMERS PEAR SYRUP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Pear Road Tanker",
+			"ComponentName":"RT001812 RT GAYMERS PEAR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Premium Mix (Brand)",
+			"ComponentName":"Gaymers Premium Mix Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Premium Mix Bottle Glass",
+			"ComponentName":"00021324 XGAYMERS MIX 348x568ml NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Premium Mix Bottle Glass",
+			"ComponentName":"00022895 GAYMERS MIX 3x4x500ml NRB BC",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Premium Mix Bottle Glass",
+			"ComponentName":"00024085 GAYMERS MIX 65x12x500ml NRB 4P",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry (Brand)",
+			"ComponentName":"Gaymers Raspberry Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry (Brand)",
+			"ComponentName":"Gaymers Raspberry Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Bottle Glass",
+			"ComponentName":"00024985 GAYM w. RAS 12 X 500 ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Bottle Glass",
+			"ComponentName":"00024986 GAYM w. RAS  8 X 500 ML BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Can",
+			"ComponentName":"00024975 GAYM w.RAS 6x4x440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Can",
+			"ComponentName":"00024976 GAYM w.RAS 2X10X330ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Can",
+			"ComponentName":"00024977 GAYM w.RAS 4X6X330 CAN PM 6.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gaymers Raspberry Can",
+			"ComponentName":"00024978 GAYM w.RAS 6x4x330ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Havest",
+			"ComponentName":"Havest Valley (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Havest Valley (Brand)",
+			"ComponentName":"Havest Valley Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Havest Valley Bottle PET",
+			"ComponentName":"00018706 HARVEST VALLEY CIDER 6x2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Ice dragon",
+			"ComponentName":"Ice Dragon (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon (Brand)",
+			"ComponentName":"Ice Dragon Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon (Brand)",
+			"ComponentName":"Ice Dragon Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon Bottle PET",
+			"ComponentName":"00000511 ICE DRAGON 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon Bottle PET",
+			"ComponentName":"00000706 ICE DRAGON 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon Can",
+			"ComponentName":"00000520 ICE DRAGON 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ice Dragon Can",
+			"ComponentName":"00000534 ICE DRAGON (+13.5%) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: K",
+			"ComponentName":"K Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"K Cider (Brand)",
+			"ComponentName":"K Cider Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"K Cider Can",
+			"ComponentName":"00000521 K CIDER CAN 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"K Cider Can",
+			"ComponentName":"00000536 K CIDER (+13.5%) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"K Cider Can",
+			"ComponentName":"00021825 K CIDER CAN 500x4x6",
+			"Weight":1
+		},
+		{
+			"ParentName":"K Cider Can",
+			"ComponentName":"00023872 K CIDER 500x8",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Keanes",
+			"ComponentName":"Keanes (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Keanes (Brand)",
+			"ComponentName":"Keanes Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Keanes Bottle Glass",
+			"ComponentName":"00021096 KEANES CIDER 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Landmark",
+			"ComponentName":"Heritage (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Landmark",
+			"ComponentName":"OL Eridge Vale (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Landmark",
+			"ComponentName":"OL White Storm (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Heritage (Brand)",
+			"ComponentName":"Heritage Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Heritage (Brand)",
+			"ComponentName":"Heritage Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Heritage Bottle PET",
+			"ComponentName":"00006187 HERITAGE CIDER (LANDMARK) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Heritage Can",
+			"ComponentName":"00006189 HERITAGE CIDER(LANDMARK)500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale (Brand)",
+			"ComponentName":"OL Eridge Vale Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale (Brand)",
+			"ComponentName":"OL Eridge Vale Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00017695 ERIDGE VALE 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00018712 ERIDGE VALE 6x2L P/M £2.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00021029 ERIDGE VALE 2Lx6  pmp £1.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00021030 ERIDGE VALE 3Lx4  pmp £2.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00022544 ERIDGE VALE 2Lx6 PMP £2.09",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00022545 ERIDGE VALE 3Lx4 PMP £3.15",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00023916 ERIDGE VALE 2Lx6 PMP £2.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00023919 ERIDGE VALE 3Lx4 £3.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00024841 ERIDGE VALE 2Lx6 PMP £2.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Bottle PET",
+			"ComponentName":"00024842 ERIDGE VALE 3Lx4 £3.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00006508 ERIDGE VALE STR (6%ABV) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00021104 ERIDGE VALE 500x24 pmp 65p",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00022543 ERIDGE VALE 500x24 PMP £0.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00023569 ERIDGE VALE 3Lx4 £3.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00023570 ERIDGE VALE 500x24 PMP £0.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00023571 ERIDGE VALE 2Lx6 PMP £2.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00023936 ERIDGE VALE 500x24 PMP £0.79",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Eridge Vale Can",
+			"ComponentName":"00024840 ERIDGE VALE 500x24 PMP £0.82",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm (Brand)",
+			"ComponentName":"OL White Storm Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm (Brand)",
+			"ComponentName":"OL White Storm Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm (Brand)",
+			"ComponentName":"OL White Storm Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle Glass",
+			"ComponentName":"00019953 WHITE STORM 12x1L pmp £1.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle Glass",
+			"ComponentName":"00021079 WHITE STORM 1Lx12 pmp £1.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle Glass",
+			"ComponentName":"00023574 WHITE STORM 500x24 PMP £0.79",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00006333 WHITE STORM 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00006818 WHITE STORM 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00019974 WHITE STORM  6x2L  pmp £2.09",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00020871 OLDE ENGLISH 3Lx4 PMP £3.79",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00022546 WHITE STORM 1Lx12 PMP £1.39",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00022547 WHITE STORM 2Lx6 PMP £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00022548 WHITE STORM 3Lx4 PMP £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00023572 WHITE STORM 1Lx12 PMP £1.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00023573 WHITE STORM 3Lx4 PMP £3.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00023575 WHITE STORM 2Lx6 PMP £2.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00023908 WHITE STORM 2Lx6 PMP £2.59",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00023913 WHITE STORM 3Lx4 PMP £3.65",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00024843 WHITE STORM 2Lx6 PMP £2.69",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00024844 WHITE STORM 3Lx4 PMP £3.79",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00024845 WHITE STORM 1Lx12 PMP £1.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00024949 WHITE STORM 1.125L PET 12.5%EF",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Bottle PET",
+			"ComponentName":"00024950 WHITE STORM 2.25L PET 12.5% EF",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Can",
+			"ComponentName":"00006852 WHITE STORM (LANDMARK) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Can",
+			"ComponentName":"00021078 WHITE STORM 500x24 pmp 69p",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Can",
+			"ComponentName":"00022581 WHITE STORM 500x24 PMP £0.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Can",
+			"ComponentName":"00023921 WHITE STORM 500x24 PMP £0.85",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Storm Can",
+			"ComponentName":"00024846 WHITE STORM 500x24 PMP £0.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Linden",
+			"ComponentName":"Linden (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Linden (Brand)",
+			"ComponentName":"Linden Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Linden Bottle PET",
+			"ComponentName":"00019954 LINDEN VILLAGE 6x2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Londis",
+			"ComponentName":"Londis Amber (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Londis",
+			"ComponentName":"Londis White (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis Amber (Brand)",
+			"ComponentName":"Londis Amber Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis Amber (Brand)",
+			"ComponentName":"Londis Amber Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis Amber Bottle PET",
+			"ComponentName":"00001598 LONDIS AMBER 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis Amber Bottle PET",
+			"ComponentName":"00001599 LONDIS AMBER 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis Amber Can",
+			"ComponentName":"00001596 LONDIS AMBER 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis White (Brand)",
+			"ComponentName":"Londis White Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis White (Brand)",
+			"ComponentName":"Londis White Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis White Bottle PET",
+			"ComponentName":"00001604 LONDIS WHITE 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Londis White Can",
+			"ComponentName":"00001605 LONDIS WHITE 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Golden (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Light (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Mid Strength (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Original (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Pear (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Selection (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Magners",
+			"ComponentName":"Magners Specials (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden (Brand)",
+			"ComponentName":"Magners Golden Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden (Brand)",
+			"ComponentName":"Magners Golden Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden (Brand)",
+			"ComponentName":"Magners Golden Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden Bottle Glass",
+			"ComponentName":"00024327 MAGNERS GOLD DRAUGHT 24x275ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden Keg & Drum",
+			"ComponentName":"00023424 MAGNERS GOLDEN KEG 50Lx1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden Keg & Drum",
+			"ComponentName":"80000169 MAGNERS GOLDEN DR TINPRK 50LT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Golden Road Tanker",
+			"ComponentName":"RT001922 RT MAGNERS GOLDEN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Light (Brand)",
+			"ComponentName":"Magners Light Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Light Can",
+			"ComponentName":"80000006 MAGNERS LIGHT 24x330ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Light Can",
+			"ComponentName":"80000158 MAGNERS LTE 6*4*330ML 4/3PROMO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Mid Strength (Brand)",
+			"ComponentName":"Magners Mid Strength Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Mid Strength Can",
+			"ComponentName":"80000011 MAGNERS MID 12x568ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original (Brand)",
+			"ComponentName":"Magners Original Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original (Brand)",
+			"ComponentName":"Magners Original Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original (Brand)",
+			"ComponentName":"Magners Original Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original (Brand)",
+			"ComponentName":"Magners Original Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original (Brand)",
+			"ComponentName":"Magners Original Road Tanker",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"00024959 MAG ORIG & MAG PEAR XMAS FDSU",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000009 MAGNERS ORIG 12x568ML NI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000018 MAGNERS 12x750ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000019 MAGNERS ORIG 24x330ML USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000020 MAGNERS LIGHT 6x4x330ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000021 MAGNERS 4x6x330ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000025 MAGNERS 6x1LTR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000026 MAGNERS ORIG 6x4x330ML AUSTRAL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000028 MAGNERS 6x4x330ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000030 MAGNERS 6x568ML RETAIL PACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000031 MAGNERS ORIG 6x4x330ML INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000035 MAGNERS 2x10x330ML BOTTLE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000036 MAGNERS ORIG 12x568ML INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000037 MAGNERS ORIG 24x330ML INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000043 MAGNERS ORIG 12x568ML AUSTRALI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000044 MAGNERS ORIGINAL 12x568 GB LCO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000045 MAGNERS ORIG 12x568 BAR CODED",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000050 MAGNERS 8x568ML BOTTLE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000142 MAGNERS NRB 24 X 330ML NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000147 MAGNERS NRB 12 X 568ML NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle Glass",
+			"ComponentName":"80000165 1L MAGNERS ORIGINAL LIGHTWEIGH",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle PET",
+			"ComponentName":"80000144 MAGNERS 330ml LONG-NECK PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Bottle PET",
+			"ComponentName":"80000181 MAGNERS ORIG 24x330ML PET NEW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"00024933 MAGNERS ORIGINAL 2x10 x 440ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"175000 MAGNERS CN440MP 02X12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000001 MAGNERS 1x12x440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000002 MAGNERS 24x330ML CAN AIRLINE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000003 MAGNERS ORIG 24x500ML USA CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000004 MAGNERS 2x12x440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000005 MAGNERS 3x8x440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000007 MAGNERS 3x8x500ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000010 MAGNERS ORIG 24x500ML NI CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000016 MAGNERS 24x440ML CAN PACK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000017 MAGNERS ORIG 12x568ML ON-T",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000023 MAGNERS LIGHT 24x500ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000024 MAGNERS ORIG 6x750ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000027 MAGNERS 6x4x330ML 4/3 PROMO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000032 MAGNERS 3x8x440ML GB CAN PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000033 MAGNERS ORIG 24x500ML FINLAND",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000038 MAGNERS ORIG 24x500ML FINLAND",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000143 MAGNERS 24x500ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000159 MAGNERS 3x8x500ml CAN + T-SHIR",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000162 MAGNERS 6X4X500ML PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000166 330ML MAGNERS ORIG 2X12 PK CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Can",
+			"ComponentName":"80000185 MAGNERS ORIG 24x500ML PMP 5.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Keg & Drum",
+			"ComponentName":"00023827 MAGNERS CIDER 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Keg & Drum",
+			"ComponentName":"80000008 MAGNERS ORIG DR INT'L 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Keg & Drum",
+			"ComponentName":"80000048 MAGNERS ORIG 30LT IN 50LT KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Keg & Drum",
+			"ComponentName":"80000049 MAGNERS ORIG 30LT KEG INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Original Road Tanker",
+			"ComponentName":"80000012 MAGNERS ORIG DRAUGHT- BULK",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear (Brand)",
+			"ComponentName":"Magners Pear Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear (Brand)",
+			"ComponentName":"Magners Pear Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear (Brand)",
+			"ComponentName":"Magners Pear Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear (Brand)",
+			"ComponentName":"Magners Pear Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000022 MAGNERS PEAR 6x4x330ML BTL MP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000040 MAGNERS PEAR 12x568ML AUSTRALI",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000041 MAGNERS PEAR 12x568 BAR CODED",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000042 MAGNERS PEAR 24x330ML INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000046 MAGNERS PEAR 12x568ML LEASECO",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000051 MAGNERS PEAR 8x568ML BOTTLE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000145 MAGNERS PEAR 24x330ML ON-TRADE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000146 MAGNERS PEAR568 12 X 568ML NRB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000163 MAGNERS PEAR 6X1 LITRE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000184 MAGNERS PEAR 6X1 LTR NEW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle Glass",
+			"ComponentName":"80000186 MAGNERS PEAR 6x568ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Bottle PET",
+			"ComponentName":"80000160 MAGNERS PEAR 24X330ML PET BTL",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"00024853 MAG PEAR 24x500ML PMP £5.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000013 MAGNERS PEAR 24x440ML CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000014 MAGNERS PEAR 24x500ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000015 MAGNERS PEAR 12x568ML OFF-TRAD",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000034 MAGNERS PEAR 24x500ML FINLAND",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000039 MAGNERS PEAR 12x568ML INT'L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000047 MAG PEAR 24x330ML CAN AIRLINE",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000161 MAGNERS PEAR 2x12x440ML CAN GB",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Can",
+			"ComponentName":"80000164 MAGNERS PEAR 6X4X500ML PMP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Keg & Drum",
+			"ComponentName":"00024962 MAGNERS DRY PEAR 50LT",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Pear Keg & Drum",
+			"ComponentName":"083232 MAGNERS CIDER 50L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Selection (Brand)",
+			"ComponentName":"Magners Selection Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Selection Bottle Glass",
+			"ComponentName":"00024945 MAG SEL AUS BER&PEACH 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Selection Bottle Glass",
+			"ComponentName":"00024946 MAG SEL AUS ORA&HONEY 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Selection Bottle Glass",
+			"ComponentName":"00024947 MAG SEL AUS PEAR&GING 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Selection Bottle Glass",
+			"ComponentName":"00024960 MAG SEL USA BER&PEACH 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials (Brand)",
+			"ComponentName":"Magners Specials Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024930 MAGNERS SPEC APP & HON 8x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024931 MAGNERS SPEC PEAR& GIN 8x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024932 MAGNERS SPEC APP & RHU 8x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024934 MAGNERS SPEC APP&HON 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024935 MAGNERS SPEC PEAR&GING 12x500m",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024936 MAGNERS SPEC APP&RHU 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024953 BULMERS SPEC  APP&RHU 12X500ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Magners Specials Bottle Glass",
+			"ComponentName":"00024954 BULMERS SPEC APP&HON  12X500ML",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Millennium",
+			"ComponentName":"OL Breese (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Breese (Brand)",
+			"ComponentName":"OL Breese Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Breese Bottle PET",
+			"ComponentName":"00021026 AUTUMN BREESE 2Lx6  pmp £1.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Breese Bottle PET",
+			"ComponentName":"00021027 BREESE 2Lx6  pmp £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL Breese Bottle PET",
+			"ComponentName":"00021028 BREESE 3Lx4  pmp £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Morrisons",
+			"ComponentName":"Morrisons Pear Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Morrisons Pear Cider (Brand)",
+			"ComponentName":"Morrisons Pear Cider Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Morrisons Pear Cider Bottle PET",
+			"ComponentName":"00024858 MORRISONS PEAR CIDER 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Natch",
+			"ComponentName":"Natch (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch (Brand)",
+			"ComponentName":"Natch Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch (Brand)",
+			"ComponentName":"Natch Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch (Brand)",
+			"ComponentName":"Natch Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch (Brand)",
+			"ComponentName":"Natch Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch Bottle Glass",
+			"ComponentName":"00021097 NATCH 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch Bottle PET",
+			"ComponentName":"00000679 NATCH CIDER PET 1.13Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch Bottle PET",
+			"ComponentName":"00014074 NATCH AMBER 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch Can",
+			"ComponentName":"00006259 NATCH 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Natch Keg & Drum",
+			"ComponentName":"00022449 NATCH 50L KEG",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Netto",
+			"ComponentName":"Netto White (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netto White (Brand)",
+			"ComponentName":"Netto White Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netto White Bottle PET",
+			"ComponentName":"00018707 NETTO WHITE CIDER 6x2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Nisa",
+			"ComponentName":"OL White Strike (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Nisa",
+			"ComponentName":"Summerdown (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike (Brand)",
+			"ComponentName":"OL White Strike Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike (Brand)",
+			"ComponentName":"OL White Strike Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike (Brand)",
+			"ComponentName":"OL White Strike Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle Glass",
+			"ComponentName":"00020030 WHITE STRIKE 1Lx12 PMP £1.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle Glass",
+			"ComponentName":"00021031 WHITE STRIKE 2Lx6  pmp £2.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle Glass",
+			"ComponentName":"00021033 WHITE STRIKE 1Lx12  pmp £1.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle Glass",
+			"ComponentName":"00022551 WHITE STRIKE 1Lx12 PMP £1.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00000692 WHITE STRIKE (NISA) 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00020031 WHITE STRIKE 2Lx6 PMP £2.09",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00020032 WHITE STRIKE 3Lx4 PMP £2.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00021032 WHITE STRIKE 3Lx4  pmp GBP3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00022549 WHITE STRIKE 3Lx4 PMP £3.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Bottle PET",
+			"ComponentName":"00022550 WHITE STRIKE 2Lx6 PMP £2.45",
+			"Weight":1
+		},
+		{
+			"ParentName":"OL White Strike Can",
+			"ComponentName":"00019301 WHITE STRIKE (NISA) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Summerdown (Brand)",
+			"ComponentName":"Summerdown Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Summerdown Can",
+			"ComponentName":"00019302 SUMMERDOWN AMBER 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Olde English",
+			"ComponentName":"Olde English (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English (Brand)",
+			"ComponentName":"Olde English Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English (Brand)",
+			"ComponentName":"Olde English Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English (Brand)",
+			"ComponentName":"Olde English Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00000699 OLDE ENGLISH (EXP 6%) 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00006929 OLDE ENGLISH 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00006931 OLDE ENGLISH 6x2L PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00006935 OLDE ENGLISH 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00014427 OLDE ENGLISH AMBER (PMP) 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00018739 OLDE ENGLISH 4X3L PMP £3.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00020870 OLDE ENGLISH 2Lx6 PMP GBP 2.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00022501 OLDE ENGLISH 2Lx6 PMP £2.95",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00022502 OLDE ENGLISH 3Lx4 PMP £3.89",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023026 OLDE ENGLISH 3Lx4 PMP £4.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023027 OLDE ENGLISH 2Lx6 PMP £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023590 OLDE ENGLISH 3Lx4 PMP £4.40",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023591 OLDE ENGLISH 2Lx6 PMP £3.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023877 OLDE ENGLISH 3Lx4 PMP £4.35",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00023878 OLDE ENGLISH 2Lx6 PMP £3.25",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00024849 OLDE ENGLISH 3Lx4 PMP £4.65",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Bottle PET",
+			"ComponentName":"00024850 OLDE ENGLISH 2Lx6 PMP £3.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00000519 OLDE ENGLISH (EXPORT) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00006923 OLDE ENGLISH CIDER CAN 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00006927 OLDE ENGLISH (+13.5%) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00014127 OLDE ENGLISH AMBER 440x18",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00017554 OLDE ENGLISH(£5PMP/8PK) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00017991 OLDE ENGLISH CIDER 440x10x2",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00018517 OLDE ENGLISH 4x6x440 (6for4)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00019936 OLDEENGLISH 2x12x440 (2FOR£12)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00020702 OLDE ENGLISH 3x8x440ml £5",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00020703 OLDE ENGLISH 3x8x500ml £5.50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00021350 OLDE ENGLISH 568x24 Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00021374 OLDE ENGLISH 440x15 Multipack",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00021817 OLDE ENGLISH 440x8x3 Cans",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00022226 OLDE ENGLISH 440x8x3 PMP £5.50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00022227 OLDE ENGLISH 500x8x3 PMP £6.00",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00022916 OLDE ENGLISH 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023024 OLDE ENGLISH 500x8x3 PMP £6.50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023025 OLDE ENGLISH 440x8x3 PMP £5.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023589 OLDE ENGLISH 500x8x3 PMP £6.70",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023648 OLDE ENGLISH 440x8x3 PMP £6.20",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023741 440ML OLDE ENGLISH EURO CAN X1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023866 OLDE ENGLISH 440x15 Multipack",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00023930 OLDE ENGLISH 500x8x3 PMP £6.60",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Can",
+			"ComponentName":"00024851 OLDE ENGLISH 3x8x500ml £6.99",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Keg & Drum",
+			"ComponentName":"00000010 OLDE ENGLISH CIDER KEG 50L x1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Olde English Keg & Drum",
+			"ComponentName":"00020477 OLDE ENGLISH 30L Keg",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Old Somerset",
+			"ComponentName":"Old Somerset (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset (Brand)",
+			"ComponentName":"Old Somerset Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset (Brand)",
+			"ComponentName":"Old Somerset Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset Bottle PET",
+			"ComponentName":"00000737 OLD SOMERSET DRY 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset Bottle PET",
+			"ComponentName":"00000738 OLD SOMERSET DRY 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset Can",
+			"ComponentName":"00000736 OLD SOMERSET DRY 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Old Somerset Can",
+			"ComponentName":"00000739 OLD SOMERSET DRY (6 PK) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Orchard",
+			"ComponentName":"Orchard Hills (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Orchard",
+			"ComponentName":"Orchard Mill (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills (Brand)",
+			"ComponentName":"Orchard Hills Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00021482 ORCHARD HILLS 568x8 RetailPack",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00021492 ORCHARD HILLS 568x12 *WIP*",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00021582 ORCHARD HILLS 568x12 RetailPac",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00021983 ORCHARD HILLS PEAR 568x12 WIP",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00022094 ORCH HILLS PEAR & STRAW 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Hills Bottle Glass",
+			"ComponentName":"00022999 ORCH HILLS AP & PEAR 568x12 RW",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Mill (Brand)",
+			"ComponentName":"Orchard Mill Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Mill Bottle PET",
+			"ComponentName":"00017978 ORCHARD MILL CIDER 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Premium selection",
+			"ComponentName":"County Series (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Premium selection",
+			"ComponentName":"Orchard Reserve (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"County Series (Brand)",
+			"ComponentName":"County Series Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"County Series Bottle Glass",
+			"ComponentName":"00021061 GAYMERS COUNTY 8x500ml NRB SOM",
+			"Weight":1
+		},
+		{
+			"ParentName":"County Series Bottle Glass",
+			"ComponentName":"00021062 GAYMERS COUNTY 8x500ml NRB DEV",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve (Brand)",
+			"ComponentName":"Orchard Reserve Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve (Brand)",
+			"ComponentName":"Orchard Reserve Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve Bottle Glass",
+			"ComponentName":"00013947 ORCHARD RES STEWLEY DRY 75x6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve Bottle Glass",
+			"ComponentName":"00018194 NEWTONS VALE MEDIUM CIDER 75x6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve Bottle Glass",
+			"ComponentName":"00021904 ORCHARD RES NEWTONS VALE 500x8",
+			"Weight":1
+		},
+		{
+			"ParentName":"Orchard Reserve Keg & Drum",
+			"ComponentName":"00019707 ORCHARD RESERVE STEWLEY 50L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Red C",
+			"ComponentName":"Red C (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Red C (Brand)",
+			"ComponentName":"Red C Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Red C Keg & Drum",
+			"ComponentName":"00006762 RED C SWEET CIDER KEG 50Lx1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Sir William Perry",
+			"ComponentName":"Sir William Perry (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sir William Perry (Brand)",
+			"ComponentName":"Sir William Perry Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sir William Perry (Brand)",
+			"ComponentName":"Sir William Perry Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sir William Perry Can",
+			"ComponentName":"00018527 WILLIAMS SIR PERRY 24x500 CAN",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sir William Perry Can",
+			"ComponentName":"00022878 WILLIAMS SIR PERRY 500x24 USA",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sir William Perry Keg & Drum",
+			"ComponentName":"00000729 WILLIAMS SIR PERRY 50Lx1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Somerfield",
+			"ComponentName":"Simply Value (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Simply Value (Brand)",
+			"ComponentName":"Simply Value Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Simply Value Bottle PET",
+			"ComponentName":"00019982 SIMPLY VALUE CIDER 6 x 2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Spar Cider",
+			"ComponentName":"Spar Amber Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Spar Cider",
+			"ComponentName":"Spar White Cider (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar Amber Cider (Brand)",
+			"ComponentName":"Spar Amber Cider Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar Amber Cider (Brand)",
+			"ComponentName":"Spar Amber Cider Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar Amber Cider Bottle PET",
+			"ComponentName":"00016900 SPAR AMBER 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar Amber Cider Bottle PET",
+			"ComponentName":"00016901 SPAR AMBER 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar Amber Cider Can",
+			"ComponentName":"00016899 SPAR AMBER 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar White Cider (Brand)",
+			"ComponentName":"Spar White Cider Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spar White Cider Bottle PET",
+			"ComponentName":"00016898 SPAR WHITE 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Spectra",
+			"ComponentName":"Spectra (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spectra (Brand)",
+			"ComponentName":"Spectra Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spectra (Brand)",
+			"ComponentName":"Spectra Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spectra Bottle PET",
+			"ComponentName":"00006790 SPECTRA DRY WHITE (LAND) 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spectra Bottle PET",
+			"ComponentName":"00017696 SPECTRA WHITE GBR 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spectra Can",
+			"ComponentName":"00006891 SPECTRA WHITE (LAND) 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Taunton",
+			"ComponentName":"Special Vat (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat (Brand)",
+			"ComponentName":"Special Vat Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat (Brand)",
+			"ComponentName":"Special Vat Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat (Brand)",
+			"ComponentName":"Special Vat Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00018738 SPECIAL VAT 6X2L P/M £2.49",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00019999 SPECIAL VAT 4 X 3L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00020893 SPECIAL VAT 6X2L P/M £2.75",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00021902 SPECIAL VAT 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00022521 SPECIAL VAT 2Lx6 PMP £2.95",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00023019 SPECIAL VAT 2Lx6 PMP £3.19",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Bottle PET",
+			"ComponentName":"00023588 SPECIAL VAT 2Lx6 PMP £3.29",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Can",
+			"ComponentName":"00006234 SPECIAL VAT 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Can",
+			"ComponentName":"00006236 SPECIAL VAT (+13.5%) 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Can",
+			"ComponentName":"00006846 SPEC VAT 5%ABV 330x24 - DIS",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Keg & Drum",
+			"ComponentName":"00006467 TAUNTON TRADITIONAL KEG 10Ax1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Special Vat Keg & Drum",
+			"ComponentName":"00006726 SPECIAL VAT CIDER KEG 50Lx1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Tesco",
+			"ComponentName":"Tesco Dry (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Tesco",
+			"ComponentName":"Tesco Oakley  (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Tesco",
+			"ComponentName":"Tesco Value (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Dry (Brand)",
+			"ComponentName":"Tesco Dry Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Dry (Brand)",
+			"ComponentName":"Tesco Dry Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Dry Bottle PET",
+			"ComponentName":"00018108 TESCO DRY CIDER 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Dry Can",
+			"ComponentName":"00018107 TESCO DRY CIDER 440x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Oakley  (Brand)",
+			"ComponentName":"Tesco Oakley  Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Oakley  Bottle Glass",
+			"ComponentName":"00021057 TESCO OAKLEY ROSE 75x6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Value (Brand)",
+			"ComponentName":"Tesco Value Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Tesco Value Bottle PET",
+			"ComponentName":"00021905 TESCO VALUE 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Threshers",
+			"ComponentName":"Mahoneys (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Mahoneys (Brand)",
+			"ComponentName":"Mahoneys Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Mahoneys (Brand)",
+			"ComponentName":"Mahoneys Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"Mahoneys Bottle Glass",
+			"ComponentName":"00019941 THRESHERS MAHONEYS 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Mahoneys Bottle Glass",
+			"ComponentName":"00020896 THRESHERS MAHONEYS 568x12",
+			"Weight":1
+		},
+		{
+			"ParentName":"Mahoneys Can",
+			"ComponentName":"00020171 THRESHERS MAHONEYS 24x440ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: Waitrose",
+			"ComponentName":"Waitrose (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Waitrose (Brand)",
+			"ComponentName":"Waitrose Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"Waitrose Bottle PET",
+			"ComponentName":"00017742 WAITROSE STRONG DRY CIDER 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"Waitrose Bottle PET",
+			"ComponentName":"00018166 WAITROSE MED SWT CIDER 6x2L",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cider and Perry: White",
+			"ComponentName":"White Star (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star (Brand)",
+			"ComponentName":"White Star Bottle PET",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star (Brand)",
+			"ComponentName":"White Star Can",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star Bottle PET",
+			"ComponentName":"00006273 WHITE STAR 2Lx6",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star Bottle PET",
+			"ComponentName":"00006372 WHITE STAR 1Lx12",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star Bottle PET",
+			"ComponentName":"00021820 WHITE STAR 3Lx4",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star Bottle PET",
+			"ComponentName":"00022498 WHITE STAR 2LX192 EURO",
+			"Weight":1
+		},
+		{
+			"ParentName":"White Star Can",
+			"ComponentName":"00006285 WHITE STAR 500x24",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Goods",
+			"ComponentName":"Dry Goods: Dry Goods",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Goods: Dry Goods",
+			"ComponentName":"Dry Goods (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Goods (Brand)",
+			"ComponentName":"Dry Goods Pack Type / Proc Step",
+			"Weight":1
+		},
+		{
+			"ParentName":"Dry Goods Pack Type / Proc Step",
+			"ComponentName":"070092 DG MULTISAN DET PET 6 X 1 LT",
+			"Weight":1
+		},
+		{
+			"ParentName":"FABS",
+			"ComponentName":"FABS: Ginger Fox",
+			"Weight":1
+		},
+		{
+			"ParentName":"FABS: Ginger Fox",
+			"ComponentName":"Ginger Fox (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ginger Fox (Brand)",
+			"ComponentName":"Ginger Fox Bottle Glass",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ginger Fox Bottle Glass",
+			"ComponentName":"00024951 GINGER FOX 24x330ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ginger Fox Bottle Glass",
+			"ComponentName":"00024952 GINGER FOX 12x500ml",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spirits",
+			"ComponentName":"Spirits: Ginger Grouse",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spirits: Ginger Grouse",
+			"ComponentName":"Ginger Grouse (Brand)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ginger Grouse (Brand)",
+			"ComponentName":"Ginger Grouse Keg & Drum",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ginger Grouse Keg & Drum",
+			"ComponentName":"400062 GINGER GROUSE KEG 50L",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Product.subsets/BrandPack.json",
+		"Product.subsets/BrandPackItem.json",
+		"Product.subsets/BrandPackItem-Cider.json",
+		"Product.subsets/BrandPackItem_Beer.json",
+		"Product.subsets/KeyBrand.json",
+		"Product.subsets/Level0.json",
+		"Product.subsets/Level1.json",
+		"Product.subsets/Level1+.json",
+		"Product.subsets/Magners Pear.json",
+		"Product.subsets/Prop2.json",
+		"Product.subsets/Proposed.json",
+		"Product.subsets/Select.json",
+		"Product.subsets/Tennants.json"
+	]
+}

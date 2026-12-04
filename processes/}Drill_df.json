@@ -1,0 +1,38 @@
+{
+	"@type":"Process",
+	"Name":"}Drill_df",
+	"HasSecurityAccess":false,
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"cubename",
+			"Prompt":"",
+			"Value":"scd",
+			"Type":"String"
+		},
+		{
+			"Name":"QC bBudget",
+			"Prompt":"",
+			"Value":"Budget",
+			"Type":"String"
+		},
+		{
+			"Name":"QC bUnit",
+			"Prompt":"",
+			"Value":"Marketing",
+			"Type":"String"
+		},
+		{
+			"Name":"QC cIndicators",
+			"Prompt":"",
+			"Value":"Material Cost",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1796051234000"
+}

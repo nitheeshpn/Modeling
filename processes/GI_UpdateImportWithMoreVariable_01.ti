@@ -1,0 +1,39 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+SetInputCharacterSet('TM1CS_ISO_8859_1');
+vType='N';
+vWeight=1.0;
+If (DimensionExists('abc_attribute') = 0);
+DimensionCreate('abc_attribute');
+EndIf;
+lastAttr='';
+iAttr=DIMSIZ('}ElementAttributes_abc_attribute');
+i=iAttr;
+While(i > 0);
+attrName = DIMNM('}ElementAttributes_abc_attribute', i);
+If(SUBST(attrName,0,1)@<>'}');
+lastAttr=attrName;
+i=0;
+Else;
+i=i-1;
+EndIf;
+End;
+ElementAttrInsert('abc_attribute','abc_attribute',lastAttr,'Attribute','S');
+lastAttr = 'Attribute';
+
+#endregion
+#region Metadata
+v1 = 'test v1';
+If(Leaf@<>'');
+HierarchyElementInsert('abc_attribute','abc_attribute','',Leaf,vType);
+EndIf;
+
+#endregion
+#region Data
+v1 = 'test v1';
+If(Leaf@<>'');
+ElementAttrPutS(v1,'abc_attribute','abc_attribute',Leaf,'Attribute');
+EndIf;
+
+#endregion

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"ODBC2",
+	"Hierarchies@Code.links":
+	[
+		"ODBC2.hierarchies/ODBC2.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('ODBC2')/Hierarchies('ODBC2')"
+	}
+}

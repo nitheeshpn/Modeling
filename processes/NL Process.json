@@ -1,0 +1,14 @@
+{
+	"@type":"Process",
+	"Name":"NL Process",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"NL Process.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1760732146000",
+	"VariablesUIData": []
+}

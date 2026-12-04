@@ -1,0 +1,20 @@
+{
+	"@type":"Subset",
+	"Name":"Japan 065",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Japan 065')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3269-065')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('9992-065')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('9997-065')"
+		}
+	]
+}

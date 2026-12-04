@@ -1,0 +1,24 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Dim2",
+	"Elements":
+	[
+		{
+			"Name":"a",
+			"Type":"String"
+		},
+		{
+			"Name":"b",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"c",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"d",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

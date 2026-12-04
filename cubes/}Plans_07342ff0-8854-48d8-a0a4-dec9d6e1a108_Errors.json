@@ -1,0 +1,17 @@
+{
+	"@type":"Cube",
+	"Name":"}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Errors",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Tasks')"
+		},
+		{
+			"@id":"Dimensions('}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_ErrorLines')"
+		},
+		{
+			"@id":"Dimensions('}Plans_Errors')"
+		}
+	],
+	"Views@Code.links":[]
+}

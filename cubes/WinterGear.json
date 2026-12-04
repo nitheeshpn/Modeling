@@ -1,0 +1,20 @@
+{
+	"@type":"Cube",
+	"Name":"WinterGear",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('Items')"
+		},
+		{
+			"@id":"Dimensions('Products')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"WinterGear.views/All.json",
+		"WinterGear.views/ProductView.json",
+		"WinterGear.views/WinterGear.json"
+	]
+}

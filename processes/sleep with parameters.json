@@ -1,0 +1,46 @@
+{
+	"@type":"Process",
+	"Name":"sleep with parameters",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"sleep with parameters.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"P1",
+			"Prompt":"sleep",
+			"Value":360,
+			"Type":"Numeric"
+		},
+		{
+			"Name":"P2",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"P3",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"P4",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"P5",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1759861691000",
+	"VariablesUIData": []
+}

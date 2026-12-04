@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"}HierarchyAttributes_QC mTargets",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Hierarchies_QC mTargets')"
+		},
+		{
+			"@id":"Dimensions('}HierarchyAttributes_QC mTargets')"
+		}
+	],
+	"Views@Code.links":[]
+}

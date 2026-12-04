@@ -1,0 +1,8 @@
+#Region System
+FEEDSTRINGS;
+SKIPCHECK;
+#EndRegion
+
+['local']=1;
+
+[]=IF(!plan_currency @= DB('plan_Control','Corporate Currency','Setting'),1, STET);

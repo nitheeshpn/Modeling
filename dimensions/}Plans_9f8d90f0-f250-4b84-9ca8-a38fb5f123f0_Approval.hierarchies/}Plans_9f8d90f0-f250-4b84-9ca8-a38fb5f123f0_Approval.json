@@ -1,0 +1,2520 @@
+{
+	"@type":"Hierarchy",
+	"Name":"}Plans_9f8d90f0-f250-4b84-9ca8-a38fb5f123f0_Approval",
+	"Elements":
+	[
+		{
+			"Name":"TOTAL OPEX",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Net Compensation",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"CAPEXPHR - Capitalized HR Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7319",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731900",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"FRINBEN - Domestic and Intl fringe benefits",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7356",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"735600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"735700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OTHBEN - Other Personnel Cost",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7383",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7386",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7387",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7388",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7768",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"776800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7769",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"776900",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OTHREL - Relocation Cost",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7385",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"RECMNT - Recruitment Cost",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7384",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"738400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SALBON - Bonus",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7306",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7307",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7312",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"731201",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7315",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SALSEVR - Severance",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7308",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SALWAG - Salary and Wages Exempt and Non-Exempt",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7301",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7311",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7304",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SALWCOM - Wages Commissions",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7302",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SALWOT - Salaries and Wages Overtime",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7305",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"730500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"STFAGMENT - Staff Augmentation",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7317",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7318",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"731800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cost Of Products Software Sold",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"6110",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"611000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"6120",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"612000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"6130",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"613000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"6140",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"614000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"6165",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"616500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Depreciation And Amortization",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"DEPEXP - Depreciation",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7525",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"752500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7530",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"753000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7540",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"754000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7545",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"754500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7550",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"755000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7570",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"757000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7585",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"758500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"INTAMT - Intangibles Amortization",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7535",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"753500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7621",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"762100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"762101",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7623",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"762300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7625",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"762500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7626",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"762600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"762601",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7630",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"763000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Equipment Supplies  Occupancy",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"COMPFRMSUP - Computer Forms Supplies",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7460",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"746000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7462",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"746200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"EQPRENT - Equipment and Rental Costs",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7410",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"741000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7411",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"741100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"EQPREPMAIN - Repairs and Maintenance Costs",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7412",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"741200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7413",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"741300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OCPNCY - Occupancy",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7420",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"742000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7421",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"742100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7422",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"742200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7423",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"742300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"POSTSHIP - Postage and Shipping non reimbursable",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7670",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"767000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7671",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"767100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"SFTEXP - Software Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7720",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"772000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7721",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"772100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net  IT Services and Telecom",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"TELCOMEMP - Telecommunications Employee",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7434",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"743400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"TELCOMINF - Telecommunications Infrastructure",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7430",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"743000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7445",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"744500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"COMPSER - Computer Services",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7450",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"745000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Other Costs Of Revenues",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"AGTCOM - Agent Commissions",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7752",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"775200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"BADDBT - Accounts Receivable Bad Debts",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7725",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"772500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OPLOSS - Operating Losses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7726",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"772600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7727",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"772700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7764",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"776400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"BNKCHGS - Bank Charges",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7775",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"777500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"CONTRI - Contributions",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7730",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"773000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"CUREXC - Foreign Exchange (Gain)/Loss",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7715",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"771500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"EXTACSEXP - External Access Fees",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7734",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"773400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7735",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"773500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"INSEXP - Insurance Expense Risk And Liability",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7704",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"770400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7705",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"770500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7709",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"770900",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"MININT - Minority Interest JV",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7750",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"775000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8150",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"815000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OTHASTEXP - Other Asset Related Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7762",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"776200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OTHEXP - Other Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7759",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"775900",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7773",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"777300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7798",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"779800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"TAXOTI - Taxes Other Than Income Payroll",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7748",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"774800",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Advertising And Promotional Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"ADVPRO - Advertising And Promotional Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7650",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"765000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7651",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"765100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Outside And Professional Services",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"CAPPROFEXP - Capitalized Professional Services Expense",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7649",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764900",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OUTPRO_TIER3 - Outside And Professional Services",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7640",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7641",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7642",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7643",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7644",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7646",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"764600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Business Travel  Entertainment",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"TRAVEL_TIER3 - Business Travel  Entertainment",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7659",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"766600",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"766700",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"7660",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"766100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"766200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"766300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"766400",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"766500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Intercompany Transactions",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"ALOCIN - Allocations Incoming",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7850",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"785000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"ALOCOUT - Allocations Outgoing",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7851",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"785100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gap Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"EXPGAP - Expense Gap for Plan Forecast",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"7795",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"779500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"interest Income",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"INTINC_TIER3 - Interest Income",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"8613",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"861300",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Non Operating Expenses",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"INTEXP - Interest Expense",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"8110",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"811000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8120",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"812000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"TICINT - Total I/Co Interest",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"8200",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"820000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8210",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"821000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8220",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"822100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"822200",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8225",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"822500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Income Taxes",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"FRNTAX - Foreign Income Taxes",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"8761",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"876100",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Nonrecurring Charges",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"NONRECUR - Nonrecurring Charges",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"8905",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"890500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8935",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"893500",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"8960",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"896000",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net Compensation",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Cost Of Products Software Sold",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Depreciation And Amortization",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net Equipment Supplies  Occupancy",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net  IT Services and Telecom",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net Other Costs Of Revenues",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Advertising And Promotional Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net Outside And Professional Services",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Net Business Travel  Entertainment",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Intercompany Transactions",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Gap Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"interest Income",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Non Operating Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Income Taxes",
+			"Weight":1
+		},
+		{
+			"ParentName":"TOTAL OPEX",
+			"ComponentName":"Nonrecurring Charges",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"CAPEXPHR - Capitalized HR Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"FRINBEN - Domestic and Intl fringe benefits",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"OTHBEN - Other Personnel Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"OTHREL - Relocation Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"RECMNT - Recruitment Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"SALBON - Bonus",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"SALSEVR - Severance",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"SALWAG - Salary and Wages Exempt and Non-Exempt",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"SALWCOM - Wages Commissions",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"SALWOT - Salaries and Wages Overtime",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Compensation",
+			"ComponentName":"STFAGMENT - Staff Augmentation",
+			"Weight":1
+		},
+		{
+			"ParentName":"CAPEXPHR - Capitalized HR Expenses",
+			"ComponentName":"7319",
+			"Weight":1
+		},
+		{
+			"ParentName":"7319",
+			"ComponentName":"731900",
+			"Weight":1
+		},
+		{
+			"ParentName":"FRINBEN - Domestic and Intl fringe benefits",
+			"ComponentName":"7356",
+			"Weight":1
+		},
+		{
+			"ParentName":"7356",
+			"ComponentName":"735600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7356",
+			"ComponentName":"735700",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7383",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7386",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7387",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7388",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7768",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHBEN - Other Personnel Cost",
+			"ComponentName":"7769",
+			"Weight":1
+		},
+		{
+			"ParentName":"7383",
+			"ComponentName":"738300",
+			"Weight":1
+		},
+		{
+			"ParentName":"7386",
+			"ComponentName":"738600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7387",
+			"ComponentName":"738700",
+			"Weight":1
+		},
+		{
+			"ParentName":"7388",
+			"ComponentName":"738800",
+			"Weight":1
+		},
+		{
+			"ParentName":"7768",
+			"ComponentName":"776800",
+			"Weight":1
+		},
+		{
+			"ParentName":"7769",
+			"ComponentName":"776900",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHREL - Relocation Cost",
+			"ComponentName":"7385",
+			"Weight":1
+		},
+		{
+			"ParentName":"7385",
+			"ComponentName":"738500",
+			"Weight":1
+		},
+		{
+			"ParentName":"RECMNT - Recruitment Cost",
+			"ComponentName":"7384",
+			"Weight":1
+		},
+		{
+			"ParentName":"7384",
+			"ComponentName":"738400",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALBON - Bonus",
+			"ComponentName":"7306",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALBON - Bonus",
+			"ComponentName":"7307",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALBON - Bonus",
+			"ComponentName":"7312",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALBON - Bonus",
+			"ComponentName":"7315",
+			"Weight":1
+		},
+		{
+			"ParentName":"7306",
+			"ComponentName":"730600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7307",
+			"ComponentName":"730700",
+			"Weight":1
+		},
+		{
+			"ParentName":"7312",
+			"ComponentName":"731200",
+			"Weight":1
+		},
+		{
+			"ParentName":"7312",
+			"ComponentName":"731201",
+			"Weight":1
+		},
+		{
+			"ParentName":"7315",
+			"ComponentName":"731500",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALSEVR - Severance",
+			"ComponentName":"7308",
+			"Weight":1
+		},
+		{
+			"ParentName":"7308",
+			"ComponentName":"730800",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALWAG - Salary and Wages Exempt and Non-Exempt",
+			"ComponentName":"7301",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALWAG - Salary and Wages Exempt and Non-Exempt",
+			"ComponentName":"7311",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALWAG - Salary and Wages Exempt and Non-Exempt",
+			"ComponentName":"7304",
+			"Weight":1
+		},
+		{
+			"ParentName":"7301",
+			"ComponentName":"730100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7311",
+			"ComponentName":"731100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7304",
+			"ComponentName":"730400",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALWCOM - Wages Commissions",
+			"ComponentName":"7302",
+			"Weight":1
+		},
+		{
+			"ParentName":"7302",
+			"ComponentName":"730200",
+			"Weight":1
+		},
+		{
+			"ParentName":"SALWOT - Salaries and Wages Overtime",
+			"ComponentName":"7305",
+			"Weight":1
+		},
+		{
+			"ParentName":"7305",
+			"ComponentName":"730500",
+			"Weight":1
+		},
+		{
+			"ParentName":"STFAGMENT - Staff Augmentation",
+			"ComponentName":"7317",
+			"Weight":1
+		},
+		{
+			"ParentName":"STFAGMENT - Staff Augmentation",
+			"ComponentName":"7318",
+			"Weight":1
+		},
+		{
+			"ParentName":"7317",
+			"ComponentName":"731700",
+			"Weight":1
+		},
+		{
+			"ParentName":"7318",
+			"ComponentName":"731800",
+			"Weight":1
+		},
+		{
+			"ParentName":"Cost Of Products Software Sold",
+			"ComponentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"Weight":1
+		},
+		{
+			"ParentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"ComponentName":"6110",
+			"Weight":1
+		},
+		{
+			"ParentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"ComponentName":"6120",
+			"Weight":1
+		},
+		{
+			"ParentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"ComponentName":"6130",
+			"Weight":1
+		},
+		{
+			"ParentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"ComponentName":"6140",
+			"Weight":1
+		},
+		{
+			"ParentName":"COPSLD_TIER3 - Cost Of Products Software Sold",
+			"ComponentName":"6165",
+			"Weight":1
+		},
+		{
+			"ParentName":"6110",
+			"ComponentName":"611000",
+			"Weight":1
+		},
+		{
+			"ParentName":"6120",
+			"ComponentName":"612000",
+			"Weight":1
+		},
+		{
+			"ParentName":"6130",
+			"ComponentName":"613000",
+			"Weight":1
+		},
+		{
+			"ParentName":"6140",
+			"ComponentName":"614000",
+			"Weight":1
+		},
+		{
+			"ParentName":"6165",
+			"ComponentName":"616500",
+			"Weight":1
+		},
+		{
+			"ParentName":"Depreciation And Amortization",
+			"ComponentName":"DEPEXP - Depreciation",
+			"Weight":1
+		},
+		{
+			"ParentName":"Depreciation And Amortization",
+			"ComponentName":"INTAMT - Intangibles Amortization",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7525",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7530",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7540",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7545",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7550",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7570",
+			"Weight":1
+		},
+		{
+			"ParentName":"DEPEXP - Depreciation",
+			"ComponentName":"7585",
+			"Weight":1
+		},
+		{
+			"ParentName":"7525",
+			"ComponentName":"752500",
+			"Weight":1
+		},
+		{
+			"ParentName":"7530",
+			"ComponentName":"753000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7540",
+			"ComponentName":"754000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7545",
+			"ComponentName":"754500",
+			"Weight":1
+		},
+		{
+			"ParentName":"7550",
+			"ComponentName":"755000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7570",
+			"ComponentName":"757000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7585",
+			"ComponentName":"758500",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7535",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7621",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7623",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7625",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7626",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTAMT - Intangibles Amortization",
+			"ComponentName":"7630",
+			"Weight":1
+		},
+		{
+			"ParentName":"7535",
+			"ComponentName":"753500",
+			"Weight":1
+		},
+		{
+			"ParentName":"7621",
+			"ComponentName":"762100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7621",
+			"ComponentName":"762101",
+			"Weight":1
+		},
+		{
+			"ParentName":"7623",
+			"ComponentName":"762300",
+			"Weight":1
+		},
+		{
+			"ParentName":"7625",
+			"ComponentName":"762500",
+			"Weight":1
+		},
+		{
+			"ParentName":"7626",
+			"ComponentName":"762600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7626",
+			"ComponentName":"762601",
+			"Weight":1
+		},
+		{
+			"ParentName":"7630",
+			"ComponentName":"763000",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"COMPFRMSUP - Computer Forms Supplies",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"EQPRENT - Equipment and Rental Costs",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"EQPREPMAIN - Repairs and Maintenance Costs",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"OCPNCY - Occupancy",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"POSTSHIP - Postage and Shipping non reimbursable",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Equipment Supplies  Occupancy",
+			"ComponentName":"SFTEXP - Software Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"COMPFRMSUP - Computer Forms Supplies",
+			"ComponentName":"7460",
+			"Weight":1
+		},
+		{
+			"ParentName":"COMPFRMSUP - Computer Forms Supplies",
+			"ComponentName":"7462",
+			"Weight":1
+		},
+		{
+			"ParentName":"7460",
+			"ComponentName":"746000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7462",
+			"ComponentName":"746200",
+			"Weight":1
+		},
+		{
+			"ParentName":"EQPRENT - Equipment and Rental Costs",
+			"ComponentName":"7410",
+			"Weight":1
+		},
+		{
+			"ParentName":"EQPRENT - Equipment and Rental Costs",
+			"ComponentName":"7411",
+			"Weight":1
+		},
+		{
+			"ParentName":"7410",
+			"ComponentName":"741000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7411",
+			"ComponentName":"741100",
+			"Weight":1
+		},
+		{
+			"ParentName":"EQPREPMAIN - Repairs and Maintenance Costs",
+			"ComponentName":"7412",
+			"Weight":1
+		},
+		{
+			"ParentName":"EQPREPMAIN - Repairs and Maintenance Costs",
+			"ComponentName":"7413",
+			"Weight":1
+		},
+		{
+			"ParentName":"7412",
+			"ComponentName":"741200",
+			"Weight":1
+		},
+		{
+			"ParentName":"7413",
+			"ComponentName":"741300",
+			"Weight":1
+		},
+		{
+			"ParentName":"OCPNCY - Occupancy",
+			"ComponentName":"7420",
+			"Weight":1
+		},
+		{
+			"ParentName":"OCPNCY - Occupancy",
+			"ComponentName":"7421",
+			"Weight":1
+		},
+		{
+			"ParentName":"OCPNCY - Occupancy",
+			"ComponentName":"7422",
+			"Weight":1
+		},
+		{
+			"ParentName":"OCPNCY - Occupancy",
+			"ComponentName":"7423",
+			"Weight":1
+		},
+		{
+			"ParentName":"7420",
+			"ComponentName":"742000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7421",
+			"ComponentName":"742100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7422",
+			"ComponentName":"742200",
+			"Weight":1
+		},
+		{
+			"ParentName":"7423",
+			"ComponentName":"742300",
+			"Weight":1
+		},
+		{
+			"ParentName":"POSTSHIP - Postage and Shipping non reimbursable",
+			"ComponentName":"7670",
+			"Weight":1
+		},
+		{
+			"ParentName":"POSTSHIP - Postage and Shipping non reimbursable",
+			"ComponentName":"7671",
+			"Weight":1
+		},
+		{
+			"ParentName":"7670",
+			"ComponentName":"767000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7671",
+			"ComponentName":"767100",
+			"Weight":1
+		},
+		{
+			"ParentName":"SFTEXP - Software Expenses",
+			"ComponentName":"7720",
+			"Weight":1
+		},
+		{
+			"ParentName":"SFTEXP - Software Expenses",
+			"ComponentName":"7721",
+			"Weight":1
+		},
+		{
+			"ParentName":"7720",
+			"ComponentName":"772000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7721",
+			"ComponentName":"772100",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net  IT Services and Telecom",
+			"ComponentName":"TELCOMEMP - Telecommunications Employee",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net  IT Services and Telecom",
+			"ComponentName":"TELCOMINF - Telecommunications Infrastructure",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net  IT Services and Telecom",
+			"ComponentName":"COMPSER - Computer Services",
+			"Weight":1
+		},
+		{
+			"ParentName":"TELCOMEMP - Telecommunications Employee",
+			"ComponentName":"7434",
+			"Weight":1
+		},
+		{
+			"ParentName":"7434",
+			"ComponentName":"743400",
+			"Weight":1
+		},
+		{
+			"ParentName":"TELCOMINF - Telecommunications Infrastructure",
+			"ComponentName":"7430",
+			"Weight":1
+		},
+		{
+			"ParentName":"TELCOMINF - Telecommunications Infrastructure",
+			"ComponentName":"7445",
+			"Weight":1
+		},
+		{
+			"ParentName":"7430",
+			"ComponentName":"743000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7445",
+			"ComponentName":"744500",
+			"Weight":1
+		},
+		{
+			"ParentName":"COMPSER - Computer Services",
+			"ComponentName":"7450",
+			"Weight":1
+		},
+		{
+			"ParentName":"7450",
+			"ComponentName":"745000",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"AGTCOM - Agent Commissions",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"BADDBT - Accounts Receivable Bad Debts",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"OPLOSS - Operating Losses",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"BNKCHGS - Bank Charges",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"CONTRI - Contributions",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"CUREXC - Foreign Exchange (Gain)/Loss",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"EXTACSEXP - External Access Fees",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"INSEXP - Insurance Expense Risk And Liability",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"MININT - Minority Interest JV",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"OTHASTEXP - Other Asset Related Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"OTHEXP - Other Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Other Costs Of Revenues",
+			"ComponentName":"TAXOTI - Taxes Other Than Income Payroll",
+			"Weight":1
+		},
+		{
+			"ParentName":"AGTCOM - Agent Commissions",
+			"ComponentName":"7752",
+			"Weight":1
+		},
+		{
+			"ParentName":"7752",
+			"ComponentName":"775200",
+			"Weight":1
+		},
+		{
+			"ParentName":"BADDBT - Accounts Receivable Bad Debts",
+			"ComponentName":"7725",
+			"Weight":1
+		},
+		{
+			"ParentName":"7725",
+			"ComponentName":"772500",
+			"Weight":1
+		},
+		{
+			"ParentName":"OPLOSS - Operating Losses",
+			"ComponentName":"7726",
+			"Weight":1
+		},
+		{
+			"ParentName":"OPLOSS - Operating Losses",
+			"ComponentName":"7727",
+			"Weight":1
+		},
+		{
+			"ParentName":"OPLOSS - Operating Losses",
+			"ComponentName":"7764",
+			"Weight":1
+		},
+		{
+			"ParentName":"7726",
+			"ComponentName":"772600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7727",
+			"ComponentName":"772700",
+			"Weight":1
+		},
+		{
+			"ParentName":"7764",
+			"ComponentName":"776400",
+			"Weight":1
+		},
+		{
+			"ParentName":"BNKCHGS - Bank Charges",
+			"ComponentName":"7775",
+			"Weight":1
+		},
+		{
+			"ParentName":"7775",
+			"ComponentName":"777500",
+			"Weight":1
+		},
+		{
+			"ParentName":"CONTRI - Contributions",
+			"ComponentName":"7730",
+			"Weight":1
+		},
+		{
+			"ParentName":"7730",
+			"ComponentName":"773000",
+			"Weight":1
+		},
+		{
+			"ParentName":"CUREXC - Foreign Exchange (Gain)/Loss",
+			"ComponentName":"7715",
+			"Weight":1
+		},
+		{
+			"ParentName":"7715",
+			"ComponentName":"771500",
+			"Weight":1
+		},
+		{
+			"ParentName":"EXTACSEXP - External Access Fees",
+			"ComponentName":"7734",
+			"Weight":1
+		},
+		{
+			"ParentName":"EXTACSEXP - External Access Fees",
+			"ComponentName":"7735",
+			"Weight":1
+		},
+		{
+			"ParentName":"7734",
+			"ComponentName":"773400",
+			"Weight":1
+		},
+		{
+			"ParentName":"7735",
+			"ComponentName":"773500",
+			"Weight":1
+		},
+		{
+			"ParentName":"INSEXP - Insurance Expense Risk And Liability",
+			"ComponentName":"7704",
+			"Weight":1
+		},
+		{
+			"ParentName":"INSEXP - Insurance Expense Risk And Liability",
+			"ComponentName":"7705",
+			"Weight":1
+		},
+		{
+			"ParentName":"INSEXP - Insurance Expense Risk And Liability",
+			"ComponentName":"7709",
+			"Weight":1
+		},
+		{
+			"ParentName":"7704",
+			"ComponentName":"770400",
+			"Weight":1
+		},
+		{
+			"ParentName":"7705",
+			"ComponentName":"770500",
+			"Weight":1
+		},
+		{
+			"ParentName":"7709",
+			"ComponentName":"770900",
+			"Weight":1
+		},
+		{
+			"ParentName":"MININT - Minority Interest JV",
+			"ComponentName":"7750",
+			"Weight":1
+		},
+		{
+			"ParentName":"MININT - Minority Interest JV",
+			"ComponentName":"8150",
+			"Weight":1
+		},
+		{
+			"ParentName":"7750",
+			"ComponentName":"775000",
+			"Weight":1
+		},
+		{
+			"ParentName":"8150",
+			"ComponentName":"815000",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHASTEXP - Other Asset Related Expenses",
+			"ComponentName":"7762",
+			"Weight":1
+		},
+		{
+			"ParentName":"7762",
+			"ComponentName":"776200",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHEXP - Other Expenses",
+			"ComponentName":"7759",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHEXP - Other Expenses",
+			"ComponentName":"7773",
+			"Weight":1
+		},
+		{
+			"ParentName":"OTHEXP - Other Expenses",
+			"ComponentName":"7798",
+			"Weight":1
+		},
+		{
+			"ParentName":"7759",
+			"ComponentName":"775900",
+			"Weight":1
+		},
+		{
+			"ParentName":"7773",
+			"ComponentName":"777300",
+			"Weight":1
+		},
+		{
+			"ParentName":"7798",
+			"ComponentName":"779800",
+			"Weight":1
+		},
+		{
+			"ParentName":"TAXOTI - Taxes Other Than Income Payroll",
+			"ComponentName":"7748",
+			"Weight":1
+		},
+		{
+			"ParentName":"7748",
+			"ComponentName":"774800",
+			"Weight":1
+		},
+		{
+			"ParentName":"Advertising And Promotional Expenses",
+			"ComponentName":"ADVPRO - Advertising And Promotional Expenses",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADVPRO - Advertising And Promotional Expenses",
+			"ComponentName":"7650",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADVPRO - Advertising And Promotional Expenses",
+			"ComponentName":"7651",
+			"Weight":1
+		},
+		{
+			"ParentName":"7650",
+			"ComponentName":"765000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7651",
+			"ComponentName":"765100",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Outside And Professional Services",
+			"ComponentName":"CAPPROFEXP - Capitalized Professional Services Expense",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Outside And Professional Services",
+			"ComponentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"Weight":1
+		},
+		{
+			"ParentName":"CAPPROFEXP - Capitalized Professional Services Expense",
+			"ComponentName":"7649",
+			"Weight":1
+		},
+		{
+			"ParentName":"7649",
+			"ComponentName":"764900",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7640",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7641",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7642",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7643",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7644",
+			"Weight":1
+		},
+		{
+			"ParentName":"OUTPRO_TIER3 - Outside And Professional Services",
+			"ComponentName":"7646",
+			"Weight":1
+		},
+		{
+			"ParentName":"7640",
+			"ComponentName":"764000",
+			"Weight":1
+		},
+		{
+			"ParentName":"7641",
+			"ComponentName":"764100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7642",
+			"ComponentName":"764200",
+			"Weight":1
+		},
+		{
+			"ParentName":"7643",
+			"ComponentName":"764300",
+			"Weight":1
+		},
+		{
+			"ParentName":"7644",
+			"ComponentName":"764400",
+			"Weight":1
+		},
+		{
+			"ParentName":"7646",
+			"ComponentName":"764600",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Business Travel  Entertainment",
+			"ComponentName":"TRAVEL_TIER3 - Business Travel  Entertainment",
+			"Weight":1
+		},
+		{
+			"ParentName":"TRAVEL_TIER3 - Business Travel  Entertainment",
+			"ComponentName":"7659",
+			"Weight":1
+		},
+		{
+			"ParentName":"TRAVEL_TIER3 - Business Travel  Entertainment",
+			"ComponentName":"7660",
+			"Weight":1
+		},
+		{
+			"ParentName":"7659",
+			"ComponentName":"766600",
+			"Weight":1
+		},
+		{
+			"ParentName":"7659",
+			"ComponentName":"766700",
+			"Weight":1
+		},
+		{
+			"ParentName":"7660",
+			"ComponentName":"766100",
+			"Weight":1
+		},
+		{
+			"ParentName":"7660",
+			"ComponentName":"766200",
+			"Weight":1
+		},
+		{
+			"ParentName":"7660",
+			"ComponentName":"766300",
+			"Weight":1
+		},
+		{
+			"ParentName":"7660",
+			"ComponentName":"766400",
+			"Weight":1
+		},
+		{
+			"ParentName":"7660",
+			"ComponentName":"766500",
+			"Weight":1
+		},
+		{
+			"ParentName":"Intercompany Transactions",
+			"ComponentName":"ALOCIN - Allocations Incoming",
+			"Weight":1
+		},
+		{
+			"ParentName":"Intercompany Transactions",
+			"ComponentName":"ALOCOUT - Allocations Outgoing",
+			"Weight":1
+		},
+		{
+			"ParentName":"ALOCIN - Allocations Incoming",
+			"ComponentName":"7850",
+			"Weight":1
+		},
+		{
+			"ParentName":"7850",
+			"ComponentName":"785000",
+			"Weight":1
+		},
+		{
+			"ParentName":"ALOCOUT - Allocations Outgoing",
+			"ComponentName":"7851",
+			"Weight":1
+		},
+		{
+			"ParentName":"7851",
+			"ComponentName":"785100",
+			"Weight":1
+		},
+		{
+			"ParentName":"Gap Expenses",
+			"ComponentName":"EXPGAP - Expense Gap for Plan Forecast",
+			"Weight":1
+		},
+		{
+			"ParentName":"EXPGAP - Expense Gap for Plan Forecast",
+			"ComponentName":"7795",
+			"Weight":1
+		},
+		{
+			"ParentName":"7795",
+			"ComponentName":"779500",
+			"Weight":1
+		},
+		{
+			"ParentName":"interest Income",
+			"ComponentName":"INTINC_TIER3 - Interest Income",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTINC_TIER3 - Interest Income",
+			"ComponentName":"8613",
+			"Weight":1
+		},
+		{
+			"ParentName":"8613",
+			"ComponentName":"861300",
+			"Weight":1
+		},
+		{
+			"ParentName":"Non Operating Expenses",
+			"ComponentName":"INTEXP - Interest Expense",
+			"Weight":1
+		},
+		{
+			"ParentName":"Non Operating Expenses",
+			"ComponentName":"TICINT - Total I/Co Interest",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTEXP - Interest Expense",
+			"ComponentName":"8110",
+			"Weight":1
+		},
+		{
+			"ParentName":"INTEXP - Interest Expense",
+			"ComponentName":"8120",
+			"Weight":1
+		},
+		{
+			"ParentName":"8110",
+			"ComponentName":"811000",
+			"Weight":1
+		},
+		{
+			"ParentName":"8120",
+			"ComponentName":"812000",
+			"Weight":1
+		},
+		{
+			"ParentName":"TICINT - Total I/Co Interest",
+			"ComponentName":"8200",
+			"Weight":1
+		},
+		{
+			"ParentName":"TICINT - Total I/Co Interest",
+			"ComponentName":"8210",
+			"Weight":1
+		},
+		{
+			"ParentName":"TICINT - Total I/Co Interest",
+			"ComponentName":"8220",
+			"Weight":1
+		},
+		{
+			"ParentName":"TICINT - Total I/Co Interest",
+			"ComponentName":"8225",
+			"Weight":1
+		},
+		{
+			"ParentName":"8200",
+			"ComponentName":"820000",
+			"Weight":1
+		},
+		{
+			"ParentName":"8210",
+			"ComponentName":"821000",
+			"Weight":1
+		},
+		{
+			"ParentName":"8220",
+			"ComponentName":"822100",
+			"Weight":1
+		},
+		{
+			"ParentName":"8220",
+			"ComponentName":"822200",
+			"Weight":1
+		},
+		{
+			"ParentName":"8225",
+			"ComponentName":"822500",
+			"Weight":1
+		},
+		{
+			"ParentName":"Income Taxes",
+			"ComponentName":"FRNTAX - Foreign Income Taxes",
+			"Weight":1
+		},
+		{
+			"ParentName":"FRNTAX - Foreign Income Taxes",
+			"ComponentName":"8761",
+			"Weight":1
+		},
+		{
+			"ParentName":"8761",
+			"ComponentName":"876100",
+			"Weight":1
+		},
+		{
+			"ParentName":"Nonrecurring Charges",
+			"ComponentName":"NONRECUR - Nonrecurring Charges",
+			"Weight":1
+		},
+		{
+			"ParentName":"NONRECUR - Nonrecurring Charges",
+			"ComponentName":"8905",
+			"Weight":1
+		},
+		{
+			"ParentName":"NONRECUR - Nonrecurring Charges",
+			"ComponentName":"8935",
+			"Weight":1
+		},
+		{
+			"ParentName":"NONRECUR - Nonrecurring Charges",
+			"ComponentName":"8960",
+			"Weight":1
+		},
+		{
+			"ParentName":"8905",
+			"ComponentName":"890500",
+			"Weight":1
+		},
+		{
+			"ParentName":"8935",
+			"ComponentName":"893500",
+			"Weight":1
+		},
+		{
+			"ParentName":"8960",
+			"ComponentName":"896000",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"}Plans_9f8d90f0-f250-4b84-9ca8-a38fb5f123f0_Approval.subsets/Default.json"
+	]
+}

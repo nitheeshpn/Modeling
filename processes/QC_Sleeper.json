@@ -1,0 +1,21 @@
+{
+	"@type":"Process",
+	"Name":"QC_Sleeper",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"QC_Sleeper.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pCount",
+			"Prompt":"",
+			"Value":5,
+			"Type":"Numeric"
+		}
+	],
+	"Variables":[],
+	"UID": "1759167282000411"
+}

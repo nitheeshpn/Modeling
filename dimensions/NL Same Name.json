@@ -1,0 +1,13 @@
+{
+	"@type":"Dimension",
+	"Name":"NL Same Name",
+	"Hierarchies@Code.links":
+	[
+		"NL Same Name.hierarchies/NL Same Name.json",
+		"NL Same Name.hierarchies/Hierarchy.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('NL Same Name')/Hierarchies('NL Same Name')"
+	}
+}

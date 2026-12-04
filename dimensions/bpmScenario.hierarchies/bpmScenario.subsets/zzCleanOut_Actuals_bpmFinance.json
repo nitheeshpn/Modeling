@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzCleanOut_Actuals_bpmFinance",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Actuals')"
+		}
+	]
+}

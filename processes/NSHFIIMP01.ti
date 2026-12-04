@@ -1,0 +1,44 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+If (CubeExists('NSHFIIMP01') = 0);
+If (DimensionExists('NSHFIIMP01') = 0);
+DimensionCreate('NSHFIIMP01');
+EndIf;
+If (DimensionExists('NSHFIIMP012') = 0);
+DimensionCreate('NSHFIIMP012');
+EndIf;
+CubeCreate('NSHFIIMP01','NSHFIIMP01','NSHFIIMP012');
+EndIf;
+NumMetaRowsRead = 0;
+NumMetaRowsProcessed = 0;
+NumRowsRead = 0;
+NumRowsProcessed = 0;
+SetInputCharacterSet('TM1CS_UTF8');
+
+#endregion
+#region Metadata
+NumMetaRowsRead = NumMetaRowsRead + 1;
+If(Member@<>'');
+HierarchyElementInsert('NSHFIIMP01','NSHFIIMP01','',Member,'N');
+EndIf;
+If(Parent@<>'');
+HierarchyElementInsert('NSHFIIMP012','NSHFIIMP012','',Parent,'N');
+EndIf;
+NumMetaRowsProcessed = NumMetaRowsProcessed + 1;
+
+#endregion
+#region Data
+NumRowsRead = NumRowsRead + 1;
+If (Member @<> '' & Parent @<> '' & Index @<> '' & Index @<> 'null');
+CellPutN(StringToNumberEx(Index,'.',','),'NSHFIIMP01',Member,Parent);
+NumRowsProcessed = NumRowsProcessed + 1;
+EndIf;
+
+#endregion
+#region Epilog
+If (pResult @<> '');
+TextOutput(pResult, NumberToString(NumRowsRead), NumberToString(NumRowsProcessed), NumberToString(NumMetaRowsRead), NumberToString(NumMetaRowsProcessed));
+EndIf;
+
+#endregion

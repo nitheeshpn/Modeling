@@ -1,0 +1,45 @@
+{
+	"@type":"Process",
+	"Name":"GI_abcPC_commadecimal_Update_NewSource",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"GI_abcPC_commadecimal_Update_NewSource.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"Budget.txt",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":",",
+		"asciiThousandSeparator":" ",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":","
+	},
+	"Parameters":[],
+	"Variables":
+	[
+		{
+			"Name":"Business_Unit",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"Budget",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"Value_Number",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1780911526000",
+	"UIData": "{\"MappingType\":\"members\",\"Dimension\":\"NSHA\",\"Hierarchy\":\"NSHA\",\"Recreate\":false,\"ElementMapping\":\"leaf\",\"Skips\":\"true,true,true\",\"Mappings\":[{\"id\":\"col0\",\"SourceType\":\"column\",\"Name\":\"Business_Unit\",\"Type\":\"String\",\"Content\":\"element\",\"Qualifier\":\"leaf\"},{\"id\":\"col1\",\"SourceType\":\"column\",\"Name\":\"Budget\",\"Type\":\"String\",\"Content\":\"ignore\"},{\"id\":\"col2\",\"SourceType\":\"column\",\"Name\":\"Value_Number\",\"Type\":\"String\",\"Content\":\"ignore\"}]}"
+}

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"str3",
+	"Hierarchies@Code.links":
+	[
+		"str3.hierarchies/str3.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('str3')/Hierarchies('str3')"
+	}
+}

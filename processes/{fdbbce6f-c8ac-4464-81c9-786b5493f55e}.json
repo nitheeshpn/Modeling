@@ -1,0 +1,52 @@
+{
+	"@type":"Process",
+	"Name":"{fdbbce6f-c8ac-4464-81c9-786b5493f55e}",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"{fdbbce6f-c8ac-4464-81c9-786b5493f55e}.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"import_019b85ea-8e66-4f1c-a967-5fac01f70d63",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":".",
+		"asciiThousandSeparator":",",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":","
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pResult",
+			"Prompt":"Import count result file",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"plan_controls",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"5;URL='https://6110793108921825592.owasp.org/?plan_measure_setting'",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"Value",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1778180389000364"
+}

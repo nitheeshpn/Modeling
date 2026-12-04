@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"alias_quotes",
+	"Hierarchies@Code.links":
+	[
+		"alias_quotes.hierarchies/alias_quotes.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('alias_quotes')/Hierarchies('alias_quotes')"
+	}
+}

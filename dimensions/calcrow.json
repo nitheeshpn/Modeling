@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"calcrow",
+	"Hierarchies@Code.links":
+	[
+		"calcrow.hierarchies/calcrow.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('calcrow')/Hierarchies('calcrow')"
+	}
+}

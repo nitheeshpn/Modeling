@@ -1,0 +1,28 @@
+{
+	"@type":"Subset",
+	"Name":"Forecast",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Working Forecast')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Previous Forecast')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Actual')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Budget')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Last Year Actuals 2011')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Variance (Budget - Working Forecast)')"
+		},
+		{
+			"@id":"Dimensions('Version')/Hierarchies('Version')/Elements('Prior Year')"
+		}
+	]
+}

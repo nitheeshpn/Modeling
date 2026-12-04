@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"string_picklist",
+	"Elements":
+	[
+		{
+			"Name":"string_picklist_1",
+			"Type":"String"
+		},
+		{
+			"Name":"string_picklist_2",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

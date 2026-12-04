@@ -1,0 +1,45 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Employees",
+	"Elements":
+	[
+		{
+			"Name":"Total Employees",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Emloyee 1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Employee 2",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Employee 3",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Total Employees",
+			"ComponentName":"Emloyee 1",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Employees",
+			"ComponentName":"Employee 2",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Employees",
+			"ComponentName":"Employee 3",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Employees.subsets/s_sys_all.json"
+	]
+}

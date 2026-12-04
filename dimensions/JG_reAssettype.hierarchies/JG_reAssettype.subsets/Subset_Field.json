@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"Subset_Field",
+	"Alias":"MEMBER_NAME",
+	"Expression":"TM1IGNORE_BADTUPLES {[JG_reAssettype].[JG_reAssettype].MEMBERS}"
+}

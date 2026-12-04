@@ -1,0 +1,14 @@
+{
+	"@type":"Process",
+	"Name":"RunPrompt",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"RunPrompt.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1759297723000",
+	"VariablesUIData": []
+}

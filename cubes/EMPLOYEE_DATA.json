@@ -1,0 +1,24 @@
+{
+	"@type":"Cube",
+	"Name":"EMPLOYEE_DATA",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('Version')"
+		},
+		{
+			"@id":"Dimensions('plan_time')"
+		},
+		{
+			"@id":"Dimensions('Employees')"
+		},
+		{
+			"@id":"Dimensions('TEST_m')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"EMPLOYEE_DATA.views/test1.json"
+	]
+}

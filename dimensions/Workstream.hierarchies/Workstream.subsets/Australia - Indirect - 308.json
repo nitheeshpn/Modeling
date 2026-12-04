@@ -1,0 +1,14 @@
+{
+	"@type":"Subset",
+	"Name":"Australia - Indirect - 308",
+	"Alias":"Short Descriptiom",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('308-57')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('308-58')"
+		}
+	]
+}

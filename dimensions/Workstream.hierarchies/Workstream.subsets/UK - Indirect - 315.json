@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"UK - Indirect - 315",
+	"Alias":"Short Descriptiom",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('Total Workstream by Group')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('315-00')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('315-56')"
+		}
+	]
+}

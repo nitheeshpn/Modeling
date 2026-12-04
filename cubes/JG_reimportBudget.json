@@ -1,0 +1,17 @@
+{
+	"@type":"Cube",
+	"Name":"JG_reimportBudget",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('JG_reAssettype')"
+		},
+		{
+			"@id":"Dimensions('JG_reBudget')"
+		}
+	],
+	"Views@Code.links":
+	[
+		"JG_reimportBudget.views/Subset.json"
+	]
+}

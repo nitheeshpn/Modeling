@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"}HierarchyAttributes_plan_time",
+	"Hierarchies@Code.links":
+	[
+		"}HierarchyAttributes_plan_time.hierarchies/}HierarchyAttributes_plan_time.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('}HierarchyAttributes_plan_time')/Hierarchies('}HierarchyAttributes_plan_time')"
+	}
+}

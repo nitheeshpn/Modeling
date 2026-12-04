@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"}HierarchyAttributes_plan_business_unit",
+	"Hierarchies@Code.links":
+	[
+		"}HierarchyAttributes_plan_business_unit.hierarchies/}HierarchyAttributes_plan_business_unit.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('}HierarchyAttributes_plan_business_unit')/Hierarchies('}HierarchyAttributes_plan_business_unit')"
+	}
+}

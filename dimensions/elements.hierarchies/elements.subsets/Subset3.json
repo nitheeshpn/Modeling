@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"Subset3",
+	"Expression":"TM1SUBSETTOSET([elements], IIF([versions1].CURRENTMEMBER.NAME = \"version1\", \"Subset1\", \"Subset2\"))"
+}

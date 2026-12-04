@@ -1,0 +1,23 @@
+{
+	"@type":"Hierarchy",
+	"Name":"ProductAttribute",
+	"Elements":
+	[
+		{
+			"Name":"Product",
+			"Type":"String"
+		},
+		{
+			"Name":"Size",
+			"Type":"String"
+		},
+		{
+			"Name":"Color",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"ProductAttribute.subsets/All Members.json"
+	]
+}

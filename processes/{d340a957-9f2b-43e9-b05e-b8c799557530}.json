@@ -1,0 +1,29 @@
+{
+	"@type":"Process",
+	"Name":"{d340a957-9f2b-43e9-b05e-b8c799557530}",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"{d340a957-9f2b-43e9-b05e-b8c799557530}.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"ML_Sales.csv",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":".",
+		"asciiThousandSeparator":",",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":";"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pResult",
+			"Prompt":"Import count result file",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "177816038600029"
+}

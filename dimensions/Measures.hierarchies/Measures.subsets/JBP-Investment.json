@@ -1,0 +1,25 @@
+{
+	"@type":"Subset",
+	"Name":"JBP-Investment",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Fixed Investment - Total')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Fixed Investment - Traded Units (calc)')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Fixed Investment - Case Rate')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Fixed Investment - Value')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('OverRiderRate')"
+		},
+		{
+			"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('OverRiderValue')"
+		}
+	]
+}

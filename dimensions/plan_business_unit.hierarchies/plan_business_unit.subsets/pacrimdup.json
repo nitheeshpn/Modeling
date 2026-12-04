@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"pacrimdup",
+	"Alias":"BusinessUnit",
+	"Expression":"TM1IGNORE_BADTUPLES {HIERARCHIZE(TM1SUBSETALL([plan_business_unit])),[plan_business_unit].[plan_business_unit].[10200],[plan_business_unit].[plan_business_unit].[10210],[plan_business_unit].[plan_business_unit].[10220],[plan_business_unit].[plan_business_unit].[10300],[plan_business_unit].[plan_business_unit].[10300],[plan_business_unit].[plan_business_unit].[10300]}"
+}

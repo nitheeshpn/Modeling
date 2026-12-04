@@ -1,0 +1,34 @@
+{
+	"@type":"NativeView",
+	"Name":"All",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Config_BaPFT_Data')/Hierarchies('Config_BaPFT_Data')"
+				},
+				"Expression":"[Config_BaPFT_Data].MEMBERS"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Config_BaPFT_Component')/Hierarchies('Config_BaPFT_Component')"
+				},
+				"Expression":"[Config_BaPFT_Component].MEMBERS"
+			}
+		}
+	],
+	"Titles":[],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

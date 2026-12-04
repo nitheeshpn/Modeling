@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"TotalEmployees",
+	"Alias":"Name And Number",
+	"Expression":"{employee.[All Employees],TM1SORT( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [Employee] )}, 0)}, ASC)}"
+}

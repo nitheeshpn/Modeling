@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzCleanOut_FA_inFinance",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+		}
+	]
+}

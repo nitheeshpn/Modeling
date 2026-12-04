@@ -1,0 +1,17 @@
+{
+	"@type":"Cube",
+	"Name":"scd",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('QC bBudget')"
+		},
+		{
+			"@id":"Dimensions('QC bUnit')"
+		},
+		{
+			"@id":"Dimensions('QC cIndicators')"
+		}
+	],
+	"Views@Code.links":[]
+}

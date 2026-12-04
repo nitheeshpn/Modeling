@@ -1,0 +1,32 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Config_BaPFT_Data",
+	"Elements":
+	[
+		{
+			"Name":"Year",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Month",
+			"Type":"String"
+		},
+		{
+			"Name":"Status",
+			"Type":"String"
+		},
+		{
+			"Name":"Latest Version",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Description",
+			"Type":"String"
+		},
+		{
+			"Name":"Addition",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

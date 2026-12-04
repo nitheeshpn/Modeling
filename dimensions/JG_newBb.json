@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"JG_newBb",
+	"Hierarchies@Code.links":
+	[
+		"JG_newBb.hierarchies/JG_newBb.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('JG_newBb')/Hierarchies('JG_newBb')"
+	}
+}

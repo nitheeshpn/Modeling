@@ -1,0 +1,15 @@
+#region Prolog
+ExecuteProcess( 'QC nNational Refresh Data',
+	'pResult', 'QC nNational Refresh Data.blb' );
+RunProcess( 'QC bBusiness Refresh Data',
+	'pResult', 'QC bBusiness Refresh Data.blb' );
+
+
+
+
+
+
+
+
+
+#endregion

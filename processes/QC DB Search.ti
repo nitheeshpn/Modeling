@@ -1,0 +1,15 @@
+#region Epilog
+nLoopCount=0;
+while( nLoopCount<62 );
+If(createObjects = 1);
+SubsetCreate('QC DB Search', 'Too Many Subset ' | NumberToString(nLoopCount));
+ViewCreate('QC DB Search', 'Too Many View ' | NumberToString(nLoopCount));
+HierarchyCreate('QC DB Search', 'Too Many Hierarchy ' | NumberToString(nLoopCount));
+Else;
+SubsetDestroy('QC DB Search', 'Too Many Subset ' | NumberToString(nLoopCount));
+ViewDestroy('QC DB Search', 'Too Many View ' | NumberToString(nLoopCount));
+HierarchyDestroy('QC DB Search', 'Too Many Hierarchy ' | NumberToString(nLoopCount));
+EndIf;
+nLoopCount=nLoopCount+1;
+end;
+#endregion

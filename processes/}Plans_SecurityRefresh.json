@@ -1,0 +1,15 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_SecurityRefresh",
+	"HasSecurityAccess":true,
+	"Code@Code.link":"}Plans_SecurityRefresh.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1788881570000146",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

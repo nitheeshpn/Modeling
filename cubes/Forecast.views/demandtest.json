@@ -1,0 +1,196 @@
+{
+	"@type":"NativeView",
+	"Name":"demandtest",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Time')/Hierarchies('Time')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 35')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 36')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 37')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 38')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 39')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 40')"
+					},
+					{
+						"@id":"Dimensions('Time')/Hierarchies('Time')/Elements('2013/Wk 41')"
+					}
+				]
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Measures')/Hierarchies('Measures')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Measures')/Hierarchies('Measures')/Elements('Sales In - Traded Units')"
+					}
+				]
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Product')/Hierarchies('Product')/Subsets('BrandPackItem')"
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Contributors')/Hierarchies('Contributors')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Total')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Charles WILLIAMSON')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Charles WILLIAMSON (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Charles WILLIAMSON (NAM)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Charles WILLIAMSON (NAE)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Colin WILES (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Duncan MILLAR (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Jeremy PELL (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Jeremy PELL (NAM)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Jeremy PELL (NAE)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Jonathon OLDS (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Michael BROWN (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Oliver GAULD (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Richard WESTON (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Sarah DULSON (NAD)')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Dominic CONWAY')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Intercompany')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Joanne UMBERS')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Magners GB Marketing')"
+					},
+					{
+						"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Mark BOULOS')"
+					}
+				]
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Contributors')/Hierarchies('Contributors')/Elements('Jeremy PELL (NAE)')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Customer')/Hierarchies('Customer')/Subsets('NG Aldi')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Customer')/Hierarchies('Customer')/Elements('80506018 - ALDI STORES LTD CV9 2SQ')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Versions')/Hierarchies('Versions')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Proposed')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Forecast')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Live')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Approved')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Baseline')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Demand')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Adjustment')"
+					},
+					{
+						"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Uplift')"
+					}
+				]
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Demand')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

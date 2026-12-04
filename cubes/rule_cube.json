@@ -1,0 +1,22 @@
+{
+	"@type":"Cube",
+	"Name":"rule_cube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_business_unit')"
+		},
+		{
+			"@id":"Dimensions('plan_chart_of_accounts')"
+		},
+		{
+			"@id":"Dimensions('plan_controls')"
+		}
+	],
+	"Rules@Code.link":"rule_cube.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"rule_cube.views/Default.json"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"BaPFT_Version",
+	"Hierarchies@Code.links":
+	[
+		"BaPFT_Version.hierarchies/BaPFT_Version.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('BaPFT_Version')/Hierarchies('BaPFT_Version')"
+	}
+}

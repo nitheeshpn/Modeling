@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"bpmDPCode",
+	"Hierarchies@Code.links":
+	[
+		"bpmDPCode.hierarchies/bpmDPCode.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')"
+	}
+}

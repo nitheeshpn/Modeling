@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"NSHAB",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('NSHB')"
+		},
+		{
+			"@id":"Dimensions('JG_time')"
+		}
+	],
+	"Views@Code.links":[]
+}

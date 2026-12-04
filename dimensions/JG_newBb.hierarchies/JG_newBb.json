@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"JG_newBb",
+	"Elements":
+	[
+		{
+			"Name":"Budget",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Result",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

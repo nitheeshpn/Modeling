@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"BaPFT_Currency",
+	"Hierarchies@Code.links":
+	[
+		"BaPFT_Currency.hierarchies/BaPFT_Currency.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('BaPFT_Currency')/Hierarchies('BaPFT_Currency')"
+	}
+}

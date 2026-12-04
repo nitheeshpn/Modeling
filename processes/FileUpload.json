@@ -1,0 +1,22 @@
+{
+	"@type":"Process",
+	"Name":"FileUpload",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"FileUpload.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pFile",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1781619833000",
+	"VariablesUIData": []
+}

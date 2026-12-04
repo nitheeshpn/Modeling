@@ -1,0 +1,19 @@
+{
+	"@type":"Subset",
+	"Name":"Default",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('0003-Stores')/Hierarchies('0003-Stores')/Elements('Store1')"
+		},
+		{
+			"@id":"Dimensions('0003-Stores')/Hierarchies('0003-Stores')/Elements('Store2')"
+		},
+		{
+			"@id":"Dimensions('0003-Stores')/Hierarchies('0003-Stores')/Elements('Store3')"
+		},
+		{
+			"@id":"Dimensions('0003-Stores')/Hierarchies('0003-Stores')/Elements('Store4')"
+		}
+	]
+}

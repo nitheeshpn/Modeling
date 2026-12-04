@@ -1,0 +1,13 @@
+{
+	"@type":"Dimension",
+	"Name":"QC mVersions",
+	"Hierarchies@Code.links":
+	[
+		"QC mVersions.hierarchies/QC mVersions.json",
+		"QC mVersions.hierarchies/QC mVersions Hier.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('QC mVersions')/Hierarchies('QC mVersions')"
+	}
+}

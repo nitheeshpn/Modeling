@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzForecastSourceData",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"Australia2008",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('BaPFT_Version')/Hierarchies('BaPFT_Version')/Elements('361')"
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzTransferEmpID",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmEmpId')/Hierarchies('bpmEmpId')/Elements('2061982')"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"JBP-Selling Price (Customer Cost) Unit",
+	"Expression":"TM1SubsetAll([Measures])"
+}

@@ -1,0 +1,65 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_AssignNode",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_AssignNode.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"Name of workflow",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pTask",
+			"Prompt":"Task in plan",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pNode",
+			"Prompt":"Node in approval dimension ",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pContributorGroup",
+			"Prompt":"User or group to assign as contributor",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pReviewerGroup",
+			"Prompt":"(Optional) User or group to assign as reviewer",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pReplace",
+			"Prompt":"",
+			"Value":"Y",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"}Plans",
+			"Type":"String"
+		},
+		{
+			"Name":"pViewerGroup",
+			"Prompt":"User or group to assign as viewer",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "178888157000014",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

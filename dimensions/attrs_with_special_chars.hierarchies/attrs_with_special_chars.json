@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"attrs_with_special_chars",
+	"Elements":
+	[
+		{
+			"Name":"string_test1",
+			"Type":"String"
+		},
+		{
+			"Name":"string_test2",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

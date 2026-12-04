@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"temp__AllocOffsett",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('OPH - Perf')"
+		}
+	]
+}

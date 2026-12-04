@@ -1,0 +1,279 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Measures",
+	"Elements":
+	[
+		{
+			"Name":"select",
+			"Type":"String"
+		},
+		{
+			"Name":"Litres (case)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Qty Retail Units",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"COG",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Duty",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Logistics - Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Logistics - Traded Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cost To Serve",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales In - Traded Units",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales In - Hectolitres",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales Out - Retail Units",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales Out - Traded Units",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales Out - Hectolitres",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"TOI - Traded Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"TOI - Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Retro - Traded Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Retro - Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Fixed Investment - Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Fixed Investment - Traded Units (calc)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (less VPS and Invest) Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (less VPS and Invest) Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (less VPS and Overhead) Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (less VPS and Overhead) Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Fixed Investment - Case Rate",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Fixed Investment - Value",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OverRiderRate",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"OverRiderValue",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (Customer Cost)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (Customer Cost) Total",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (Customer Cost) Unit",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Selling Price (less VPS and Invest)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Selling Price (Less VPS and OverRide)",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Net Sales Value",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Retailer Selling Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Margin",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Gross Revenue",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net Revenue",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Delivered Net Margin",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Delivered Net Margin (HEC)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Cumulative Demand Variance (Volume)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Weekly Demand Variance (Volume)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"% Weekly Demand Variance (Volume)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"POR % Front End",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"POR % Back End",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Net On Gross",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"String",
+			"Type":"String"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Selling Price (less VPS and Invest)",
+			"ComponentName":"Selling Price (Customer Cost)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Selling Price (less VPS and Invest)",
+			"ComponentName":"OverRiderRate",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (less VPS and Invest)",
+			"ComponentName":"TOI - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (less VPS and Invest)",
+			"ComponentName":"Retro - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (less VPS and Invest)",
+			"ComponentName":"Fixed Investment - Traded Units (calc)",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (Less VPS and OverRide)",
+			"ComponentName":"Selling Price (Customer Cost)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Selling Price (Less VPS and OverRide)",
+			"ComponentName":"TOI - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (Less VPS and OverRide)",
+			"ComponentName":"Retro - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Selling Price (Less VPS and OverRide)",
+			"ComponentName":"OverRiderRate",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Net Sales Value",
+			"ComponentName":"Selling Price (Customer Cost)",
+			"Weight":1
+		},
+		{
+			"ParentName":"Net Sales Value",
+			"ComponentName":"Retro - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Net Sales Value",
+			"ComponentName":"OverRiderRate",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Net Sales Value",
+			"ComponentName":"TOI - Traded Unit",
+			"Weight":-1
+		},
+		{
+			"ParentName":"Net Sales Value",
+			"ComponentName":"Fixed Investment - Traded Units (calc)",
+			"Weight":-1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Measures.subsets/All Members.json",
+		"Measures.subsets/Deal.json",
+		"Measures.subsets/Default.json",
+		"Measures.subsets/JBP-Customer Cost Price.json",
+		"Measures.subsets/JBP-Investment.json",
+		"Measures.subsets/JBP-Selling Price (Customer Cost).json",
+		"Measures.subsets/JBP-Selling Price (Customer Cost) Unit.json",
+		"Measures.subsets/JBP-Variable Price Support.json",
+		"Measures.subsets/JBP-Volumes.json",
+		"Measures.subsets/Logistcs.json",
+		"Measures.subsets/OverRide.json",
+		"Measures.subsets/Volume.json"
+	]
+}

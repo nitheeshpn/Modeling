@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"same_name_subset",
+	"Hierarchies@Code.links":
+	[
+		"same_name_subset.hierarchies/same_name_subset.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('same_name_subset')/Hierarchies('same_name_subset')"
+	}
+}

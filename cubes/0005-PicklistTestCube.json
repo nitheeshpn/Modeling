@@ -1,0 +1,18 @@
+{
+	"@type":"Cube",
+	"Name":"0005-PicklistTestCube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('0003-OrderNumber')"
+		},
+		{
+			"@id":"Dimensions('0005-Stores')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"0005-PicklistTestCube.views/Default.json"
+	]
+}

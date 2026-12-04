@@ -1,0 +1,13 @@
+{
+	"@type":"Process",
+	"Name":"QC_Executor",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"QC_Executor.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1759167282000410"
+}

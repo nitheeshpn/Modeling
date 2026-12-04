@@ -1,0 +1,20 @@
+{
+	"@type":"Cube",
+	"Name":"}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_State",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Approval')"
+		},
+		{
+			"@id":"Dimensions('}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_Tasks')"
+		},
+		{
+			"@id":"Dimensions('}Plans_State')"
+		}
+	],
+	"Views@Code.links":
+	[
+		"}Plans_07342ff0-8854-48d8-a0a4-dec9d6e1a108_State.views/Default.json"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Financial_Year",
+	"Hierarchies@Code.links":
+	[
+		"Financial_Year.hierarchies/Financial_Year.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Financial_Year')/Hierarchies('Financial_Year')"
+	}
+}

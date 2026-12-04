@@ -1,0 +1,45 @@
+{
+	"@type":"Process",
+	"Name":"GI_abcPC_commadecimal",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"GI_abcPC_commadecimal.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"abcPC_weight_space_thousand.txt",
+		"dataSourceNameForClient":"",
+		"asciiHeaderRecords":1,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":",",
+		"asciiThousandSeparator":" ",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":"^"
+	},
+	"Parameters":[],
+	"Variables":
+	[
+		{
+			"Name":"Parent",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"Child",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vWeight",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1780896544000",
+	"UIData": "{\"MappingType\":\"members\",\"Dimension\":\"NSHA\",\"Hierarchy\":\"NSHA\",\"Recreate\":false,\"ElementMapping\":\"parChild\",\"Skips\":\"true,true,true\",\"Mappings\":[{\"id\":\"col0\",\"SourceType\":\"column\",\"Name\":\"Parent\",\"Type\":\"String\",\"Content\":\"element\",\"Qualifier\":\"parent\"},{\"id\":\"col1\",\"SourceType\":\"column\",\"Name\":\"Child\",\"Type\":\"String\",\"Content\":\"element\",\"Qualifier\":\"child\"},{\"id\":\"col2\",\"SourceType\":\"column\",\"Name\":\"Weight\",\"Type\":\"String\",\"Content\":\"weight\"}]}"
+}

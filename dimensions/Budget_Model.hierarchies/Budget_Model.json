@@ -1,0 +1,116 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Budget_Model",
+	"Elements":
+	[
+		{
+			"Name":"Total Budget Models",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"10",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"20",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"30",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"40",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"60",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"70",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"99",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Members & Associates",
+			"Type":"Consolidated"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"10",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"20",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"30",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"40",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"50",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"60",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"70",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Budget Models",
+			"ComponentName":"99",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Members & Associates",
+			"ComponentName":"10",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Members & Associates",
+			"ComponentName":"20",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Members & Associates",
+			"ComponentName":"30",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Members & Associates",
+			"ComponentName":"40",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Budget_Model.subsets/Billable Hours Input.json",
+		"Budget_Model.subsets/Forecast Person.json",
+		"Budget_Model.subsets/Template.json"
+	]
+}

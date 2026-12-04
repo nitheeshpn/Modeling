@@ -1,0 +1,20 @@
+{
+	"@type":"Subset",
+	"Name":"Russia 050",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Russia 050')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('2161-050')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('2162-050')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('9996-050')"
+		}
+	]
+}

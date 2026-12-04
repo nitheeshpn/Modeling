@@ -1,0 +1,19 @@
+{
+	"@type":"Cube",
+	"Name":"Picker_Cube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('elements2')"
+		},
+		{
+			"@id":"Dimensions('TestItems')"
+		}
+	],
+	"Rules@Code.link":"Picker_Cube.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"Picker_Cube.views/Picker_Cube_View.json"
+	]
+}

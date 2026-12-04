@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Europe LLP 028",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Europe LLP 028')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0001-028')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0599-028')"
+		}
+	]
+}

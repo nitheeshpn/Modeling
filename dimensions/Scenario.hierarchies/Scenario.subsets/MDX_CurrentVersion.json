@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"MDX_CurrentVersion",
+	"Expression":"{ FILTER( \r{TM1SUBSETALL( [ Scenario] ) },[Scenario]. CurrentMember.Name = \r  [zSystemParameters].([zSystem_Parameters].[Current Version],[General_Measures].[String Value] ) )\r}\r}"
+}

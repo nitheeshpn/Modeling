@@ -1,0 +1,89 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Version",
+	"Elements":
+	[
+		{
+			"Name":"Working Forecast",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Previous Forecast",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Actual",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Budget",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Last Year Actuals 2011",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Variance (Budget - Working Forecast)",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Prior Year",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 01",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 02",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 03",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 04",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 05",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 06",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 07",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 08",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 10",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 11",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Forecast 12",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Version.subsets/Actual.json",
+		"Version.subsets/All Members.json",
+		"Version.subsets/Forecast.json"
+	]
+}

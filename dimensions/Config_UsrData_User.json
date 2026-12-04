@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Config_UsrData_User",
+	"Hierarchies@Code.links":
+	[
+		"Config_UsrData_User.hierarchies/Config_UsrData_User.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Config_UsrData_User')/Hierarchies('Config_UsrData_User')"
+	}
+}

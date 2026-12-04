@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"P2",
+	"Elements":
+	[
+		{
+			"Name":"A",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"B",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

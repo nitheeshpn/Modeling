@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Headcount_Rate_Measures",
+	"Hierarchies@Code.links":
+	[
+		"Headcount_Rate_Measures.hierarchies/Headcount_Rate_Measures.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Headcount_Rate_Measures')/Hierarchies('Headcount_Rate_Measures')"
+	}
+}

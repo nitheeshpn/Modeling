@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Australia - Direct - 137",
+	"Alias":"Short Descriptiom",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('137-69')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('137-97')"
+		},
+		{
+			"@id":"Dimensions('Workstream')/Hierarchies('Workstream')/Elements('137-98')"
+		}
+	]
+}

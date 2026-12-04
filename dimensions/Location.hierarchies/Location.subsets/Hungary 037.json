@@ -1,0 +1,14 @@
+{
+	"@type":"Subset",
+	"Name":"Hungary 037",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Hungary 037')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('2056-037')"
+		}
+	]
+}

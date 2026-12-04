@@ -1,0 +1,14 @@
+{
+	"@type":"Process",
+	"Name":"JG_DELETE_ME",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"JG_DELETE_ME.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1761810266000",
+	"VariablesUIData": []
+}

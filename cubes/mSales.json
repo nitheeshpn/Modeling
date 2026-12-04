@@ -1,0 +1,26 @@
+{
+	"@type":"Cube",
+	"Name":"mSales",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('mOrganization')"
+		},
+		{
+			"@id":"Dimensions('mChannel')"
+		},
+		{
+			"@id":"Dimensions('mProduct')"
+		},
+		{
+			"@id":"Dimensions('mTime')"
+		},
+		{
+			"@id":"Dimensions('mVersion')"
+		},
+		{
+			"@id":"Dimensions('mSales')"
+		}
+	],
+	"Views@Code.links":[]
+}

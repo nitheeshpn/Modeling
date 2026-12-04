@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Comment_BaPFT_Product",
+	"Hierarchies@Code.links":
+	[
+		"Comment_BaPFT_Product.hierarchies/Comment_BaPFT_Product.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Comment_BaPFT_Product')/Hierarchies('Comment_BaPFT_Product')"
+	}
+}

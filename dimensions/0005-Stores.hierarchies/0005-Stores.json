@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"0005-Stores",
+	"Elements":
+	[
+		{
+			"Name":"Store1",
+			"Type":"String"
+		},
+		{
+			"Name":"Store2",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

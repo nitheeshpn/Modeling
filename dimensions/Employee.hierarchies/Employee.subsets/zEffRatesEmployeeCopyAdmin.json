@@ -1,0 +1,28 @@
+{
+	"@type":"Subset",
+	"Name":"zEffRatesEmployeeCopyAdmin",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('308037')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('308830')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('308256')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('322182')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('308006')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('312380')"
+		},
+		{
+			"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('308004')"
+		}
+	]
+}

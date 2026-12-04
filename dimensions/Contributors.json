@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Contributors",
+	"Hierarchies@Code.links":
+	[
+		"Contributors.hierarchies/Contributors.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Contributors')/Hierarchies('Contributors')"
+	}
+}

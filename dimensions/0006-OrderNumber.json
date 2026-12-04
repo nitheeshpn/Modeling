@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"0006-OrderNumber",
+	"Hierarchies@Code.links":
+	[
+		"0006-OrderNumber.hierarchies/0006-OrderNumber.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('0006-OrderNumber')/Hierarchies('0006-OrderNumber')"
+	}
+}

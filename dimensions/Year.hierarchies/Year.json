@@ -1,0 +1,24 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Year",
+	"Elements":
+	[
+		{
+			"Name":"2014",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Text",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":[]
+}

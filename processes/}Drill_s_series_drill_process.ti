@@ -1,0 +1,51 @@
+#region Prolog
+
+#****Begin: Generated Statements***
+#****End: Generated Statements****
+
+If (ViewExists('SalesCube','DrillView') = 1);
+   ViewDestroy('SalesCube','DrillView');
+Endif;
+
+If (SubsetExists('month', 'drillsubset') = 1);
+  SubsetDeleteAllElements('month', 'drillsubset');
+  SubsetElementInsert('month', 'drillsubset', p_month, 1);
+Else;
+   SubsetCreate('month', 'drillsubset');
+   SubsetElementInsert('month', 'drillsubset', p_month, 1);
+Endif;
+#endregion
+#region Metadata
+
+#****Begin: Generated Statements***
+#****End: Generated Statements****
+#endregion
+#region Data
+
+#****Begin: Generated Statements***
+#****End: Generated Statements****
+#endregion
+#region Epilog
+
+#****Begin: Generated Statements***
+RETURNVIEWHANDLE('SalesCube','Default');
+#****End: Generated Statements****
+
+ViewCreate('SalesCube','DrillView');
+
+ViewColumnDimensionSet('SalesCube','DrillView','month',1);
+ViewSubsetAssign('SalesCube','DrillView','month','drillsubset');
+
+ViewRowDimensionSet('SalesCube','DrillView','account1',1);
+
+ViewTitleDimensionSet('SalesCube','DrillView','actvsbud');
+ViewTitleElementSet('SalesCube','DrillView','actvsbud',1);
+
+ViewTitleDimensionSet('SalesCube','DrillView','region');
+ViewTitleElementSet('SalesCube','DrillView','region',1);
+
+ViewTitleDimensionSet('SalesCube','DrillView','model');
+ViewTitleElementSet('SalesCube','DrillView','model',1);
+
+RETURNVIEWHANDLE('SalesCube','DrillView');
+#endregion

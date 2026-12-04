@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"TIProcess_ClearData",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Financial_Year')/Hierarchies('Financial_Year')/Elements('FY 2013/14')"
+		}
+	]
+}

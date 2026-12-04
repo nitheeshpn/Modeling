@@ -1,0 +1,39 @@
+{
+	"@type":"Process",
+	"Name":"QC Debugger p2",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"QC Debugger p2.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pName",
+			"Prompt":"",
+			"Value":"pSleepTime",
+			"Type":"String"
+		},
+		{
+			"Name":"PValue",
+			"Prompt":"",
+			"Value":"300",
+			"Type":"String"
+		},
+		{
+			"Name":"PName2",
+			"Prompt":"",
+			"Value":"pTest",
+			"Type":"String"
+		},
+		{
+			"Name":"PValue2",
+			"Prompt":"",
+			"Value":400,
+			"Type":"Numeric"
+		}
+	],
+	"Variables":[],
+	"UID": "1759167282000396"
+}

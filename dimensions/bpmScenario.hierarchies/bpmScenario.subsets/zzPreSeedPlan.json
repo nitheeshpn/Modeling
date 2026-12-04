@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzPreSeedPlan",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+		}
+	]
+}

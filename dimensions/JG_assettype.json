@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"JG_assettype",
+	"Hierarchies@Code.links":
+	[
+		"JG_assettype.hierarchies/JG_assettype.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('JG_assettype')/Hierarchies('JG_assettype')"
+	}
+}

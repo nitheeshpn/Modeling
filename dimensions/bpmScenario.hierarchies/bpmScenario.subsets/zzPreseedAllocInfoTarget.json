@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzPreseedAllocInfoTarget",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+		}
+	]
+}

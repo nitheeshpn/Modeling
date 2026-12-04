@@ -1,0 +1,29 @@
+{
+	"@type":"Subset",
+	"Name":"Forecast Person",
+	"Alias":"Description",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('10')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('20')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('30')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('40')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('50')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('60')"
+		},
+		{
+			"@id":"Dimensions('Budget_Model')/Hierarchies('Budget_Model')/Elements('70')"
+		}
+	]
+}

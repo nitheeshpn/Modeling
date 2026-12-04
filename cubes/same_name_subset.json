@@ -1,0 +1,21 @@
+{
+	"@type":"Cube",
+	"Name":"same_name_subset",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('same_name_subset')"
+		},
+		{
+			"@id":"Dimensions('TestDim1')"
+		},
+		{
+			"@id":"Dimensions('TestDim2')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"same_name_subset.views/Default.json"
+	]
+}

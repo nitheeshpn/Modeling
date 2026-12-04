@@ -1,0 +1,28 @@
+{
+	"@type":"Subset",
+	"Name":"Tennants",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('005002 T.1885 50L KEG FRA/CANADA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('079332 Ten 1885 6X4 NRB')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400057 T.1885 6x4x500ml CAN TRAY AUS')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400060 T.1885 6x4x500ml CAN USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400061 T.1885 50L KEG USA')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400103 T.1885 RT HG BRIGHT IN ART')"
+		},
+		{
+			"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('400201 T.1885 5%25 25L KEG ITALY')"
+		}
+	]
+}

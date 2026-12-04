@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Comment_Year",
+	"Hierarchies@Code.links":
+	[
+		"Comment_Year.hierarchies/Comment_Year.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Comment_Year')/Hierarchies('Comment_Year')"
+	}
+}

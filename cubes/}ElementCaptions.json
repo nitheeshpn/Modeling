@@ -1,0 +1,16 @@
+{
+	"@type":"Cube",
+	"Name":"}ElementCaptions",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Cultures')"
+		},
+		{
+			"@id":"Dimensions('}CaptionMeasures')"
+		}
+	],
+	"Rules@Code.link":"}ElementCaptions.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":[]
+}

@@ -1,0 +1,822 @@
+{
+	"@type":"Hierarchy",
+	"Name":"BaPFT_Measure",
+	"Elements":
+	[
+		{
+			"Name":"Total Sales",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Total Sales of Beef",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Beef Sales by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by China",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Hong Kong",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Korea",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Japan",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Malaysia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Middle East",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Singapore",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Thailand",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by Other",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sales by 3rd Party",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Sales of Poultry",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Poultry Sales by China",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Hong Kong",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Korea",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Korea APMC Sales",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Korea Chicken Nugget Sales",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Korea McGrill Sales",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Korea Spicy Chicken Sales",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Korea Other Chicken Product Sales",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Japan",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Malaysia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Middle East",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Singapore",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Thailand",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by Other",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Sales by 3rd Party",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Blended Raw Cost",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"APMC Blended Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Blended Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chicken Nugget Blended Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"McGrill Blended Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spicy Chicken Blended Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Blended for HK Market Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Blended for China Market Raw Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef HK Market Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry HK Market Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef China Market Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry China Market Import Strategy",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Raw Material Cost",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"APMC Breast Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"APMC Thigh Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chicken Nugget Bnls Breast Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chicken Nugget Bnls Thigh Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"McGrill Breast Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spicy Breast Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spicy Thigh Meat Cost",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Sell Price",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"APMC Sell Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Sell Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Chicken Nugget Sell Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"McGrill Sell Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spicy Chicken Sell Price",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Exchange Rate",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Benchmark",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Number of Stores",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Number of Stores by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores Serviced by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by China",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Hong Kong",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Japan",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Korea",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Malaysia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Middle East",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Singapore",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Thailand",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by Other",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Number of Stores by 3rd Party",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store Serviced by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by China",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Hong Kong",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Japan",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Korea",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Malaysia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Middle East",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Singapore",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Thailand",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by Other",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Beef Average Weekly per Store by 3rd Party",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store Serviced by Australia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by China",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Hong Kong",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Japan",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Korea",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Malaysia",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Middle East",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Singapore",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Thailand",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by Other",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poultry Average Weekly per Store by 3rd Party",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"90/50, USA Mkt",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Total Sales",
+			"ComponentName":"Total Sales of Beef",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales",
+			"ComponentName":"Total Sales of Poultry",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by China",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Hong Kong",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Korea",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Japan",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Malaysia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Singapore",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Thailand",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by Other",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Beef",
+			"ComponentName":"Beef Sales by 3rd Party",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by China",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Hong Kong",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Japan",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Korea",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Malaysia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Singapore",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Thailand",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by Other",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sales of Poultry",
+			"ComponentName":"Poultry Sales by 3rd Party",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Sales by Korea",
+			"ComponentName":"Korea APMC Sales",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Sales by Korea",
+			"ComponentName":"Korea Chicken Nugget Sales",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Sales by Korea",
+			"ComponentName":"Korea McGrill Sales",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Sales by Korea",
+			"ComponentName":"Korea Spicy Chicken Sales",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Sales by Korea",
+			"ComponentName":"Korea Other Chicken Product Sales",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"APMC Blended Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"Beef Blended Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"Chicken Nugget Blended Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"McGrill Blended Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"Spicy Chicken Blended Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"Beef Blended for HK Market Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Blended Raw Cost",
+			"ComponentName":"Beef Blended for China Market Raw Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"APMC Breast Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"APMC Thigh Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"Chicken Nugget Bnls Breast Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"Chicken Nugget Bnls Thigh Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"McGrill Breast Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"Spicy Breast Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Raw Material Cost",
+			"ComponentName":"Spicy Thigh Meat Cost",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sell Price",
+			"ComponentName":"APMC Sell Price",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sell Price",
+			"ComponentName":"Beef Sell Price",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sell Price",
+			"ComponentName":"Chicken Nugget Sell Price",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sell Price",
+			"ComponentName":"McGrill Sell Price",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Sell Price",
+			"ComponentName":"Spicy Chicken Sell Price",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores Serviced by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by China",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Hong Kong",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Japan",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Korea",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Malaysia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Singapore",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Thailand",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by Other",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Number of Stores",
+			"ComponentName":"Number of Stores by 3rd Party",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store Serviced by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by China",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Hong Kong",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Japan",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Korea",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Malaysia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Singapore",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Thailand",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by Other",
+			"Weight":1
+		},
+		{
+			"ParentName":"Beef Average Weekly per Store",
+			"ComponentName":"Beef Average Weekly per Store by 3rd Party",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store Serviced by Australia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by China",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Hong Kong",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Japan",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Korea",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Malaysia",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Singapore",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Thailand",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by Other",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poultry Average Weekly per Store",
+			"ComponentName":"Poultry Average Weekly per Store by 3rd Party",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":[]
+}

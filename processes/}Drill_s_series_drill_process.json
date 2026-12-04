@@ -1,0 +1,63 @@
+{
+	"@type":"Process",
+	"Name":"}Drill_s_series_drill_process",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Drill_s_series_drill_process.ti",
+	"DataSource":
+	{
+		"Type":"TM1CubeView",
+		"dataSourceNameForServer":"SalesCube",
+		"dataSourceNameForClient":"SalesCube",
+		"view":"Default"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"cubename",
+			"Prompt":"",
+			"Value":"SalesCube",
+			"Type":"String"
+		},
+		{
+			"Name":"actvsbud",
+			"Prompt":"",
+			"Value":"Actual",
+			"Type":"String"
+		},
+		{
+			"Name":"Region",
+			"Prompt":"",
+			"Value":"Argentina",
+			"Type":"String"
+		},
+		{
+			"Name":"model",
+			"Prompt":"",
+			"Value":"S Series 1.8 L Sedan",
+			"Type":"String"
+		},
+		{
+			"Name":"account1",
+			"Prompt":"",
+			"Value":"Gross Margin%",
+			"Type":"String"
+		},
+		{
+			"Name":"p_month",
+			"Prompt":"",
+			"Value":"Jan",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"V5",
+			"Type":"String",
+			"Position":5,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1758652790000173"
+}

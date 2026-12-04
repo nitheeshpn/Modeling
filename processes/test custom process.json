@@ -1,0 +1,39 @@
+{
+	"@type":"Process",
+	"Name":"test custom process",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"test custom process.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pExecutionId",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pAppId",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pNodeId",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pWorkflowAction",
+			"Prompt":"",
+			"Value":"OWN",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1758652792000188"
+}

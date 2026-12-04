@@ -1,0 +1,43 @@
+{
+	"@type":"Cube",
+	"Name":"bpmComp_Emp_Info",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('bpmYear')"
+		},
+		{
+			"@id":"Dimensions('bpmScenario')"
+		},
+		{
+			"@id":"Dimensions('bpmDPCode')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpId')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')"
+		}
+	],
+	"Rules@Code.link":"bpmComp_Emp_Info.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"bpmComp_Emp_Info.views/2015 Productivity Rpt.json",
+		"bpmComp_Emp_Info.views/8412TCH.json",
+		"bpmComp_Emp_Info.views/8506IOM.json",
+		"bpmComp_Emp_Info.views/8571IOM.json",
+		"bpmComp_Emp_Info.views/8801SFA.json",
+		"bpmComp_Emp_Info.views/9001SGA - New.json",
+		"bpmComp_Emp_Info.views/9002SGA.json",
+		"bpmComp_Emp_Info.views/All.json",
+		"bpmComp_Emp_Info.views/AW - New Hire.json",
+		"bpmComp_Emp_Info.views/bpmComp_Emp_Info.json",
+		"bpmComp_Emp_Info.views/Default.json",
+		"bpmComp_Emp_Info.views/Load Validation.json",
+		"bpmComp_Emp_Info.views/New Hire Form.json",
+		"bpmComp_Emp_Info.views/Payroll Entry.json",
+		"bpmComp_Emp_Info.views/View1.json",
+		"bpmComp_Emp_Info.views/zzZeroOut_EmpInfo.json"
+	]
+}

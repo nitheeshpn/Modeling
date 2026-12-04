@@ -1,0 +1,34 @@
+{
+	"@type":"Cube",
+	"Name":"BaPFT_Data",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('BaPFT_BU')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Year')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Currency')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Weight')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Version')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Month')"
+		},
+		{
+			"@id":"Dimensions('BaPFT_Measure')"
+		}
+	],
+	"Rules@Code.link":"BaPFT_Data.rules",
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"BaPFT_Data.views/All.json"
+	]
+}

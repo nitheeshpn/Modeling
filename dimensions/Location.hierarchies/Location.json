@@ -1,0 +1,7683 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Location",
+	"Elements":
+	[
+		{
+			"Name":"Budget Location",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Units",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asia 070",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0599-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3065-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3066-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3167-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3168-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3269-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3370-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3471-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-070",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Australia 071",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3571-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3571-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3571-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3572-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3572-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3572-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3573-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3573-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3573-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3574-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3574-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3574-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3575-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3575-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3575-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3999-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3999-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3999-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-071",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-072",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-073",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Austria 029",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1449-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1450-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1652-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-029",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Bahrain 084",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"4484-084",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-084",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-084",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-084",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Belgium 001",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0130-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0131-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0132-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0133-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0133-014",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Bulgaria 036",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1499-035",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1955-031",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1955-035",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1955-036",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-036",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-036",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-036",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"China - Beijing 008",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3167-008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"China - Shanghai 003",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3168-003",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-003",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-003",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-003",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Consol 997",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0044-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0055-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0130-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0131-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0132-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0233-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0234-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0235-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0236-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0237-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0437-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0501-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0502-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0503-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0504-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0505-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0506-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0507-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0508-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0513-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0514-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0515-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0516-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0521-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0525-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1138-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1239-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1240-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1341-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1343-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1449-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1450-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1551-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1652-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1753-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1857-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1858-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1859-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1955-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2056-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2057-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2161-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2162-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2263-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2364-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2457-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2543-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2544-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2650-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3065-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3066-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3067-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3167-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3168-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3269-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3370-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3471-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3571-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3572-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3573-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3574-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3575-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3676-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3979-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3999-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4080-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4190-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4282-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4383-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4484-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-997",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Croatia 040",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1753-040",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Czech Republic 032",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1551-032",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-032",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-032",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Europe LLP 028",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0001-028",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-028",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"France 004",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0437-004",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-004",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-004",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-004",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Georgia 053",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2364-053",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-053",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-053",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Germany 002",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0233-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0234-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0235-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0236-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0237-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Greece 026",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2650-026",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Hong Kong 061",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3065-061",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3065-062",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3065-063",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3066-064",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-061",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-062",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-063",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-061",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-062",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-063",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-061",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-062",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-063",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Hungary 037",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1499-037",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-039",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-037",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-039",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2056-037",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2056-039",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2057-038",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-037",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-037",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-039",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Italy 016",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1239-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1239-017",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1240-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1240-017",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-017",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-017",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Japan 065",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3269-065",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3269-066",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3269-075",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-065",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-066",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-065",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-066",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-065",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-066",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Kuwait 082",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"4282-082",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-082",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-082",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-082",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"n/a",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0599-996",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3167-000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Unclassified Location",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Netherlands 025",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1341-018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1341-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1342-018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1342-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1343-018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1343-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-025",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Norway 021",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0044-019",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0044-020",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0044-021",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0044-022",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0044-023",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0045-019",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-019",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-021",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-021",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-019",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-021",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Oman 081",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"4190-081",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-081",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-081",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-081",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Partners 007",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0044-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0055-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0130-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0131-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0233-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0234-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0235-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0236-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0237-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0437-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0501-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0502-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0503-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0504-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0505-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0506-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0507-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0508-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1138-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1239-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1240-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1341-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1449-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1551-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1652-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1857-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1859-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1955-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2056-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2057-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2161-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2162-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2263-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2364-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2457-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2543-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3065-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3167-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3168-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3269-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3370-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3471-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3571-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3572-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3573-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3574-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3575-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3676-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3979-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3999-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4080-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4081-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4190-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4282-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4383-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Poland 042",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1499-042",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2457-042",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-042",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Qatar 079",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3979-079",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-079",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-079",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-079",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Romania 043",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1999-043",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-044",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2543-043",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2543-044",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2544-027",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-043",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-027",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-043",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-044",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Russia 050",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2161-050",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2162-050",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-050",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-050",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Saudi Arabia 083",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"4383-083",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-083",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-083",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-083",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Singapore 067",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3370-067",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-067",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-067",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-067",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Slovakia 033",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1652-033",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-033",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-033",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"South Korea 076",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3676-076",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-076",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-076",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-076",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spain 015",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1138-015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Thailand 068",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3471-068",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3471-069",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9992-068",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-068",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-068",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9997-069",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Treasury Services 094",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0094-094",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-994",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Turkey 047",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1857-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1857-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1858-046",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1858-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1858-048",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1858-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1859-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1859-048",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1859-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-046",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-048",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-046",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-047",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-048",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-049",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"UAE 080",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"4080-080",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4081-080",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"4999-080",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-080",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-080",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"UK 005",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0055-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0055-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0501-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0501-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0502-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0502-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0503-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0503-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0504-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0504-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0505-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0505-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0506-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0506-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0507-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0507-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0507-013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0508-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0508-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0508-013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0511-011",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0512-011",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0513-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0513-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0514-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0514-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0515-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0515-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0516-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0516-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0517-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0521-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0521-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0524-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0525-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0525-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0525-013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0526-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-006",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-011",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"0599-013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1499-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"1999-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9999-012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Ukraine 052",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2263-052",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9900-052",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"9996-052",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Total Reporting Locations",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asia Pacific",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asia (unit 070) Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Australia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"China - Beijing Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"China - Shanghai Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Hong Kong Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Japan Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"3269-028",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Regional Asia Pacific Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"9997-005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Regional Asia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Regional Australia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Singapore Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"South Korea Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Thailand Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Central",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"ADD International Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"International Central Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"International Conferences Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Services LLP Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Treasury Services Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Europe",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Austria Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Belgium Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Bulgaria Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Croatia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Czech Republic Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"France Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Georgia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Germany Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Greece Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Hungary Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Italy Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Netherlands Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Norway Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Poland Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Regional CEE Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Regional Europe Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Regional UK and Europe Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Romania Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Russia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Slovakia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"1652-045",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Spain Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Turkey Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Ukraine Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"UK Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"0599-060",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"3067-060",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Middle East",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Bahrain Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Kuwait Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Oman Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Qatar Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Regional Middle East Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Saudi Arabia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"UAE Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Continental Europe Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Continental Europe Reporting exc Reg UK and Europe",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"EMEA",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Asia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Total Australia Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"UK Vacants",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"London Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Leeds Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Manchester Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Birmingham Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Sheffield Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Liverpool Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Edinburgh Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Glasgow Reporting",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"UK Regional Reporting",
+			"Type":"Consolidated"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Asia 070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Australia 071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Austria 029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Bahrain 084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Belgium 001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Bulgaria 036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"China - Beijing 008",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"China - Shanghai 003",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Consol 997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Croatia 040",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Czech Republic 032",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Europe LLP 028",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"France 004",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Georgia 053",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Germany 002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Greece 026",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Hong Kong 061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Hungary 037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Italy 016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Japan 065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Kuwait 082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"n/a",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Netherlands 025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Norway 021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Oman 081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Partners 007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Poland 042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Qatar 079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Romania 043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Russia 050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Saudi Arabia 083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Singapore 067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Slovakia 033",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"South Korea 076",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Spain 015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Thailand 068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Treasury Services 094",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Turkey 047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"UAE 080",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"UK 005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Units",
+			"ComponentName":"Ukraine 052",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"0599-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3065-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3066-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3167-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3168-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3269-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3370-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"3471-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"4999-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia 070",
+			"ComponentName":"9992-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3571-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3571-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3571-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3572-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3572-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3572-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3573-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3573-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3573-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3574-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3574-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3574-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3575-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3575-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3575-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3999-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3999-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"3999-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9992-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9996-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9996-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9996-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9997-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9997-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia 071",
+			"ComponentName":"9997-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"1449-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"1450-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"1499-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"1652-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"1999-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"9900-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria 029",
+			"ComponentName":"9996-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain 084",
+			"ComponentName":"4484-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain 084",
+			"ComponentName":"4999-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain 084",
+			"ComponentName":"9900-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain 084",
+			"ComponentName":"9996-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"0130-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"0131-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"0132-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"0133-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"0133-014",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"1999-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"9900-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium 001",
+			"ComponentName":"9996-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"1499-035",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"1955-031",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"1955-035",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"1955-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"1999-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"9900-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria 036",
+			"ComponentName":"9996-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing 008",
+			"ComponentName":"3167-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing 008",
+			"ComponentName":"9900-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing 008",
+			"ComponentName":"9992-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing 008",
+			"ComponentName":"9996-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing 008",
+			"ComponentName":"9997-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai 003",
+			"ComponentName":"3168-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai 003",
+			"ComponentName":"9992-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai 003",
+			"ComponentName":"9996-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai 003",
+			"ComponentName":"9997-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0044-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0055-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0130-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0131-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0132-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0233-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0234-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0235-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0236-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0237-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0437-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0501-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0502-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0503-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0504-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0505-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0506-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0507-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0508-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0513-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0514-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0515-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0516-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0521-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0525-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"0599-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1138-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1239-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1240-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1341-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1343-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1449-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1450-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1499-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1551-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1652-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1753-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1857-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1858-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1859-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1955-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"1999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2056-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2057-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2161-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2162-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2263-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2364-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2457-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2543-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2544-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"2650-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3065-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3066-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3067-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3167-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3168-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3269-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3370-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3471-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3571-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3572-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3573-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3574-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3575-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3676-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3979-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"3999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4080-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4190-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4282-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4383-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4484-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"4999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"9900-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"9992-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"9996-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"9997-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Consol 997",
+			"ComponentName":"9999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Croatia 040",
+			"ComponentName":"1753-040",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic 032",
+			"ComponentName":"1551-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic 032",
+			"ComponentName":"9900-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic 032",
+			"ComponentName":"9996-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe LLP 028",
+			"ComponentName":"0001-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe LLP 028",
+			"ComponentName":"0599-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"France 004",
+			"ComponentName":"0437-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"France 004",
+			"ComponentName":"1999-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"France 004",
+			"ComponentName":"9900-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"France 004",
+			"ComponentName":"9996-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia 053",
+			"ComponentName":"2364-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia 053",
+			"ComponentName":"9900-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia 053",
+			"ComponentName":"9996-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"0233-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"0234-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"0235-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"0236-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"0237-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"1999-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"9900-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"9996-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany 002",
+			"ComponentName":"9999-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Greece 026",
+			"ComponentName":"2650-026",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"3065-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"3065-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"3065-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"3066-064",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9992-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9992-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9992-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9996-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9996-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9996-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9997-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9997-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong 061",
+			"ComponentName":"9997-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"1499-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"1499-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"1999-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"1999-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"2056-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"2056-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"2057-038",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"9900-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"9996-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary 037",
+			"ComponentName":"9996-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1239-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1239-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1240-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1240-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1499-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"1999-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"9900-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"9900-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"9996-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy 016",
+			"ComponentName":"9996-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"3269-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"3269-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"3269-075",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9992-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9992-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9996-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9996-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9997-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan 065",
+			"ComponentName":"9997-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait 082",
+			"ComponentName":"4282-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait 082",
+			"ComponentName":"4999-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait 082",
+			"ComponentName":"9900-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait 082",
+			"ComponentName":"9996-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"n/a",
+			"ComponentName":"0599-996",
+			"Weight":1
+		},
+		{
+			"ParentName":"n/a",
+			"ComponentName":"3167-000",
+			"Weight":1
+		},
+		{
+			"ParentName":"n/a",
+			"ComponentName":"Unclassified Location",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1341-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1341-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1342-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1342-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1343-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1343-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1999-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"1999-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"9900-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"9900-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"9996-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands 025",
+			"ComponentName":"9999-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0044-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0044-020",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0044-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0044-022",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0044-023",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"0045-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"1999-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"1999-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"9900-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"9996-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway 021",
+			"ComponentName":"9996-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman 081",
+			"ComponentName":"4190-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman 081",
+			"ComponentName":"4999-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman 081",
+			"ComponentName":"9900-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman 081",
+			"ComponentName":"9996-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0044-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0055-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0130-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0131-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0233-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0234-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0235-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0236-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0237-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0437-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0501-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0502-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0503-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0504-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0505-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0506-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0507-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0508-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"0599-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1138-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1239-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1240-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1341-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1449-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1499-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1551-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1652-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1857-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1859-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1955-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"1999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2056-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2057-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2161-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2162-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2263-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2364-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2457-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"2543-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3065-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3167-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3168-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3269-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3370-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3471-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3571-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3572-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3573-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3574-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3575-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3676-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3979-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"3999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4080-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4081-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4190-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4282-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4383-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"4999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"9900-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"9992-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"9996-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"9997-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Partners 007",
+			"ComponentName":"9999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland 042",
+			"ComponentName":"1499-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland 042",
+			"ComponentName":"2457-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland 042",
+			"ComponentName":"9996-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar 079",
+			"ComponentName":"3979-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar 079",
+			"ComponentName":"4999-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar 079",
+			"ComponentName":"9900-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar 079",
+			"ComponentName":"9996-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"1999-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"1999-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"2543-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"2543-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"2544-027",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"9900-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"9996-027",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"9996-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania 043",
+			"ComponentName":"9996-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia 050",
+			"ComponentName":"2161-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia 050",
+			"ComponentName":"2162-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia 050",
+			"ComponentName":"9900-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia 050",
+			"ComponentName":"9996-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia 083",
+			"ComponentName":"4383-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia 083",
+			"ComponentName":"4999-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia 083",
+			"ComponentName":"9900-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia 083",
+			"ComponentName":"9996-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore 067",
+			"ComponentName":"3370-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore 067",
+			"ComponentName":"9992-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore 067",
+			"ComponentName":"9996-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore 067",
+			"ComponentName":"9997-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia 033",
+			"ComponentName":"1652-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia 033",
+			"ComponentName":"9900-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia 033",
+			"ComponentName":"9996-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea 076",
+			"ComponentName":"3676-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea 076",
+			"ComponentName":"9992-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea 076",
+			"ComponentName":"9996-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea 076",
+			"ComponentName":"9997-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain 015",
+			"ComponentName":"1138-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain 015",
+			"ComponentName":"1999-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain 015",
+			"ComponentName":"9900-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain 015",
+			"ComponentName":"9996-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"3471-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"3471-069",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"9992-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"9996-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"9997-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand 068",
+			"ComponentName":"9997-069",
+			"Weight":1
+		},
+		{
+			"ParentName":"Treasury Services 094",
+			"ComponentName":"0094-094",
+			"Weight":1
+		},
+		{
+			"ParentName":"Treasury Services 094",
+			"ComponentName":"0599-994",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1857-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1857-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1858-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1858-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1858-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1858-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1859-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1859-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1859-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1999-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"1999-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9900-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9900-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9900-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9900-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9996-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9996-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9996-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey 047",
+			"ComponentName":"9996-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE 080",
+			"ComponentName":"4080-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE 080",
+			"ComponentName":"4081-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE 080",
+			"ComponentName":"4999-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE 080",
+			"ComponentName":"9900-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE 080",
+			"ComponentName":"9996-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0055-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0055-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0501-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0501-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0502-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0502-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0503-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0503-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0504-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0504-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0505-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0505-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0506-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0506-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0507-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0507-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0507-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0508-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0508-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0508-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0511-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0512-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0513-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0513-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0514-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0514-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0515-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0515-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0516-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0516-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0517-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0521-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0521-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0524-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0525-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0525-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0525-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0526-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0599-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0599-006",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0599-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0599-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"0599-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"1499-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"1999-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"1999-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9900-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9996-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9996-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9996-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9999-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK 005",
+			"ComponentName":"9999-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine 052",
+			"ComponentName":"2263-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine 052",
+			"ComponentName":"9900-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine 052",
+			"ComponentName":"9996-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Reporting Locations",
+			"ComponentName":"Asia Pacific",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Reporting Locations",
+			"ComponentName":"Central",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Reporting Locations",
+			"ComponentName":"Europe",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Reporting Locations",
+			"ComponentName":"Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Asia (unit 070) Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Australia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"China - Beijing Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"China - Shanghai Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Hong Kong Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Japan Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Regional Asia Pacific Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Regional Asia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Regional Australia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Singapore Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"South Korea Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Pacific",
+			"ComponentName":"Thailand Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia (unit 070) Reporting",
+			"ComponentName":"0599-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3571-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3571-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3571-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3571-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3571-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3572-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3572-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3572-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3572-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3572-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3573-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3573-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3573-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3573-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3573-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3574-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3574-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3574-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3574-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3574-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3575-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3575-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3575-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3575-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Australia Reporting",
+			"ComponentName":"3575-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing Reporting",
+			"ComponentName":"3167-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing Reporting",
+			"ComponentName":"3167-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing Reporting",
+			"ComponentName":"3167-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Beijing Reporting",
+			"ComponentName":"3167-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai Reporting",
+			"ComponentName":"3168-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai Reporting",
+			"ComponentName":"3168-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai Reporting",
+			"ComponentName":"3168-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"China - Shanghai Reporting",
+			"ComponentName":"3168-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3065-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3066-064",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3066-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3066-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hong Kong Reporting",
+			"ComponentName":"3067-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-075",
+			"Weight":1
+		},
+		{
+			"ParentName":"Japan Reporting",
+			"ComponentName":"3269-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-069",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Pacific Reporting",
+			"ComponentName":"9997-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Asia Reporting",
+			"ComponentName":"9992-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Australia Reporting",
+			"ComponentName":"3999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Australia Reporting",
+			"ComponentName":"3999-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Australia Reporting",
+			"ComponentName":"3999-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Australia Reporting",
+			"ComponentName":"3999-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Australia Reporting",
+			"ComponentName":"3999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore Reporting",
+			"ComponentName":"3370-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore Reporting",
+			"ComponentName":"3370-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore Reporting",
+			"ComponentName":"3370-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Singapore Reporting",
+			"ComponentName":"3370-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea Reporting",
+			"ComponentName":"3676-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea Reporting",
+			"ComponentName":"3676-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"South Korea Reporting",
+			"ComponentName":"3676-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand Reporting",
+			"ComponentName":"3471-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand Reporting",
+			"ComponentName":"3471-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand Reporting",
+			"ComponentName":"3471-069",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand Reporting",
+			"ComponentName":"3471-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Thailand Reporting",
+			"ComponentName":"3471-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Central",
+			"ComponentName":"ADD International Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Central",
+			"ComponentName":"International Central Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Central",
+			"ComponentName":"International Conferences Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Central",
+			"ComponentName":"Services LLP Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Central",
+			"ComponentName":"Treasury Services Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADD International Reporting",
+			"ComponentName":"0055-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADD International Reporting",
+			"ComponentName":"0055-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADD International Reporting",
+			"ComponentName":"0055-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"ADD International Reporting",
+			"ComponentName":"0055-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-003",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-027",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-061",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-062",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-063",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-065",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-066",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-067",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-068",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-071",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-072",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-073",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-076",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Central Reporting",
+			"ComponentName":"9996-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-008",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"International Conferences Reporting",
+			"ComponentName":"9900-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Services LLP Reporting",
+			"ComponentName":"0599-996",
+			"Weight":1
+		},
+		{
+			"ParentName":"Treasury Services Reporting",
+			"ComponentName":"0094-094",
+			"Weight":1
+		},
+		{
+			"ParentName":"Treasury Services Reporting",
+			"ComponentName":"0599-994",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Austria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Belgium Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Bulgaria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Croatia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Czech Republic Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"France Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Georgia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Germany Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Greece Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Hungary Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Italy Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Netherlands Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Norway Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Poland Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Regional CEE Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Regional Europe Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Regional UK and Europe Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Romania Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Russia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Slovakia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Spain Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Turkey Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"Ukraine Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Europe",
+			"ComponentName":"UK Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria Reporting",
+			"ComponentName":"1449-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria Reporting",
+			"ComponentName":"1449-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria Reporting",
+			"ComponentName":"1449-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria Reporting",
+			"ComponentName":"1450-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Austria Reporting",
+			"ComponentName":"1450-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0130-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0130-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0130-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0131-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0131-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0131-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0132-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0132-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0133-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Belgium Reporting",
+			"ComponentName":"0133-014",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria Reporting",
+			"ComponentName":"1955-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria Reporting",
+			"ComponentName":"1955-031",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria Reporting",
+			"ComponentName":"1955-035",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria Reporting",
+			"ComponentName":"1955-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bulgaria Reporting",
+			"ComponentName":"1955-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Croatia Reporting",
+			"ComponentName":"1753-040",
+			"Weight":1
+		},
+		{
+			"ParentName":"Croatia Reporting",
+			"ComponentName":"1753-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic Reporting",
+			"ComponentName":"1551-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic Reporting",
+			"ComponentName":"1551-032",
+			"Weight":1
+		},
+		{
+			"ParentName":"Czech Republic Reporting",
+			"ComponentName":"1551-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"France Reporting",
+			"ComponentName":"0437-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"France Reporting",
+			"ComponentName":"0437-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"France Reporting",
+			"ComponentName":"0437-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia Reporting",
+			"ComponentName":"2364-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia Reporting",
+			"ComponentName":"2364-053",
+			"Weight":1
+		},
+		{
+			"ParentName":"Georgia Reporting",
+			"ComponentName":"2364-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0233-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0233-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0233-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0234-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0234-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0234-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0235-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0235-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0235-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0236-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0236-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0236-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0237-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0237-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Germany Reporting",
+			"ComponentName":"0237-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Greece Reporting",
+			"ComponentName":"2650-026",
+			"Weight":1
+		},
+		{
+			"ParentName":"Greece Reporting",
+			"ComponentName":"2650-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2056-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2056-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2056-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2056-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2057-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2057-038",
+			"Weight":1
+		},
+		{
+			"ParentName":"Hungary Reporting",
+			"ComponentName":"2057-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1239-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1239-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1239-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1239-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1240-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1240-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1240-017",
+			"Weight":1
+		},
+		{
+			"ParentName":"Italy Reporting",
+			"ComponentName":"1240-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1341-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1341-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1341-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1341-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1342-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1342-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1343-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1343-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Netherlands Reporting",
+			"ComponentName":"1343-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-020",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-022",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-023",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0044-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Norway Reporting",
+			"ComponentName":"0045-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland Reporting",
+			"ComponentName":"2457-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland Reporting",
+			"ComponentName":"2457-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Poland Reporting",
+			"ComponentName":"2457-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-035",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-042",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional CEE Reporting",
+			"ComponentName":"1499-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-001",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-004",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-016",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-018",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-019",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-021",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-036",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-037",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-039",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Europe Reporting",
+			"ComponentName":"1999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-002",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-025",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional UK and Europe Reporting",
+			"ComponentName":"9999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2543-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2543-043",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2543-044",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2543-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2544-027",
+			"Weight":1
+		},
+		{
+			"ParentName":"Romania Reporting",
+			"ComponentName":"2544-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2161-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2161-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2161-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2162-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2162-050",
+			"Weight":1
+		},
+		{
+			"ParentName":"Russia Reporting",
+			"ComponentName":"2162-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia Reporting",
+			"ComponentName":"1652-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia Reporting",
+			"ComponentName":"1652-029",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia Reporting",
+			"ComponentName":"1652-033",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia Reporting",
+			"ComponentName":"1652-045",
+			"Weight":1
+		},
+		{
+			"ParentName":"Slovakia Reporting",
+			"ComponentName":"1652-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain Reporting",
+			"ComponentName":"1138-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain Reporting",
+			"ComponentName":"1138-015",
+			"Weight":1
+		},
+		{
+			"ParentName":"Spain Reporting",
+			"ComponentName":"1138-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1857-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1857-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1857-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1857-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1858-046",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1858-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1858-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1858-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1858-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1859-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1859-047",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1859-048",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1859-049",
+			"Weight":1
+		},
+		{
+			"ParentName":"Turkey Reporting",
+			"ComponentName":"1859-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine Reporting",
+			"ComponentName":"2263-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine Reporting",
+			"ComponentName":"2263-052",
+			"Weight":1
+		},
+		{
+			"ParentName":"Ukraine Reporting",
+			"ComponentName":"2263-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0001-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0501-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0501-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0501-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0501-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0502-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0502-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0502-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0502-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0503-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0503-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0503-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0503-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0504-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0504-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0504-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0504-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0505-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0505-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0505-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0505-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0506-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0506-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0506-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0506-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0507-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0507-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0507-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0507-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0507-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0508-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0508-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0508-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0508-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0508-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0511-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0512-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0513-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0513-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0513-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0514-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0514-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0514-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0515-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0515-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0515-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0516-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0516-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0516-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0517-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0521-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0521-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0521-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0524-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0525-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0525-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0525-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0525-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0526-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-006",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-060",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"0599-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Reporting",
+			"ComponentName":"3067-060",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Bahrain Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Kuwait Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Oman Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Qatar Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Regional Middle East Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"Saudi Arabia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Middle East",
+			"ComponentName":"UAE Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain Reporting",
+			"ComponentName":"4484-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Bahrain Reporting",
+			"ComponentName":"4484-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait Reporting",
+			"ComponentName":"4282-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait Reporting",
+			"ComponentName":"4282-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Kuwait Reporting",
+			"ComponentName":"4282-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman Reporting",
+			"ComponentName":"4190-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman Reporting",
+			"ComponentName":"4190-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Oman Reporting",
+			"ComponentName":"4190-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar Reporting",
+			"ComponentName":"3979-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar Reporting",
+			"ComponentName":"3979-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Qatar Reporting",
+			"ComponentName":"3979-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-070",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-079",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-081",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-082",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-084",
+			"Weight":1
+		},
+		{
+			"ParentName":"Regional Middle East Reporting",
+			"ComponentName":"4999-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia Reporting",
+			"ComponentName":"4383-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia Reporting",
+			"ComponentName":"4383-083",
+			"Weight":1
+		},
+		{
+			"ParentName":"Saudi Arabia Reporting",
+			"ComponentName":"4383-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE Reporting",
+			"ComponentName":"4080-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE Reporting",
+			"ComponentName":"4080-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE Reporting",
+			"ComponentName":"4080-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE Reporting",
+			"ComponentName":"4081-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UAE Reporting",
+			"ComponentName":"4081-080",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Austria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Belgium Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Bulgaria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Croatia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Czech Republic Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"France Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Georgia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Germany Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Greece Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Hungary Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Italy Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Netherlands Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Norway Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Poland Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Regional CEE Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Regional Europe Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Regional UK and Europe Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Romania Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Russia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Slovakia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Spain Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Turkey Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting",
+			"ComponentName":"Ukraine Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Austria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Belgium Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Bulgaria Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Croatia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Czech Republic Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"France Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Georgia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Germany Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Greece Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Hungary Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Italy Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Netherlands Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Norway Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Poland Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Regional CEE Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Regional Europe Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Romania Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Russia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Slovakia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Spain Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Turkey Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Continental Europe Reporting exc Reg UK and Europe",
+			"ComponentName":"Ukraine Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"EMEA",
+			"ComponentName":"Europe",
+			"Weight":1
+		},
+		{
+			"ParentName":"EMEA",
+			"ComponentName":"Middle East",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"China - Beijing Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"China - Shanghai Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"Hong Kong Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"Japan Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"Regional Asia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"Singapore Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"South Korea Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Asia Reporting",
+			"ComponentName":"Thailand Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Australia Reporting",
+			"ComponentName":"Australia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"Total Australia Reporting",
+			"ComponentName":"Regional Australia Reporting",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0515-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0517-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0521-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0524-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0525-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Vacants",
+			"ComponentName":"0526-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"London Reporting",
+			"ComponentName":"0501-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"London Reporting",
+			"ComponentName":"0501-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"London Reporting",
+			"ComponentName":"0501-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"London Reporting",
+			"ComponentName":"0501-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Leeds Reporting",
+			"ComponentName":"0502-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Leeds Reporting",
+			"ComponentName":"0502-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Leeds Reporting",
+			"ComponentName":"0502-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Leeds Reporting",
+			"ComponentName":"0502-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Manchester Reporting",
+			"ComponentName":"0503-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Manchester Reporting",
+			"ComponentName":"0503-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Manchester Reporting",
+			"ComponentName":"0503-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Manchester Reporting",
+			"ComponentName":"0503-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Birmingham Reporting",
+			"ComponentName":"0504-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Birmingham Reporting",
+			"ComponentName":"0504-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Birmingham Reporting",
+			"ComponentName":"0504-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Birmingham Reporting",
+			"ComponentName":"0504-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sheffield Reporting",
+			"ComponentName":"0505-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sheffield Reporting",
+			"ComponentName":"0505-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sheffield Reporting",
+			"ComponentName":"0505-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Sheffield Reporting",
+			"ComponentName":"0505-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Liverpool Reporting",
+			"ComponentName":"0506-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Liverpool Reporting",
+			"ComponentName":"0506-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Liverpool Reporting",
+			"ComponentName":"0506-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Liverpool Reporting",
+			"ComponentName":"0506-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Edinburgh Reporting",
+			"ComponentName":"0507-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Edinburgh Reporting",
+			"ComponentName":"0507-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Edinburgh Reporting",
+			"ComponentName":"0507-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Edinburgh Reporting",
+			"ComponentName":"0507-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"Edinburgh Reporting",
+			"ComponentName":"0507-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"Glasgow Reporting",
+			"ComponentName":"0508-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"Glasgow Reporting",
+			"ComponentName":"0508-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"Glasgow Reporting",
+			"ComponentName":"0508-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"Glasgow Reporting",
+			"ComponentName":"0508-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"Glasgow Reporting",
+			"ComponentName":"0508-997",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-005",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-006",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-007",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-011",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-012",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-013",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-028",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-060",
+			"Weight":1
+		},
+		{
+			"ParentName":"UK Regional Reporting",
+			"ComponentName":"0599-997",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Location.subsets/AF_BudgetLocations.json",
+		"Location.subsets/AF_Locations.json",
+		"Location.subsets/All Groups.json",
+		"Location.subsets/Asia 070.json",
+		"Location.subsets/Australia 071.json",
+		"Location.subsets/Austria 029.json",
+		"Location.subsets/Bahrain 084.json",
+		"Location.subsets/Belgium.json",
+		"Location.subsets/Belgium 001.json",
+		"Location.subsets/BudgetLocation.json",
+		"Location.subsets/BudgetLocations.json",
+		"Location.subsets/Bulgaria 036.json",
+		"Location.subsets/China - Beijing 008.json",
+		"Location.subsets/China - Shanghai 003.json",
+		"Location.subsets/COGCQ00847375.json",
+		"Location.subsets/Consol 997.json",
+		"Location.subsets/CostDetail Locations.json",
+		"Location.subsets/Croatia 040.json",
+		"Location.subsets/Czech Republic 032.json",
+		"Location.subsets/disbursements credited.json",
+		"Location.subsets/Europe LLP 028.json",
+		"Location.subsets/France 004.json",
+		"Location.subsets/Georgia 053.json",
+		"Location.subsets/Germany 002.json",
+		"Location.subsets/Greece 026.json",
+		"Location.subsets/Hong Kong 061.json",
+		"Location.subsets/Hungary 037.json",
+		"Location.subsets/Italy 016.json",
+		"Location.subsets/Japan 065.json",
+		"Location.subsets/Kuwait 082.json",
+		"Location.subsets/Level0.json",
+		"Location.subsets/Location - Level0.json",
+		"Location.subsets/location all.json",
+		"Location.subsets/Locations.json",
+		"Location.subsets/Netherlands 025.json",
+		"Location.subsets/Norway 021.json",
+		"Location.subsets/Oman 081.json",
+		"Location.subsets/OMP Picklist.json",
+		"Location.subsets/Partners 007.json",
+		"Location.subsets/Poland 042.json",
+		"Location.subsets/Qatar 079.json",
+		"Location.subsets/ReportingLocations.json",
+		"Location.subsets/Romania 043.json",
+		"Location.subsets/Russia 050.json",
+		"Location.subsets/Saudi Arabia 083.json",
+		"Location.subsets/Singapore 067.json",
+		"Location.subsets/Slovakia 033.json",
+		"Location.subsets/South Korea 076.json",
+		"Location.subsets/Spain 015.json",
+		"Location.subsets/Subset1.json",
+		"Location.subsets/Subset2.json",
+		"Location.subsets/Subset3.json",
+		"Location.subsets/temp__All.json",
+		"Location.subsets/Thailand 068.json",
+		"Location.subsets/TIProcess_ClearData.json",
+		"Location.subsets/TIProcess_TransferData.json",
+		"Location.subsets/Treasury Services 094.json",
+		"Location.subsets/Turkey 047.json",
+		"Location.subsets/UAE 080.json",
+		"Location.subsets/UK - Indirect - 308.json",
+		"Location.subsets/UK 005.json",
+		"Location.subsets/UK Locations.json",
+		"Location.subsets/Ukraine 052.json",
+		"Location.subsets/Unclassified.json"
+	]
+}

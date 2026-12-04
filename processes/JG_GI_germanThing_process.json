@@ -1,0 +1,53 @@
+{
+	"@type":"Process",
+	"Name":"JG_GI_germanThing_process",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"JG_GI_germanThing_process.ti",
+	"DataSource":
+	{
+		"Type":"JSON",
+		"dataSourceNameForServer":"{2ea21f6f-47f4-40aa-8327-cdf18cda9169}.json",
+		"jsonRootPointer":"/Cells",
+		"jsonVariableMapping":"{\"vCellValue\":\"/Value\",\"vCellRuleDerived\":\"/RuleDerived\",\"vCellMembers\":\"/Members\"}"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pAPIKey",
+			"Prompt":"API Key",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pResult",
+			"Prompt":"Import count result file",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"vCellValue",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vCellRuleDerived",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vCellMembers",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1781024718000"
+}

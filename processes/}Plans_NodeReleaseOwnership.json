@@ -1,0 +1,47 @@
+{
+	"@type":"Process",
+	"Name":"}Plans_NodeReleaseOwnership",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Plans_NodeReleaseOwnership.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pPlan",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pNode",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pUniqueMemberId",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pTask",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pPrefix",
+			"Prompt":"",
+			"Value":"}Plans",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "178888157000090",
+	"UIData": "_ParameterConstraints=e30=\f",
+	"VariablesUIData": []
+}

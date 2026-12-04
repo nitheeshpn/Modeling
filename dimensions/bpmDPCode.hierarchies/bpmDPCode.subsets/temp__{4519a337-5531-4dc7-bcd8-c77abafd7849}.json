@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"temp__{4519a337-5531-4dc7-bcd8-c77abafd7849}",
+	"Expression":"[bpmDPCode].MEMBERS"
+}

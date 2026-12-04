@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Unclassified",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0599-996')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('3167-000')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Unclassified Location')"
+		}
+	]
+}

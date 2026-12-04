@@ -1,0 +1,19 @@
+{
+	"@type":"Subset",
+	"Name":"elist",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('distribution')/Hierarchies('distribution')/Elements('europe')"
+		},
+		{
+			"@id":"Dimensions('distribution')/Hierarchies('distribution')/Elements('germany')"
+		},
+		{
+			"@id":"Dimensions('distribution')/Hierarchies('distribution')/Elements('france')"
+		},
+		{
+			"@id":"Dimensions('distribution')/Hierarchies('distribution')/Elements('uk')"
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"@type":"Subset",
+	"Name":"New Hire Form",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Business Unit')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Department')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('State')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Hire Date')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Last Date')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('JobCode')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('FTE')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('HourlySalary')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('RegularTemp')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('FullTimePartTime')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Employee Type')"
+		},
+		{
+			"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Raise $')"
+		}
+	]
+}

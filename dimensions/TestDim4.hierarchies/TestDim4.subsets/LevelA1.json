@@ -1,0 +1,19 @@
+{
+	"@type":"Subset",
+	"Name":"LevelA1",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('TestDim4')/Hierarchies('TestDim4')/Elements('TopLevel')"
+		},
+		{
+			"@id":"Dimensions('TestDim4')/Hierarchies('TestDim4')/Elements('A.1')"
+		},
+		{
+			"@id":"Dimensions('TestDim4')/Hierarchies('TestDim4')/Elements('A.2')"
+		},
+		{
+			"@id":"Dimensions('TestDim4')/Hierarchies('TestDim4')/Elements('a.3')"
+		}
+	]
+}

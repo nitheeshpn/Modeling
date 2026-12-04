@@ -1,0 +1,17 @@
+{
+	"@type":"Cube",
+	"Name":"JG_plan",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_report')"
+		},
+		{
+			"@id":"Dimensions('plan_controls')"
+		}
+	],
+	"Views@Code.links":
+	[
+		"JG_plan.views/test.json"
+	]
+}

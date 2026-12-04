@@ -1,0 +1,54 @@
+{
+	"@type":"Process",
+	"Name":"JG_GI_germanThing",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"JG_GI_germanThing.ti",
+	"DataSource":
+	{
+		"Type":"JSON",
+		"dataSourceNameForServer":"{df6bb137-0dcb-47e4-96a0-f1f908f78aca}.json",
+		"jsonRootPointer":"/Cells",
+		"jsonVariableMapping":"{\"vCellValue\":\"/Value\",\"vCellRuleDerived\":\"/RuleDerived\",\"vCellMembers\":\"/Members\"}"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pAPIKey",
+			"Prompt":"API Key",
+			"Value":"",
+			"Type":"String"
+		},
+		{
+			"Name":"pResult",
+			"Prompt":"Ergebnisdatei für die Anzahl importieren",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"vCellValue",
+			"Type":"String",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vCellRuleDerived",
+			"Type":"String",
+			"Position":2,
+			"StartByte":0,
+			"EndByte":0
+		},
+		{
+			"Name":"vCellMembers",
+			"Type":"String",
+			"Position":3,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1781024591000",
+	"UIData": "{\"MappingType\":\"data\",\"Cube\":\"JG_newBudget\",\"DataReset\":\"none\",\"DataResetView\":\"\",\"AddOrReplace\":false,\"Skips\":\"false,false,false\",\"TM1\":{\"Name\":\"NL_TM1-1\",\"URL\":\"https://eastus.planninganalytics.test.saas.ibm.com\",\"Tenant\":\"BARRHRVEYVTP\",\"Cube\":\"JG_Budget\",\"View\":\"newView\"},\"Mappings\":[{\"id\":\"col0\",\"SourceType\":\"json\",\"Name\":\"JG_assettype\",\"Type\":\"String\",\"Content\":\"element\",\"Qualifier\":\"level0\",\"Dimension\":\"JG_newAb\"},{\"id\":\"col1\",\"SourceType\":\"json\",\"Name\":\"JG_budget\",\"Type\":\"String\",\"Content\":\"element\",\"Qualifier\":\"level0\",\"Dimension\":\"JG_newBb\"},{\"id\":\"col2\",\"SourceType\":\"json\",\"Name\":\"Value\",\"Type\":\"Numeric\",\"Content\":\"data\",\"PriorType\":\"String\"}]}"
+}

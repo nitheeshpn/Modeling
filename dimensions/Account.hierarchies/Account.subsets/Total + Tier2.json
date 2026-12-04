@@ -1,0 +1,55 @@
+{
+	"@type":"Subset",
+	"Name":"Total + Tier2",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('TOTAL OPEX')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net Compensation')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Cost Of Products Software Sold')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Depreciation And Amortization')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net Equipment Supplies  Occupancy')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net  IT Services and Telecom')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net Other Costs Of Revenues')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Advertising And Promotional Expenses')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net Outside And Professional Services')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Net Business Travel  Entertainment')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Intercompany Transactions')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Gap Expenses')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('interest Income')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Non Operating Expenses')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Income Taxes')"
+		},
+		{
+			"@id":"Dimensions('Account')/Hierarchies('Account')/Elements('Nonrecurring Charges')"
+		}
+	]
+}

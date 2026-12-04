@@ -1,0 +1,27 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Financial_Year",
+	"Elements":
+	[
+		{
+			"Name":"FY 2012/13",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"FY 2013/14",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"FY 2014/15",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Financial_Year.subsets/Financial Years.json",
+		"Financial_Year.subsets/MDX_CurrentFinYear.json",
+		"Financial_Year.subsets/temp__All.json",
+		"Financial_Year.subsets/TIProcess_ClearData.json",
+		"Financial_Year.subsets/TIProcess_TransferData.json"
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"@type":"Process",
+	"Name":"QC DB Search",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"QC DB Search.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"createObjects",
+			"Prompt":"Enter 1 to create",
+			"Value":1,
+			"Type":"Numeric"
+		}
+	],
+	"Variables":[],
+	"UID": "1759167282000394"
+}

@@ -1,0 +1,37 @@
+{
+	"@type":"Process",
+	"Name":"}Drill_Goal Input",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"}Drill_Goal Input.ti",
+	"DataSource":
+	{
+		"Type":"TM1CubeView",
+		"dataSourceNameForServer":"plan_BudgetPlan",
+		"dataSourceNameForClient":"plan_BudgetPlan",
+		"view":"Goal Input"
+	},
+	"Parameters":
+	[
+		{
+			"Name":"cubename",
+			"Prompt":"",
+			"Value":"JG_plan",
+			"Type":"String"
+		},
+		{
+			"Name":"plan_report",
+			"Prompt":"",
+			"Value":"ly budget",
+			"Type":"String"
+		},
+		{
+			"Name":"plan_controls",
+			"Prompt":"",
+			"Value":"Data Source",
+			"Type":"String"
+		}
+	],
+	"Variables":[],
+	"UID": "1759302740000",
+	"VariablesUIData": []
+}

@@ -1,0 +1,204 @@
+{
+	"@type":"NativeView",
+	"Name":"AW - New Hire",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Business Unit')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Department')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('State')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Work Hours')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Emp Count')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('AnnualAmount')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('AnnualAmountRpt')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Emp Id Rpt')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Hire Date')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Last Date')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('JobCode')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('FTE')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('HourlySalary')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('RegularTemp')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('FullTimePartTime')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Raise Date')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Raise %25')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Raise $')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Salary Post Raise')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('HealthDentalVision $')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('Life Insurance $')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('401K EE %25')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('401K Match $')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('HSA')"
+					},
+					{
+						"@id":"Dimensions('bpmEmpInfoMsr')/Hierarchies('bpmEmpInfoMsr')/Elements('New Hire')"
+					}
+				]
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('bpmEmpId')/Hierarchies('bpmEmpId')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('bpmEmpId')/Hierarchies('bpmEmpId')/Elements('2063043')"
+					}
+				]
+			}
+		},
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('8410MIS')"
+					},
+					{
+						"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('9001SGA')"
+					}
+				]
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')"
+				},
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('Total Years')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2008')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2009')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2010')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2011')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2012')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2013')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2014')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2015')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2016')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2017')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2018')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2019')"
+					},
+					{
+						"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2020')"
+					}
+				]
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('bpmYear')/Hierarchies('bpmYear')/Elements('2014')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Subsets('Default')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.#########"
+}

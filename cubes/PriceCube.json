@@ -1,0 +1,25 @@
+{
+	"@type":"Cube",
+	"Name":"PriceCube",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('actvsbud')"
+		},
+		{
+			"@id":"Dimensions('Region')"
+		},
+		{
+			"@id":"Dimensions('model')"
+		},
+		{
+			"@id":"Dimensions('Month')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"PriceCube.views/pub nat.json",
+		"PriceCube.views/pub mdx.json"
+	]
+}

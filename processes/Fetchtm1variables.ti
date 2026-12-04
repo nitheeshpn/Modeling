@@ -1,0 +1,8 @@
+#region Prolog
+v1=SessionVariableGet( 'v1' );
+s2=SessionVariableGet( 's2' );
+n2=SessionVariableGet( 'n2' );
+ASCIIOutput( '^/variable.txt', 'Numeric variable value: ' | v1);
+ASCIIOutput( '^/variable.txt', 'String variable value: ' | s2);
+ASCIIOutput( '^/variable.txt', 'String variable value: ' | n2);
+#endregion

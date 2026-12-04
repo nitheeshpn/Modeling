@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"ProductAttribute",
+	"Hierarchies@Code.links":
+	[
+		"ProductAttribute.hierarchies/ProductAttribute.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('ProductAttribute')/Hierarchies('ProductAttribute')"
+	}
+}

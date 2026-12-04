@@ -1,0 +1,18 @@
+{
+	"@type":"Cube",
+	"Name":"JG_plan_exact",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_source')"
+		},
+		{
+			"@id":"Dimensions('plan_exchange_rates')"
+		}
+	],
+	"DrillthroughRules@Code.link":"JG_plan_exact.drillthrough.rules",
+	"Views@Code.links":
+	[
+		"JG_plan_exact.views/TEST2.json"
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"@type":"NativeView",
+	"Name":"Default",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')"
+				},
+				"Expression":"TM1SubsetAll([InfoEmployeeMsrs])"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Employee')/Hierarchies('Employee')"
+				},
+				"Alias":"Name And Number",
+				"Elements":
+				[
+					{
+						"@id":"Dimensions('Employee')/Hierarchies('Employee')/Elements('1.01.10001')"
+					}
+				]
+			}
+		}
+	],
+	"Titles":[],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

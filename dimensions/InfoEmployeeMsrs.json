@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"InfoEmployeeMsrs",
+	"Hierarchies@Code.links":
+	[
+		"InfoEmployeeMsrs.hierarchies/InfoEmployeeMsrs.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('InfoEmployeeMsrs')/Hierarchies('InfoEmployeeMsrs')"
+	}
+}

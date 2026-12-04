@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"JG_newAb",
+	"Elements":
+	[
+		{
+			"Name":"Marketing",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Sales",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

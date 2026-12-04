@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Romania 043",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Romania 043')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('2543-043')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('1999-043')"
+		}
+	]
+}

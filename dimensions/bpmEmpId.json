@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"bpmEmpId",
+	"Hierarchies@Code.links":
+	[
+		"bpmEmpId.hierarchies/bpmEmpId.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('bpmEmpId')/Hierarchies('bpmEmpId')"
+	}
+}

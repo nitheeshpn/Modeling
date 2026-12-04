@@ -1,0 +1,41 @@
+{
+	"@type":"Process",
+	"Name":"FileUpload_Personal",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"FileUpload_Personal.ti",
+	"DataSource":
+	{
+		"Type":"ASCII",
+		"dataSourceNameForServer":"CellValue.csv",
+		"dataSourceNameForClient":"CellValue.csv",
+		"asciiHeaderRecords":0,
+		"asciiQuoteCharacter":"\"",
+		"asciiDecimalSeparator":".",
+		"asciiThousandSeparator":",",
+		"asciiDelimiterType":"Character",
+		"asciiDelimiterChar":","
+	},
+	"Parameters":
+	[
+		{
+			"Name":"pFile",
+			"Prompt":"",
+			"Value":"",
+			"Type":"String"
+		}
+	],
+	"Variables":
+	[
+		{
+			"Name":"Value",
+			"Type":"Numeric",
+			"Position":1,
+			"StartByte":0,
+			"EndByte":0
+		}
+	],
+	"UID": "1781747588000",
+	"VariablesUIData": [
+		"VarType=33\fColType=827\f"
+	]
+}

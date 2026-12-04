@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzZeroPerfProcInputHistory",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Actuals')"
+		}
+	]
+}

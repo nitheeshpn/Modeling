@@ -1,0 +1,15 @@
+{
+	"@type":"Hierarchy",
+	"Name":"same_name_subset",
+	"Elements":
+	[
+		{
+			"Name":"test1",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"same_name_subset.subsets/same_name_subset.json"
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"}CubeSecStatus",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Cubes')"
+		},
+		{
+			"@id":"Dimensions('}CubeSecStatus')"
+		}
+	],
+	"Views@Code.links":[]
+}

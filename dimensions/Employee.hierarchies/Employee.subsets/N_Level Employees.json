@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"N_Level Employees",
+	"Alias":"Name And Number",
+	"Expression":"{TM1FILTERBYLEVEL( {TM1SUBSETALL( [Employee] )}, 0)}"
+}

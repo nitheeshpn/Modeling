@@ -1,0 +1,28 @@
+{
+	"@type":"MDXView",
+	"Name":"pub mdx",
+	"MDX@Code.link":"pub mdx.mdx",
+	"Meta": {
+		"Aliases": {},
+		"ExpandAboves": {
+			"[Region].[Region]": false,
+			"[Month].[Month]": false,
+			"[actvsbud].[actvsbud]": false,
+			"[model].[model]": false
+		},
+		"ContextSets": {
+			"[Region].[Region]": {
+				"Expression": "{[Region].[Region].MEMBERS}"
+			},
+			"[actvsbud].[actvsbud]": {
+				"Expression": "{[actvsbud].[actvsbud].MEMBERS}"
+			}
+		}
+	},
+	"ViewExtractSkipRuleValues": false,
+	"ViewExtractSkipConsolidatedValues": true,
+	"ViewExtractSkipZeroes": true,
+	"IsSuppressComputeOnOpen": false,
+	"IsAutocalculate": true,
+	"IsDeferComputeOnLeafDataEntry": false
+}

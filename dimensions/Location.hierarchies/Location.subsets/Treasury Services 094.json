@@ -1,0 +1,17 @@
+{
+	"@type":"Subset",
+	"Name":"Treasury Services 094",
+	"Alias":"Location Name",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('Treasury Services 094')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0094-094')"
+		},
+		{
+			"@id":"Dimensions('Location')/Hierarchies('Location')/Elements('0599-994')"
+		}
+	]
+}

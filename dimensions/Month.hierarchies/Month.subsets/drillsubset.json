@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"drillsubset",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Month')/Hierarchies('Month')/Elements('Feb')"
+		}
+	]
+}

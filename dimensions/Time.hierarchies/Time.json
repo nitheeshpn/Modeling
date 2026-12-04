@@ -1,0 +1,1467 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Time",
+	"Elements":
+	[
+		{
+			"Name":"18 Month Cumulative",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 01",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P1",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012 Q1",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 02",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 03",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 04",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 05",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P2",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 06",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 07",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 08",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P3",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 10",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 11",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 13",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 14",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P4",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012 Q2",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 15",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 16",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 17",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 18",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P5",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 20",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 21",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 22",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P6",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 23",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 26",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 27",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P7",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012 Q3",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 28",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 30",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 31",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P8",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 32",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 33",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 34",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P9",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 36",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 37",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 38",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 40",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P10",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012 Q4",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 41",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 42",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 43",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 44",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P11",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 46",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 47",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 48",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/P12",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2012/Wk 49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 51",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012/Wk 52",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 01",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P1",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013 Q1",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 02",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 03",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 04",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 05",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P2",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 06",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 07",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 08",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 09",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P3",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 10",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 11",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 12",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 13",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 14",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P4",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013 Q2",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 15",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 16",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 17",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 18",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P5",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 19",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 20",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 21",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 22",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P6",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 23",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 24",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 25",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 26",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 27",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P7",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013 Q3",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 28",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 29",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 30",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 31",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P8",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 32",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 33",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 34",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 35",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P9",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 36",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 37",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 38",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 39",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 40",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P10",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013 Q4",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 41",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 42",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 43",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 44",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P11",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 45",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 46",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 47",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 48",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/P12",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2013/Wk 49",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 50",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 51",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013/Wk 52",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 10",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 11",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 12",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 13",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 14",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 15",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 16",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 17",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 18",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 19",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 20",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 21",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 22",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 23",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 24",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 25",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 26",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 27",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 28",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 29",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 30",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 31",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 32",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 33",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 34",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 35",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 36",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 37",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 38",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 39",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 40",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 41",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 42",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 43",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 44",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 45",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 46",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 47",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 48",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 49",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 50",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 51",
+			"Weight":1
+		},
+		{
+			"ParentName":"18 Month Cumulative",
+			"ComponentName":"2013/Wk 52",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P1",
+			"ComponentName":"2012/Wk 01",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P1",
+			"ComponentName":"2012/Wk 02",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P1",
+			"ComponentName":"2012/Wk 03",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P1",
+			"ComponentName":"2012/Wk 04",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q1",
+			"ComponentName":"2012/P1",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q1",
+			"ComponentName":"2012/P2",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q1",
+			"ComponentName":"2012/P3",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012",
+			"ComponentName":"2012 Q1",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012",
+			"ComponentName":"2012 Q2",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012",
+			"ComponentName":"2012 Q3",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012",
+			"ComponentName":"2012 Q4",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P2",
+			"ComponentName":"2012/Wk 05",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P2",
+			"ComponentName":"2012/Wk 06",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P2",
+			"ComponentName":"2012/Wk 07",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P2",
+			"ComponentName":"2012/Wk 08",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P3",
+			"ComponentName":"2012/Wk 09",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P3",
+			"ComponentName":"2012/Wk 10",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P3",
+			"ComponentName":"2012/Wk 11",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P3",
+			"ComponentName":"2012/Wk 12",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P3",
+			"ComponentName":"2012/Wk 13",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P4",
+			"ComponentName":"2012/Wk 14",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P4",
+			"ComponentName":"2012/Wk 15",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P4",
+			"ComponentName":"2012/Wk 16",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P4",
+			"ComponentName":"2012/Wk 17",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q2",
+			"ComponentName":"2012/P4",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q2",
+			"ComponentName":"2012/P5",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q2",
+			"ComponentName":"2012/P6",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P5",
+			"ComponentName":"2012/Wk 18",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P5",
+			"ComponentName":"2012/Wk 19",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P5",
+			"ComponentName":"2012/Wk 20",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P5",
+			"ComponentName":"2012/Wk 21",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P6",
+			"ComponentName":"2012/Wk 22",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P6",
+			"ComponentName":"2012/Wk 23",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P6",
+			"ComponentName":"2012/Wk 24",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P6",
+			"ComponentName":"2012/Wk 25",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P6",
+			"ComponentName":"2012/Wk 26",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P7",
+			"ComponentName":"2012/Wk 27",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P7",
+			"ComponentName":"2012/Wk 28",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P7",
+			"ComponentName":"2012/Wk 29",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P7",
+			"ComponentName":"2012/Wk 30",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q3",
+			"ComponentName":"2012/P7",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q3",
+			"ComponentName":"2012/P8",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q3",
+			"ComponentName":"2012/P9",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P8",
+			"ComponentName":"2012/Wk 31",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P8",
+			"ComponentName":"2012/Wk 32",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P8",
+			"ComponentName":"2012/Wk 33",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P8",
+			"ComponentName":"2012/Wk 34",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P9",
+			"ComponentName":"2012/Wk 35",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P9",
+			"ComponentName":"2012/Wk 36",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P9",
+			"ComponentName":"2012/Wk 37",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P9",
+			"ComponentName":"2012/Wk 38",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P9",
+			"ComponentName":"2012/Wk 39",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P10",
+			"ComponentName":"2012/Wk 40",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P10",
+			"ComponentName":"2012/Wk 41",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P10",
+			"ComponentName":"2012/Wk 42",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P10",
+			"ComponentName":"2012/Wk 43",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q4",
+			"ComponentName":"2012/P10",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q4",
+			"ComponentName":"2012/P11",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012 Q4",
+			"ComponentName":"2012/P12",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P11",
+			"ComponentName":"2012/Wk 44",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P11",
+			"ComponentName":"2012/Wk 45",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P11",
+			"ComponentName":"2012/Wk 46",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P11",
+			"ComponentName":"2012/Wk 47",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P12",
+			"ComponentName":"2012/Wk 48",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P12",
+			"ComponentName":"2012/Wk 49",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P12",
+			"ComponentName":"2012/Wk 50",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P12",
+			"ComponentName":"2012/Wk 51",
+			"Weight":1
+		},
+		{
+			"ParentName":"2012/P12",
+			"ComponentName":"2012/Wk 52",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P1",
+			"ComponentName":"2013/Wk 01",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P1",
+			"ComponentName":"2013/Wk 02",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P1",
+			"ComponentName":"2013/Wk 03",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P1",
+			"ComponentName":"2013/Wk 04",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q1",
+			"ComponentName":"2013/P1",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q1",
+			"ComponentName":"2013/P2",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q1",
+			"ComponentName":"2013/P3",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013",
+			"ComponentName":"2013 Q1",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013",
+			"ComponentName":"2013 Q2",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013",
+			"ComponentName":"2013 Q3",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013",
+			"ComponentName":"2013 Q4",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P2",
+			"ComponentName":"2013/Wk 05",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P2",
+			"ComponentName":"2013/Wk 06",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P2",
+			"ComponentName":"2013/Wk 07",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P2",
+			"ComponentName":"2013/Wk 08",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P3",
+			"ComponentName":"2013/Wk 09",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P3",
+			"ComponentName":"2013/Wk 10",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P3",
+			"ComponentName":"2013/Wk 11",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P3",
+			"ComponentName":"2013/Wk 12",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P3",
+			"ComponentName":"2013/Wk 13",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P4",
+			"ComponentName":"2013/Wk 14",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P4",
+			"ComponentName":"2013/Wk 15",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P4",
+			"ComponentName":"2013/Wk 16",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P4",
+			"ComponentName":"2013/Wk 17",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q2",
+			"ComponentName":"2013/P4",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q2",
+			"ComponentName":"2013/P5",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q2",
+			"ComponentName":"2013/P6",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P5",
+			"ComponentName":"2013/Wk 18",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P5",
+			"ComponentName":"2013/Wk 19",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P5",
+			"ComponentName":"2013/Wk 20",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P5",
+			"ComponentName":"2013/Wk 21",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P6",
+			"ComponentName":"2013/Wk 22",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P6",
+			"ComponentName":"2013/Wk 23",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P6",
+			"ComponentName":"2013/Wk 24",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P6",
+			"ComponentName":"2013/Wk 25",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P6",
+			"ComponentName":"2013/Wk 26",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P7",
+			"ComponentName":"2013/Wk 27",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P7",
+			"ComponentName":"2013/Wk 28",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P7",
+			"ComponentName":"2013/Wk 29",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P7",
+			"ComponentName":"2013/Wk 30",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q3",
+			"ComponentName":"2013/P7",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q3",
+			"ComponentName":"2013/P8",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q3",
+			"ComponentName":"2013/P9",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P8",
+			"ComponentName":"2013/Wk 31",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P8",
+			"ComponentName":"2013/Wk 32",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P8",
+			"ComponentName":"2013/Wk 33",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P8",
+			"ComponentName":"2013/Wk 34",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P9",
+			"ComponentName":"2013/Wk 35",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P9",
+			"ComponentName":"2013/Wk 36",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P9",
+			"ComponentName":"2013/Wk 37",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P9",
+			"ComponentName":"2013/Wk 38",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P9",
+			"ComponentName":"2013/Wk 39",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P10",
+			"ComponentName":"2013/Wk 40",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P10",
+			"ComponentName":"2013/Wk 41",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P10",
+			"ComponentName":"2013/Wk 42",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P10",
+			"ComponentName":"2013/Wk 43",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q4",
+			"ComponentName":"2013/P10",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q4",
+			"ComponentName":"2013/P11",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013 Q4",
+			"ComponentName":"2013/P12",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P11",
+			"ComponentName":"2013/Wk 44",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P11",
+			"ComponentName":"2013/Wk 45",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P11",
+			"ComponentName":"2013/Wk 46",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P11",
+			"ComponentName":"2013/Wk 47",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P12",
+			"ComponentName":"2013/Wk 48",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P12",
+			"ComponentName":"2013/Wk 49",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P12",
+			"ComponentName":"2013/Wk 50",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P12",
+			"ComponentName":"2013/Wk 51",
+			"Weight":1
+		},
+		{
+			"ParentName":"2013/P12",
+			"ComponentName":"2013/Wk 52",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"Time.subsets/Current_Weeks.json",
+		"Time.subsets/Default.json",
+		"Time.subsets/Months.json"
+	]
+}

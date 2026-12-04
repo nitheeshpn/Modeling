@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"BaPFT_Weight",
+	"Hierarchies@Code.links":
+	[
+		"BaPFT_Weight.hierarchies/BaPFT_Weight.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('BaPFT_Weight')/Hierarchies('BaPFT_Weight')"
+	}
+}

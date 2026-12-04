@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"}HierarchyAttributes_plan_lines",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Hierarchies_plan_lines')"
+		},
+		{
+			"@id":"Dimensions('}HierarchyAttributes_plan_lines')"
+		}
+	],
+	"Views@Code.links":[]
+}

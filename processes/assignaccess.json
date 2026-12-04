@@ -1,0 +1,14 @@
+{
+	"@type":"Process",
+	"Name":"assignaccess",
+	"HasSecurityAccess":false,
+	"Code@Code.link":"assignaccess.ti",
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1759342405000",
+	"VariablesUIData": []
+}

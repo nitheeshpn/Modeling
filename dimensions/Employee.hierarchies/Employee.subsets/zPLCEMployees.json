@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"zPLCEMployees",
+	"Alias":"Name And Number",
+	"Expression":"{TM1FILTERBYLEVEL( { HIERARCHIZE( {TM1SUBSETALL( [Employee] )} ) }, 1,2,3)}"
+}

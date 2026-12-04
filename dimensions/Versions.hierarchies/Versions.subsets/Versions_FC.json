@@ -1,0 +1,16 @@
+{
+	"@type":"Subset",
+	"Name":"Versions_FC",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Demand')"
+		},
+		{
+			"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Adjustment')"
+		},
+		{
+			"@id":"Dimensions('Versions')/Hierarchies('Versions')/Elements('Baseline')"
+		}
+	]
+}

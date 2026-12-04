@@ -1,0 +1,21 @@
+{
+	"@type":"Cube",
+	"Name":"Test",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('Region')"
+		},
+		{
+			"@id":"Dimensions('Month')"
+		},
+		{
+			"@id":"Dimensions('Year')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"Test.views/Ansicht1.json"
+	]
+}

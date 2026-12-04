@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"temp__All",
+	"Alias":"Location Name",
+	"Expression":"[Location].MEMBERS"
+}

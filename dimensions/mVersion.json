@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"mVersion",
+	"Hierarchies@Code.links":
+	[
+		"mVersion.hierarchies/mVersion.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('mVersion')/Hierarchies('mVersion')"
+	}
+}

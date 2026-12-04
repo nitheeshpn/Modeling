@@ -1,0 +1,33 @@
+{
+	"@type":"Hierarchy",
+	"Name":"test",
+	"Elements":
+	[
+		{
+			"Name":"Revenue",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"41101",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"42201",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Revenue",
+			"ComponentName":"41101",
+			"Weight":1
+		},
+		{
+			"ParentName":"Revenue",
+			"ComponentName":"42201",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":[]
+}

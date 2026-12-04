@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"TestItems",
+	"Hierarchies@Code.links":
+	[
+		"TestItems.hierarchies/TestItems.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('TestItems')/Hierarchies('TestItems')"
+	}
+}

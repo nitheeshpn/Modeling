@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"}HierarchyAttributes_plan_department",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('}Hierarchies_plan_department')"
+		},
+		{
+			"@id":"Dimensions('}HierarchyAttributes_plan_department')"
+		}
+	],
+	"Views@Code.links":[]
+}

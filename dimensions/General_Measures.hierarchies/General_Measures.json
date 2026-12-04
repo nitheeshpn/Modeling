@@ -1,0 +1,19 @@
+{
+	"@type":"Hierarchy",
+	"Name":"General_Measures",
+	"Elements":
+	[
+		{
+			"Name":"String Value",
+			"Type":"String"
+		},
+		{
+			"Name":"Numeric Value",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"General_Measures.subsets/temp__All.json"
+	]
+}

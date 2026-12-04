@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"Cost Center",
+	"Hierarchies@Code.links":
+	[
+		"Cost Center.hierarchies/Cost Center.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('Cost Center')/Hierarchies('Cost Center')"
+	}
+}

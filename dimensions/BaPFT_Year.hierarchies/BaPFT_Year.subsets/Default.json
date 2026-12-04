@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"Default",
+	"Alias":"Current_Year",
+	"Expression":"TM1SubsetAll([BaPFT_Year])"
+}

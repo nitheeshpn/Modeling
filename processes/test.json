@@ -1,0 +1,12 @@
+{
+	"@type":"Process",
+	"Name":"test",
+	"HasSecurityAccess":false,
+	"DataSource":
+	{
+		"Type":"None"
+	},
+	"Parameters":[],
+	"Variables":[],
+	"UID": "1759163649000"
+}

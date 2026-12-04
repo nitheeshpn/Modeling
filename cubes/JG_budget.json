@@ -1,0 +1,14 @@
+{
+	"@type":"Cube",
+	"Name":"JG_budget",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('JG_assettype')"
+		},
+		{
+			"@id":"Dimensions('JG_budget')"
+		}
+	],
+	"Views@Code.links":[]
+}

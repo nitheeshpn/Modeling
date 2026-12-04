@@ -1,0 +1,13 @@
+{
+	"@type":"Subset",
+	"Name":"control",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('forcast')/Hierarchies('forcast')/Elements('prior')"
+		},
+		{
+			"@id":"Dimensions('forcast')/Hierarchies('forcast')/Elements('current')"
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzTransferEmpID_Source",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('8602OPH')"
+		}
+	]
+}

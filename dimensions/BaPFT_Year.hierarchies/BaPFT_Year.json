@@ -1,0 +1,234 @@
+{
+	"@type":"Hierarchy",
+	"Name":"BaPFT_Year",
+	"Elements":
+	[
+		{
+			"Name":"All Years",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"2000",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2001",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2002",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2003",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2004",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2005",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2006",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2007",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2008",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2009",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2010",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2011",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2012",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2013",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2014",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2015",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2016",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2017",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2018",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2019",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2020",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2021",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2022",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"2023",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2000",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2001",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2002",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2003",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2004",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2005",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2006",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2007",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2008",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2009",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2010",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2011",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2012",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2013",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2014",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2015",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2016",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2017",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2018",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2019",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2020",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2021",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2022",
+			"Weight":1
+		},
+		{
+			"ParentName":"All Years",
+			"ComponentName":"2023",
+			"Weight":1
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"BaPFT_Year.subsets/Default.json"
+	]
+}

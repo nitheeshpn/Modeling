@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"}HierarchyAttributes_QC mTargets",
+	"Hierarchies@Code.links":
+	[
+		"}HierarchyAttributes_QC mTargets.hierarchies/}HierarchyAttributes_QC mTargets.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('}HierarchyAttributes_QC mTargets')/Hierarchies('}HierarchyAttributes_QC mTargets')"
+	}
+}

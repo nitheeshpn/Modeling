@@ -1,0 +1,20 @@
+{
+	"@type":"Cube",
+	"Name":"CubeForNullValueTest",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('ValueDimension')"
+		},
+		{
+			"@id":"Dimensions('DimensionUsedForNullValueTest')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"CubeForNullValueTest.views/All.json",
+		"CubeForNullValueTest.views/correctviewwithSubset.json",
+		"CubeForNullValueTest.views/CubeForNullValueTest.json"
+	]
+}

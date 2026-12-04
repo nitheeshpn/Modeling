@@ -1,0 +1,16 @@
+{
+	"@type":"Hierarchy",
+	"Name":"BaPFT_Currency",
+	"Elements":
+	[
+		{
+			"Name":"Local",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"USD",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":[]
+}

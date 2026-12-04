@@ -1,0 +1,16 @@
+{
+	"@type":"Subset",
+	"Name":"SA",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('2819SGA')"
+		},
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('9400SFA')"
+		},
+		{
+			"@id":"Dimensions('bpmDPCode')/Hierarchies('bpmDPCode')/Elements('9400SGA')"
+		}
+	]
+}

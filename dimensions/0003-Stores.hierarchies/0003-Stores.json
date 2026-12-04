@@ -1,0 +1,27 @@
+{
+	"@type":"Hierarchy",
+	"Name":"0003-Stores",
+	"Elements":
+	[
+		{
+			"Name":"Store3",
+			"Type":"String"
+		},
+		{
+			"Name":"Store4",
+			"Type":"String"
+		},
+		{
+			"Name":"Store1",
+			"Type":"String"
+		},
+		{
+			"Name":"Store2",
+			"Type":"String"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"0003-Stores.subsets/Default.json"
+	]
+}

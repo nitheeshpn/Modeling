@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"PicklistColumn",
+	"Hierarchies@Code.links":
+	[
+		"PicklistColumn.hierarchies/PicklistColumn.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('PicklistColumn')/Hierarchies('PicklistColumn')"
+	}
+}

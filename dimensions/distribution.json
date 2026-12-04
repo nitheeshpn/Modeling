@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"distribution",
+	"Hierarchies@Code.links":
+	[
+		"distribution.hierarchies/distribution.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('distribution')/Hierarchies('distribution')"
+	}
+}

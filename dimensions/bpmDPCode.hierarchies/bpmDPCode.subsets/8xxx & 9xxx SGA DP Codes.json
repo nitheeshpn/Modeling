@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"8xxx & 9xxx SGA DP Codes",
+	"Expression":"{TM1SORT({UNION ({TM1FILTERBYPATTERN( {TM1FILTERBYPATTERN( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [bpmDPCode] )}, 0)}, \"8*\")}, \"*SGA*\")}, {TM1FILTERBYPATTERN( {TM1FILTERBYPATTERN( {TM1FILTERBYLEVEL( {TM1SUBSETALL( [bpmDPCode] )}, 0)}, \"9*\")}, \"*SGA*\")})}, ASC)};"
+}

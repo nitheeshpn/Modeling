@@ -1,0 +1,31 @@
+{
+	"@type":"Hierarchy",
+	"Name":"ValueDimension",
+	"Elements":
+	[
+		{
+			"Name":"Value1",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Value2",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Value3",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Value4",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Value5",
+			"Type":"Numeric"
+		}
+	],
+	"Subsets@Code.links":
+	[
+		"ValueDimension.subsets/All Members.json"
+	]
+}

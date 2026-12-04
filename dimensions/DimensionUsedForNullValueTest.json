@@ -1,0 +1,12 @@
+{
+	"@type":"Dimension",
+	"Name":"DimensionUsedForNullValueTest",
+	"Hierarchies@Code.links":
+	[
+		"DimensionUsedForNullValueTest.hierarchies/DimensionUsedForNullValueTest.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('DimensionUsedForNullValueTest')/Hierarchies('DimensionUsedForNullValueTest')"
+	}
+}

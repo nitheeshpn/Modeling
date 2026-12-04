@@ -1,0 +1,40 @@
+#region Prolog
+MinorErrorLogMax = -1;
+OnMinorErrorDoItemSkip = 1;
+SetInputCharacterSet('TM1CS_ISO_8859_1');
+vType='N';
+
+#endregion
+#region Metadata
+If(vWeight@='');
+vWeight_num=1;
+Else;
+vWeight_num=StringToNumberEx(vWeight,',',' ');
+EndIf;
+vLastMember='';
+If(Business_Unit@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('JG_test','JG_test','',Business_Unit,vType);
+Else;
+If(HierarchyElementExists('JG_test','Leaves',Business_Unit)=1);
+StringToNumber('IMPERROR_CL_'|Business_Unit);
+EndIf;
+HierarchyElementInsert('JG_test','JG_test','',Business_Unit,'C');
+HierarchyElementComponentAdd('JG_test','JG_test',Business_Unit,vLastMember,vWeight_num);
+EndIf;
+vLastMember=Business_Unit;
+EndIf;
+If(Budget@<>'');
+If(vLastMember@='');
+HierarchyElementInsert('JG_test','JG_test','',Budget,vType);
+Else;
+If(HierarchyElementExists('JG_test','Leaves',Budget)=1);
+StringToNumber('IMPERROR_CL_'|Budget);
+EndIf;
+HierarchyElementInsert('JG_test','JG_test','',Budget,'C');
+HierarchyElementComponentAdd('JG_test','JG_test',Budget,vLastMember,vWeight_num);
+EndIf;
+vLastMember=Budget;
+EndIf;
+
+#endregion

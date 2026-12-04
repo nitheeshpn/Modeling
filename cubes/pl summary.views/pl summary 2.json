@@ -1,0 +1,58 @@
+{
+	"@type":"NativeView",
+	"Name":"pl summary 2",
+	"Columns":
+	[
+		{
+			"Subset":
+			{
+				"Hierarchy":
+				{
+					"@id":"Dimensions('Time')/Hierarchies('Time')"
+				},
+				"Expression":"TM1SubsetAll([Time])"
+			}
+		},
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('forcast')/Hierarchies('forcast')/Subsets('All Members')"
+			}
+		}
+	],
+	"Rows":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('summary')/Hierarchies('summary')/Subsets('All Members')"
+			}
+		}
+	],
+	"Titles":
+	[
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('distribution')/Hierarchies('distribution')/Subsets('All Members')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('distribution')/Hierarchies('distribution')/Elements('europe')"
+			}
+		},
+		{
+			"Subset":
+			{
+				"@id":"Dimensions('Product')/Hierarchies('Product')/Subsets('BrandPackItem_Beer')"
+			},
+			"Selected":
+			{
+				"@id":"Dimensions('Product')/Hierarchies('Product')/Elements('Tennents Caledonia Best Can')"
+			}
+		}
+	],
+	"SuppressEmptyColumns":false,
+	"SuppressEmptyRows":false,
+	"FormatString":"0.00"
+}

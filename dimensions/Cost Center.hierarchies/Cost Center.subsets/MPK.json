@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"MPK",
+	"Expression":"TM1SubsetAll([Cost Center])"
+}

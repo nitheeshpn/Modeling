@@ -1,0 +1,21 @@
+{
+	"@type":"Cube",
+	"Name":"0021-View Formatting",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_business_unit')"
+		},
+		{
+			"@id":"Dimensions('plan_lines')"
+		},
+		{
+			"@id":"Dimensions('plan_department')"
+		}
+	],
+	"AllowPersistentHolds":true,
+	"Views@Code.links":
+	[
+		"0021-View Formatting.views/Default.json"
+	]
+}

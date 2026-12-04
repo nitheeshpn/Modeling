@@ -1,0 +1,5 @@
+{
+	"@type":"Subset",
+	"Name":"Financial Years",
+	"Expression":"TM1SubsetAll([Financial_Year])"
+}

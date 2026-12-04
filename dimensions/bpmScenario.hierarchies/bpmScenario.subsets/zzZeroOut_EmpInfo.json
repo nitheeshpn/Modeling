@@ -1,0 +1,10 @@
+{
+	"@type":"Subset",
+	"Name":"zzZeroOut_EmpInfo",
+	"Elements":
+	[
+		{
+			"@id":"Dimensions('bpmScenario')/Hierarchies('bpmScenario')/Elements('Bud')"
+		}
+	]
+}
