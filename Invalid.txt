@@ -1,16 +1,0 @@
-
-
-
-World
-
-     Asia
-    India;;;;;;   (invalid separators)
-        Mumbai
-          			  ExtraLevel1
-               	 ExtraLevel2   (too many levels)
-Europe
-				Germany
-
-    Berlin
-
-
