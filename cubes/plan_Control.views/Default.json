@@ -1,0 +1,22 @@
+{
+	"@type":"MDXView",
+	"Name":"Default",
+	"MDX@Code.link":"Default.mdx",
+	"Meta": {
+		"Aliases": {
+			"[plan_measure_setting].[plan_measure_setting]": "Setting",
+			"[plan_controls].[plan_controls]": "Variable"
+		},
+		"ExpandAboves": {
+			"[plan_measure_setting].[plan_measure_setting]": false,
+			"[plan_controls].[plan_controls]": false
+		},
+		"ContextSets": {}
+	},
+	"ViewExtractSkipRuleValues": false,
+	"ViewExtractSkipConsolidatedValues": true,
+	"ViewExtractSkipZeroes": true,
+	"IsSuppressComputeOnOpen": false,
+	"IsAutocalculate": true,
+	"IsDeferComputeOnLeafDataEntry": false
+}
