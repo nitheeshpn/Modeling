@@ -1,0 +1,23 @@
+{
+	"@type":"Cube",
+	"Name":"plan_ExchangeRate",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('plan_currency')"
+		},
+		{
+			"@id":"Dimensions('plan_exchange_rates')"
+		},
+		{
+			"@id":"Dimensions('plan_time')"
+		}
+	],
+	"Rules@Code.link":"plan_ExchangeRate.rules",
+	"AllowPersistentHolds":true,
+	"MeasuresDimension":
+	{
+		"@id":"Dimensions('plan_time')"
+	},
+	"Views@Code.links":[]
+}
