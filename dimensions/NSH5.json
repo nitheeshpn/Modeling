@@ -1,0 +1,13 @@
+{
+	"@type":"Dimension",
+	"Name":"NSH5",
+	"Hierarchies@Code.links":
+	[
+		"NSH5.hierarchies/NSH5.json",
+		"NSH5.hierarchies/sdf.json"
+	],
+	"DefaultHierarchy":
+	{
+		"@id":"Dimensions('NSH5')/Hierarchies('NSH5')"
+	}
+}

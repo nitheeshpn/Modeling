@@ -1,0 +1,6 @@
+{
+	"@type":"Subset",
+	"Name":"tt",
+	"Alias":"MEMBER_NAME",
+	"Expression":"TM1IGNORE_BADTUPLES {[NSH5].[NSH5].MEMBERS}"
+}

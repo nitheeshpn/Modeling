@@ -1,0 +1,21 @@
+{
+	"@type":"Hierarchy",
+	"Name":"sdf",
+	"Elements":
+	[
+		{
+			"Name":"A",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"B",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"ABCD",
+			"Type":"Numeric"
+		}
+	],
+	"DefaultMemberName":"ABCD",
+	"Subsets@Code.links":[]
+}
